@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Diego Torrealba" />
+    <meta
+      name="description"
+      content="Currículo de Diego Torrealba: fotógrafo, editor de vídeo e designer gráfico em Valencia, Venezuela."
+    />
+    <title>CV — Diego Torrealba</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #f2f0ea;
+        --ink: #0d0d0d;
+        --steel: #c7d7d9;
+        --muted: rgba(13, 13, 13, 0.62);
+        --line: rgba(13, 13, 13, 0.22);
+        --display: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+        --body: 'Inter', system-ui, sans-serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--body);
+        font-size: 8.6pt;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .page {
+        width: 210mm;
+        height: 297mm;
+        display: flex;
+        flex-direction: column;
+        background: var(--paper);
+        overflow: hidden;
+      }
+
+      /* ---------- Barra superior ---------- */
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 3.2mm 13mm;
+        background: var(--ink);
+        color: var(--paper);
+        font-size: 6.6pt;
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      .topbar span:last-child {
+        color: rgba(242, 240, 234, 0.72);
+      }
+
+      /* ---------- Cabecera ---------- */
+
+      .head {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 48mm;
+        gap: 8mm;
+        padding: 8mm 13mm 0;
+      }
+
+      .role {
+        margin: 0 0 3mm;
+        font-size: 7pt;
+        font-weight: 600;
+        letter-spacing: 0.19em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      h1 {
+        margin: 0;
+        font-family: var(--display);
+        font-weight: 400;
+        font-size: 46pt;
+        line-height: 0.83;
+        letter-spacing: -0.025em;
+        text-transform: uppercase;
+      }
+
+      h1 em {
+        font-style: italic;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+      }
+
+      .brandline {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 4mm;
+        margin-top: 4.5mm;
+        padding-top: 2.4mm;
+        border-top: 0.5mm solid var(--ink);
+      }
+
+      .brandline strong {
+        font-size: 8pt;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+      }
+
+      .brandline span {
+        font-size: 6.5pt;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.2mm 3mm;
+        margin: 3.4mm 0 0;
+        font-size: 7.6pt;
+        color: var(--ink);
+      }
+
+      .contact a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .contact .sep {
+        padding: 0 0.6mm;
+        color: var(--line);
+      }
+
+      .photo {
+        position: relative;
+        margin: 0;
+        align-self: end;
+      }
+
+      .photo::before {
+        content: '';
+        position: absolute;
+        top: 3mm;
+        left: 3mm;
+        width: 100%;
+        height: 100%;
+        background: var(--ink);
+      }
+
+      .photo img {
+        position: relative;
+        display: block;
+        width: 48mm;
+        height: 57mm;
+        object-fit: cover;
+        object-position: 50% 16%;
+        background: var(--steel);
+        border: 0.5mm solid var(--ink);
+        filter: grayscale(1) contrast(1.04);
+      }
+
+      .photo figcaption {
+        position: relative;
+        margin: 0 0 1.6mm;
+        text-align: right;
+        font-size: 5.6pt;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      /* ---------- Cifras ---------- */
+
+      .stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1.35fr;
+        align-items: center;
+        gap: 5mm;
+        margin-top: 7mm;
+        padding: 3.4mm 13mm;
+        background: var(--steel);
+        border-top: 0.5mm solid var(--ink);
+        border-bottom: 0.5mm solid var(--ink);
+      }
+
+      .stat {
+        display: flex;
+        align-items: baseline;
+        gap: 2.2mm;
+      }
+
+      .stat strong {
+        font-family: var(--display);
+        font-size: 22pt;
+        font-weight: 400;
+        line-height: 0.8;
+        letter-spacing: -0.02em;
+      }
+
+      .stat span {
+        max-width: 22mm;
+        font-size: 6.2pt;
+        line-height: 1.35;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+
+      .stats__note {
+        margin: 0;
+        padding-left: 5mm;
+        border-left: 0.3mm solid rgba(13, 13, 13, 0.35);
+        font-size: 6.8pt;
+        line-height: 1.45;
+      }
+
+      /* ---------- Cuerpo ---------- */
+
+      .body {
+        flex: 1;
+        display: grid;
+        grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr);
+        gap: 7mm;
+        padding: 6mm 13mm 2mm;
+      }
+
+      .col--side {
+        padding-left: 8mm;
+        border-left: 0.3mm solid var(--line);
+      }
+
+      .section + .section {
+        margin-top: 3.8mm;
+      }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 2.4mm;
+        margin: 0 0 2.2mm;
+        padding-bottom: 1.5mm;
+        border-bottom: 0.3mm solid var(--ink);
+        font-size: 6.8pt;
+        font-weight: 700;
+        letter-spacing: 0.17em;
+        text-transform: uppercase;
+      }
+
+      h2 .num {
+        display: inline-grid;
+        place-items: center;
+        width: 5mm;
+        height: 5mm;
+        background: var(--ink);
+        color: var(--paper);
+        font-size: 5.8pt;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+      }
+
+      .profile {
+        margin: 0;
+        font-size: 8.8pt;
+        line-height: 1.52;
+        text-align: left;
+      }
+
+      .profile strong {
+        font-weight: 600;
+      }
+
+      /* Experiencia */
+
+      .job {
+        padding-top: 2.6mm;
+        border-top: 0.3mm solid var(--line);
+      }
+
+      .job:first-of-type {
+        padding-top: 0;
+        border-top: 0;
+      }
+
+      .job + .job {
+        margin-top: 4.4mm;
+      }
+
+      .job__head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 3mm;
+      }
+
+      .job h3 {
+        margin: 0;
+        font-size: 9.4pt;
+        font-weight: 600;
+        line-height: 1.25;
+        letter-spacing: -0.01em;
+      }
+
+      .job__date {
+        flex: 0 0 auto;
+        font-size: 6.4pt;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .job__place {
+        margin: 0.8mm 0 1.8mm;
+        font-size: 6.8pt;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+      }
+
+      .job ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .job li {
+        position: relative;
+        margin-top: 1.2mm;
+        padding-left: 3.4mm;
+        font-size: 8.2pt;
+        line-height: 1.42;
+      }
+
+      .job li::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 1.45mm;
+        width: 1.5mm;
+        height: 1.5mm;
+        background: var(--ink);
+      }
+
+      /* Servicios */
+
+      .services {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .services li {
+        display: grid;
+        grid-template-columns: 4.5mm 1fr;
+        gap: 2.4mm;
+        padding: 1.2mm 0;
+        border-top: 0.25mm solid var(--line);
+      }
+
+      .services li:first-child {
+        border-top: 0;
+        padding-top: 0;
+      }
+
+      .services .n {
+        font-size: 5.8pt;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        padding-top: 0.3mm;
+      }
+
+      .services strong {
+        display: block;
+        font-size: 8pt;
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .services p {
+        margin: 0.3mm 0 0;
+        font-size: 6.9pt;
+        line-height: 1.4;
+        color: var(--muted);
+      }
+
+      /* Herramientas */
+
+      .tools {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .tools li {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 2mm;
+        padding: 1mm 0;
+        border-top: 0.25mm solid var(--line);
+        font-size: 7.6pt;
+      }
+
+      .tools li:first-child {
+        border-top: 0;
+        padding-top: 0;
+      }
+
+      .tools .lvl {
+        font-size: 5.9pt;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+
+      .tools .dots {
+        display: inline-flex;
+        gap: 0.7mm;
+        margin-right: 1.2mm;
+      }
+
+      .tools .dots i {
+        display: block;
+        width: 1.6mm;
+        height: 1.6mm;
+        border: 0.22mm solid var(--ink);
+      }
+
+      .tools .dots i.on {
+        background: var(--ink);
+      }
+
+      /* Formación */
+
+      .edu + .edu {
+        margin-top: 3.2mm;
+        padding-top: 2.6mm;
+        border-top: 0.25mm solid var(--line);
+      }
+
+      .edu h3 {
+        margin: 0;
+        font-size: 8.2pt;
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .edu p {
+        margin: 0.5mm 0 0;
+        font-size: 7.2pt;
+        line-height: 1.4;
+      }
+
+      .edu .muted {
+        color: var(--muted);
+      }
+
+      /* Cómo trabajo */
+
+      .ways {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .ways li {
+        position: relative;
+        margin-top: 1mm;
+        padding-left: 3.2mm;
+        font-size: 7.4pt;
+        line-height: 1.4;
+      }
+
+      .ways li::before {
+        content: '—';
+        position: absolute;
+        left: 0;
+        top: 0;
+        font-weight: 500;
+      }
+
+      /* ---------- Pie ---------- */
+
+      .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6mm;
+        padding: 3.4mm 13mm;
+        background: var(--ink);
+        color: var(--paper);
+        font-size: 6.4pt;
+        letter-spacing: 0.08em;
+      }
+
+      .footer strong {
+        font-size: 6.8pt;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .footer span {
+        color: rgba(242, 240, 234, 0.76);
+      }
+
+      .footer .footer__right {
+        text-align: right;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <div class="topbar">
+        <span>Currículo</span>
+        <span>Valencia, Venezuela — 2026</span>
+      </div>
+
+      <header class="head">
+        <div class="head__id">
+          <p class="role">Fotógrafo · Editor de vídeo · Designer gráfico</p>
+          <h1>Diego<br /><em>Torrealba</em></h1>
+          <div class="brandline">
+            <strong>DIEGOTVISUALS</strong>
+            <span>Disponível para projetos</span>
+          </div>
+          <p class="contact">
+            <a href="mailto:diegotvisuals@gmail.com">diegotvisuals@gmail.com</a>
+            <span class="sep">·</span>
+            <a href="tel:+584244308107">+58 424 430 8107</a>
+            <span class="sep">·</span>
+            <span>@diegot_visuals</span>
+          </p>
+        </div>
+
+        <figure class="photo">
+          <figcaption>Diego Torrealba / CV 2026</figcaption>
+          <img src="../assets/img/portrait-1500.webp" alt="Retrato de Diego Torrealba" />
+        </figure>
+      </header>
+
+      <div class="stats">
+        <div class="stat"><strong>5+</strong><span>Anos de experiência</span></div>
+        <div class="stat"><strong>50+</strong><span>Projetos entregues</span></div>
+        <div class="stat"><strong>50+</strong><span>Clientes satisfeitos</span></div>
+        <p class="stats__note">
+          Trabalho com marcas, famílias e artistas na Venezuela e no exterior.
+        </p>
+      </div>
+
+      <main class="body">
+        <div class="col col--main">
+          <section class="section">
+            <h2><span class="num">01</span> Perfil</h2>
+            <p class="profile">
+              Sou fotógrafo, editor de vídeo e designer gráfico. Desde 2021
+              trabalho com marcas, famílias e artistas em mais de 50 projetos:
+              casamentos, shows, eventos esportivos, retratos e campanhas de
+              produto. Cuido de todo o processo, da ideia e da gravação à edição,
+              cor e entrega final. Gosto de luz natural, enquadramentos limpos e
+              de falar com clareza com o cliente.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2><span class="num">02</span> Experiência</h2>
+
+            <article class="job">
+              <div class="job__head">
+                <h3>Fotógrafo e editor autônomo</h3>
+                <span class="job__date">2021 — hoje</span>
+              </div>
+              <p class="job__place">Projetos próprios e para clientes · Valencia, Venezuela</p>
+              <ul>
+                <li>
+                  Cobri casamentos, shows, eventos esportivos, retratos e campanhas
+                  de produto para clientes de diferentes cidades do país.
+                </li>
+                <li>
+                  Cuido da gravação, seleção das fotos, retoque, correção de cor e
+                  entrega em alta resolução, com versões para redes sociais e impressão.
+                </li>
+                <li>
+                  Trabalho com Lightroom, Premiere Pro, Photoshop, CapCut e DaVinci
+                  Resolve; também crio peças de design para redes sociais e marcas.
+                </li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <div class="job__head">
+                <h3>Atendimento ao cliente e promotor de vendas</h3>
+                <span class="job__date">Experiência anterior</span>
+              </div>
+              <p class="job__place">Valencia, Venezuela</p>
+              <ul>
+                <li>
+                  Orientei clientes sobre os produtos, tirei dúvidas e acompanhei
+                  a compra até o fechamento.
+                </li>
+                <li>
+                  Essa experiência me ensinou a ouvir, explicar com clareza e manter
+                  um atendimento próximo quando há pressão.
+                </li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="section">
+            <h2><span class="num">03</span> Formação</h2>
+            <div class="edu">
+              <h3>IUTEPAL — Informática</h3>
+              <p>4.º semestre em andamento.</p>
+              <p class="muted">Valencia, Venezuela</p>
+            </div>
+            <div class="edu">
+              <h3>Certificação em produção audiovisual</h3>
+              <p>Iluminação, fotografia, oratória e trabalho por trás das câmeras.</p>
+            </div>
+          </section>
+        </div>
+
+        <aside class="col col--side">
+          <section class="section">
+            <h2><span class="num">04</span> O que faço</h2>
+            <ul class="services">
+              <li>
+                <span class="n">01</span>
+                <div>
+                  <strong>Retrato e moda</strong>
+                  <p>Sessões em estúdio ou externas, com direção de pose e iluminação.</p>
+                </div>
+              </li>
+              <li>
+                <span class="n">02</span>
+                <div>
+                  <strong>Casamentos e eventos</strong>
+                  <p>Cerimônia, recepção e retratos do casal, com uma seleção editada.</p>
+                </div>
+              </li>
+              <li>
+                <span class="n">03</span>
+                <div>
+                  <strong>Vídeo e reels</strong>
+                  <p>Montagem, cor, som e legendas para redes sociais ou formatos longos.</p>
+                </div>
+              </li>
+              <li>
+                <span class="n">04</span>
+                <div>
+                  <strong>Design e branding</strong>
+                  <p>Identidade visual, peças para redes sociais, flyers e impressos.</p>
+                </div>
+              </li>
+              <li>
+                <span class="n">05</span>
+                <div>
+                  <strong>Filmmaking</strong>
+                  <p>Ideia, roteiro visual, gravação e edição de peças para marcas e artistas.</p>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2><span class="num">05</span> Ferramentas</h2>
+            <ul class="tools">
+              <li>
+                <span>Lightroom</span>
+                <span class="lvl"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>Avançado</span>
+              </li>
+              <li>
+                <span>CapCut</span>
+                <span class="lvl"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i></span>Avançado</span>
+              </li>
+              <li>
+                <span>Premiere Pro</span>
+                <span class="lvl"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Intermediário</span>
+              </li>
+              <li>
+                <span>Photoshop</span>
+                <span class="lvl"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Intermediário</span>
+              </li>
+              <li>
+                <span>Illustrator</span>
+                <span class="lvl"><span class="dots"><i class="on"></i><i class="on"></i><i></i></span>Intermediário</span>
+              </li>
+              <li>
+                <span>DaVinci Resolve</span>
+                <span class="lvl"><span class="dots"><i class="on"></i><i></i><i></i></span>Básico</span>
+              </li>
+              <li>
+                <span>After Effects</span>
+                <span class="lvl"><span class="dots"><i class="on"></i><i></i><i></i></span>Básico</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2><span class="num">06</span> Como trabalho</h2>
+            <ul class="ways">
+              <li>Falo com clareza com o cliente e mantenho um atendimento próximo.</li>
+              <li>Cumpro os prazos de entrega combinados.</li>
+              <li>Me adapto a eventos longos e a mudanças de última hora.</li>
+              <li>Cuido do detalhe na seleção e na edição final.</li>
+            </ul>
+          </section>
+        </aside>
+      </main>
+
+      <footer class="footer">
+        <strong>DIEGOTVISUALS — CV 2026</strong>
+        <span class="footer__right">
+          diegotvisuals@gmail.com · +58 424 430 8107 · @diegot_visuals
+        </span>
+      </footer>
+
+    </div>
+  </body>
+</html>

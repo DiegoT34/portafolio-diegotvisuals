@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Estudio — DIEGOTVISUALS</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/studio/studio.css?v=20261117-11" />
+  </head>
+  <body>
+    <div class="studio">
+      <div class="draft-banner" id="draft-banner" hidden>
+        Hay un borrador sin guardar.
+        <button type="button" data-action="restore">Recuperar borrador</button>
+        <button type="button" data-action="discard">Descartar</button>
+      </div>
+      <header class="bar">
+        <strong>DIEGOTVISUALS · Estudio</strong>
+        <span class="status" id="status">Limpio</span>
+        <div class="bar__actions">
+          <button id="undo" type="button" title="Deshacer (Ctrl+Z)">Deshacer</button>
+          <button id="undo-history" type="button" title="Historial de cambios" aria-label="Historial de cambios">≡</button>
+          <button id="redo" type="button" title="Rehacer (Ctrl+Shift+Z)">Rehacer</button>
+          <button id="save" class="primary" type="button">Guardar</button>
+          <button id="check" type="button" disabled>Revisar</button>
+          <button id="build" type="button" disabled>Generar ZIP</button>
+          <span id="preflight-state" class="preflight-state" hidden></span>
+          <button id="deploy-state" type="button" class="deploy-state" title="Estado de publicación"><span class="long">Sin registro</span><span class="short">—</span></button>
+          <button id="deploy" type="button" class="primary" title="Subida automática a Netlify" disabled>Subir <span id="deploy-count" class="badge">—</span></button>
+          <button id="toggle-preview" type="button" title="Ocultar vista previa" aria-controls="preview" aria-expanded="true"><span class="long">Ocultar vista</span><span class="short">Vista</span></button>
+          <a id="open-page" class="bar-link" href="/" target="_blank" rel="noopener" title="Abrir la página completa en una pestaña"><span class="long">Abrir página</span><span class="short">Página ↗</span></a>
+        </div>
+      </header>
+      <nav class="nav" id="nav" aria-label="Secciones del estudio"></nav>
+      <main class="panel" id="panel"></main>
+      <aside class="preview" id="preview">
+        <div class="preview__bar">
+          <span>Vista previa</span>
+          <div>
+            <button id="reload-preview" type="button">Recargar</button>
+          </div>
+        </div>
+        <iframe id="preview-frame" src="/" title="Vista previa del sitio"></iframe>
+      </aside>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="upload-panel" hidden></div>
+    <script type="module" src="/studio/studio.js"></script>
+  </body>
+</html>

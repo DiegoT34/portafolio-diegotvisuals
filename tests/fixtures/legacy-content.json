@@ -1,0 +1,2326 @@
+{
+  "site": {
+    "name": "DIEGOTVISUALS",
+    "initials": "DV",
+    "city": "VALENCIA, VENEZUELA",
+    "available": true,
+    "email": "diegotvisuals@gmail.com",
+    "phoneLabel": "+58 (424) 430-8107",
+    "phoneHref": "tel:+584244308107",
+    "whatsapp": "https://wa.me/qr/NLQKUIZXPUHNJ1",
+    "whatsappLabel": "+58 (424) 430-8107",
+    "instagram": "https://www.instagram.com/diegot_visuals",
+    "instagramLabel": "@diegot_visuals",
+    "cv": {
+      "es": "/cv/CV-DIEGOTVISUALS.pdf",
+      "en": "/cv/CV-DIEGOTVISUALS-EN.pdf",
+      "pt": "/cv/CV-DIEGOTVISUALS-PT.pdf"
+    },
+    "cvName": {
+      "es": "CV-DIEGOTVISUALS.pdf",
+      "en": "CV-DIEGOTVISUALS-EN.pdf",
+      "pt": "CV-DIEGOTVISUALS-PT.pdf"
+    },
+    "stats": [
+      {
+        "id": "experience",
+        "value": 5,
+        "suffix": "+"
+      },
+      {
+        "id": "projects",
+        "value": 50,
+        "suffix": "+"
+      },
+      {
+        "id": "clients",
+        "value": 50,
+        "suffix": "+"
+      }
+    ]
+  },
+  "works": [
+    {
+      "slug": "mg-0004",
+      "w": 2400,
+      "h": 3600,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0038",
+      "w": 2274,
+      "h": 3600,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0056",
+      "w": 2400,
+      "h": 3600,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0073",
+      "w": 2485,
+      "h": 3600,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0085",
+      "w": 2789,
+      "h": 2586,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0113",
+      "w": 2400,
+      "h": 3600,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0171",
+      "w": 3600,
+      "h": 2491,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0552",
+      "w": 2420,
+      "h": 4208,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-1668",
+      "w": 4175,
+      "h": 2783,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-1676",
+      "w": 4175,
+      "h": 2783,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-1677",
+      "w": 4175,
+      "h": 2783,
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "mg-1698",
+      "w": 4272,
+      "h": 2748,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-1738",
+      "w": 4272,
+      "h": 2848,
+      "cat": "producto"
+    },
+    {
+      "slug": "mg-1813",
+      "w": 3989,
+      "h": 2659,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-1834",
+      "w": 2848,
+      "h": 4272,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-2098",
+      "w": 4214,
+      "h": 2604,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-2112",
+      "w": 4234,
+      "h": 2823,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-2135",
+      "w": 2848,
+      "h": 4272,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-2140",
+      "w": 4268,
+      "h": 2541,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-2203",
+      "w": 4265,
+      "h": 2843,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-2339",
+      "w": 2829,
+      "h": 4028,
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "mg-2346-1",
+      "w": 4149,
+      "h": 2767,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-2397",
+      "w": 4258,
+      "h": 2662,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-2414",
+      "w": 2662,
+      "h": 4258,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-2995",
+      "w": 2848,
+      "h": 4272,
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-3319",
+      "w": 2808,
+      "h": 4272,
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-3325",
+      "w": 2641,
+      "h": 4272,
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-3378-1",
+      "w": 4090,
+      "h": 2783,
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-3398",
+      "w": 3890,
+      "h": 2782,
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-3433",
+      "w": 2848,
+      "h": 4272,
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-7651",
+      "w": 2821,
+      "h": 3626,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-7654",
+      "w": 3556,
+      "h": 2371,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-7832-1",
+      "w": 2848,
+      "h": 4272,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-8215",
+      "w": 2848,
+      "h": 4272,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-8234",
+      "w": 4272,
+      "h": 2235,
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-8240",
+      "w": 2751,
+      "h": 4126,
+      "cat": "producto"
+    },
+    {
+      "slug": "mg-8265",
+      "w": 4031,
+      "h": 2603,
+      "cat": "producto"
+    },
+    {
+      "slug": "mg-8268",
+      "w": 4031,
+      "h": 2603,
+      "cat": "producto"
+    },
+    {
+      "slug": "mg-8667",
+      "w": 4272,
+      "h": 2848,
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "mg-8749",
+      "w": 2761,
+      "h": 4141,
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "mg-8839",
+      "w": 2467,
+      "h": 3891,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-8854",
+      "w": 2848,
+      "h": 4272,
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-8926",
+      "w": 4081,
+      "h": 2721,
+      "cat": "conciertos"
+    },
+    {
+      "slug": "mg-8963",
+      "w": 4272,
+      "h": 2848,
+      "cat": "conciertos"
+    },
+    {
+      "slug": "mg-9033",
+      "w": 2653,
+      "h": 4081,
+      "cat": "conciertos"
+    },
+    {
+      "slug": "mg-9769",
+      "w": 2512,
+      "h": 4272,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc00289",
+      "w": 3056,
+      "h": 4592,
+      "cat": "bodas"
+    },
+    {
+      "slug": "dsc00855",
+      "w": 4592,
+      "h": 3056,
+      "cat": "urbano"
+    },
+    {
+      "slug": "dsc00860",
+      "w": 1838,
+      "h": 2428,
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "dsc00928",
+      "w": 3056,
+      "h": 4592,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc00942",
+      "w": 4424,
+      "h": 3056,
+      "cat": "urbano"
+    },
+    {
+      "slug": "dsc00952",
+      "w": 3056,
+      "h": 4592,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc01001",
+      "w": 4592,
+      "h": 3056,
+      "cat": "urbano"
+    },
+    {
+      "slug": "dsc01203",
+      "w": 3033,
+      "h": 4558,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc01775",
+      "w": 3430,
+      "h": 2399,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc01782",
+      "w": 3056,
+      "h": 4592,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc01838",
+      "w": 3056,
+      "h": 4592,
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc01843",
+      "w": 2720,
+      "h": 4592,
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc02266",
+      "w": 3056,
+      "h": 4592,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc02272",
+      "w": 2895,
+      "h": 4331,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc02285",
+      "w": 2916,
+      "h": 4592,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc02444",
+      "w": 4592,
+      "h": 3056,
+      "cat": "eventos"
+    },
+    {
+      "slug": "dsc02744",
+      "w": 3056,
+      "h": 3915,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc02759",
+      "w": 2921,
+      "h": 4344,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03373",
+      "w": 2631,
+      "h": 3790,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03398",
+      "w": 2689,
+      "h": 4155,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03435",
+      "w": 2383,
+      "h": 3188,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03524",
+      "w": 2803,
+      "h": 3625,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03649",
+      "w": 3056,
+      "h": 4592,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc04142",
+      "w": 3056,
+      "h": 3994,
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04149",
+      "w": 3033,
+      "h": 3326,
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04160",
+      "w": 3933,
+      "h": 2924,
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04163",
+      "w": 4247,
+      "h": 2924,
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04204",
+      "w": 3051,
+      "h": 4584,
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04207",
+      "w": 2619,
+      "h": 4592,
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04278",
+      "w": 4573,
+      "h": 3043,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc04306",
+      "w": 3047,
+      "h": 4579,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc04324",
+      "w": 2895,
+      "h": 4470,
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc06027",
+      "w": 4592,
+      "h": 2576,
+      "cat": "urbano"
+    },
+    {
+      "slug": "dsc08882",
+      "w": 3676,
+      "h": 2955,
+      "cat": "producto"
+    },
+    {
+      "slug": "img-1671",
+      "w": 2848,
+      "h": 4272,
+      "cat": "retrato"
+    },
+    {
+      "slug": "img-20241006-145423-624",
+      "w": 2848,
+      "h": 4272,
+      "cat": "retrato"
+    },
+    {
+      "slug": "img-20241006-145424-528",
+      "w": 2548,
+      "h": 4272,
+      "cat": "retrato"
+    },
+    {
+      "slug": "img-20241110-180216-591",
+      "w": 1820,
+      "h": 2516,
+      "cat": "producto"
+    },
+    {
+      "slug": "img-20241201-003423-664",
+      "w": 4272,
+      "h": 2848,
+      "cat": "conciertos"
+    },
+    {
+      "slug": "img-20241201-012441-055",
+      "w": 3770,
+      "h": 2821,
+      "cat": "conciertos"
+    },
+    {
+      "slug": "img-20241201-012441-536",
+      "w": 4272,
+      "h": 2848,
+      "cat": "conciertos"
+    },
+    {
+      "slug": "img-20241201-012441-550",
+      "w": 4254,
+      "h": 2499,
+      "cat": "conciertos"
+    },
+    {
+      "slug": "img-4438-01",
+      "w": 3670,
+      "h": 2222,
+      "cat": "urbano"
+    }
+  ],
+  "categories": [
+    {
+      "id": "todo"
+    },
+    {
+      "id": "retrato"
+    },
+    {
+      "id": "bodas"
+    },
+    {
+      "id": "eventos"
+    },
+    {
+      "id": "producto"
+    },
+    {
+      "id": "conciertos"
+    },
+    {
+      "id": "urbano"
+    },
+    {
+      "id": "naturaleza"
+    }
+  ],
+  "reels": [
+    {
+      "id": "brand",
+      "src": "/video/reel-1.mp4?v=2",
+      "poster": "/video/reel-poster-1.webp"
+    },
+    {
+      "id": "live",
+      "src": "/video/reel-2.mp4?v=2",
+      "poster": "/video/reel-poster-2.webp"
+    },
+    {
+      "id": "vertical",
+      "src": "/video/reel-1.mp4?v=2",
+      "poster": "/video/reel-poster-3.webp"
+    },
+    {
+      "id": "product",
+      "src": "/video/reel-2.mp4?v=2",
+      "poster": "/video/reel-poster-4.webp"
+    },
+    {
+      "id": "aftermovie",
+      "src": "/video/reel-1.mp4?v=2",
+      "poster": "/video/reel-poster-5.webp"
+    }
+  ],
+  "services": [
+    {
+      "id": "portrait",
+      "number": "01",
+      "tagCount": 3,
+      "media": [
+        {
+          "type": "image",
+          "src": "/img/works/mg-7832-1-1000.avif",
+          "fallback": "/img/works/mg-7832-1-1000.webp"
+        }
+      ]
+    },
+    {
+      "id": "wedding",
+      "number": "02",
+      "tagCount": 3,
+      "media": [
+        {
+          "type": "image",
+          "src": "/img/works/mg-3378-1-1000.avif",
+          "fallback": "/img/works/mg-3378-1-1000.webp"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "number": "03",
+      "tagCount": 3,
+      "media": [
+        {
+          "type": "video",
+          "src": "/video/reel-1.mp4",
+          "poster": "/video/reel-1.jpg"
+        },
+        {
+          "type": "video",
+          "src": "/video/reel-2.mp4",
+          "poster": "/video/reel-2.jpg"
+        },
+        {
+          "type": "image",
+          "src": "/img/services/edicion-800.avif",
+          "fallback": "/img/services/edicion-800.webp"
+        }
+      ],
+      "rotate": {
+        "range": [
+          3000,
+          5000
+        ]
+      }
+    },
+    {
+      "id": "design",
+      "number": "04",
+      "tagCount": 3,
+      "media": [
+        {
+          "type": "image",
+          "src": "/img/services/diseno-grafico-800.avif",
+          "fallback": "/img/services/diseno-grafico-800.webp"
+        },
+        {
+          "type": "image",
+          "src": "/img/services/branding-800.avif",
+          "fallback": "/img/services/branding-800.webp"
+        }
+      ],
+      "rotate": {
+        "interval": 1500
+      }
+    },
+    {
+      "id": "film",
+      "number": "05",
+      "tagCount": 3,
+      "media": [
+        {
+          "type": "image",
+          "src": "/img/works/mg-8926-1000.avif",
+          "fallback": "/img/works/mg-8926-1000.webp"
+        }
+      ]
+    }
+  ],
+  "bestWorks": [
+    {
+      "id": "concert",
+      "slug": "img-20241201-012441-550",
+      "year": "2024"
+    },
+    {
+      "id": "flower",
+      "slug": "mg-1677",
+      "year": "2025"
+    },
+    {
+      "id": "dock",
+      "slug": "mg-2098",
+      "year": "2025"
+    },
+    {
+      "id": "shalom",
+      "slug": "mg-2112",
+      "year": "2024"
+    },
+    {
+      "id": "girlfriend",
+      "slug": "mg-2397",
+      "year": "2025"
+    },
+    {
+      "id": "dusk",
+      "slug": "img-4438-01",
+      "year": "2025"
+    },
+    {
+      "id": "glass",
+      "slug": "mg-7654",
+      "year": "2025"
+    },
+    {
+      "id": "team",
+      "slug": "dsc02444",
+      "year": "2024"
+    }
+  ],
+  "skills": {
+    "tools": [
+      {
+        "id": "photoshop",
+        "name": "Adobe Photoshop",
+        "rank": 2,
+        "areaKey": "photoshop"
+      },
+      {
+        "id": "lightroom",
+        "name": "Adobe Lightroom",
+        "rank": 3,
+        "areaKey": "lightroom"
+      },
+      {
+        "id": "premiere",
+        "name": "Adobe Premiere Pro",
+        "rank": 2,
+        "areaKey": "premiere"
+      },
+      {
+        "id": "davinci",
+        "name": "DaVinci Resolve",
+        "rank": 1,
+        "areaKey": "davinci"
+      },
+      {
+        "id": "capcut",
+        "name": "CapCut",
+        "rank": 3,
+        "areaKey": "capcut"
+      },
+      {
+        "id": "illustrator",
+        "name": "Adobe Illustrator",
+        "rank": 2,
+        "areaKey": "illustrator"
+      },
+      {
+        "id": "aftereffects",
+        "name": "Adobe After Effects",
+        "rank": 1,
+        "areaKey": "aftereffects"
+      }
+    ],
+    "aiTools": [
+      {
+        "id": "opencode",
+        "name": "OpenCode",
+        "rank": 3
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "rank": 3
+      },
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "rank": 3
+      },
+      {
+        "id": "higgsfield",
+        "name": "Higgsfield",
+        "rank": 1
+      },
+      {
+        "id": "imagegen",
+        "nameKey": "imagegen",
+        "rank": 2
+      }
+    ],
+    "softSkills": [
+      "pose",
+      "narrative",
+      "color",
+      "editorial",
+      "detail",
+      "pressure",
+      "punctual",
+      "communication"
+    ]
+  },
+  "i18n": {
+    "es": {
+      "meta": {
+        "title": "DIEGOTVISUALS — Fotógrafo, Filmmaker y Diseñador Gráfico",
+        "description": "Portafolio creativo de DIEGOTVISUALS: fotografía, edición de video, filmmaking y diseño gráfico en Valencia, Venezuela.",
+        "ogTitle": "DIEGOTVISUALS — Portafolio creativo",
+        "ogDescription": "Fotografía, edición de video, filmmaking y diseño gráfico."
+      },
+      "a11y": {
+        "skip": "Saltar al contenido",
+        "home": "Inicio",
+        "mainNav": "Navegación principal",
+        "mobileNav": "Navegación móvil",
+        "menuOpen": "Abrir menú",
+        "menuClose": "Cerrar menú",
+        "langChange": "Cambiar idioma",
+        "langMenu": "Idioma",
+        "filterWork": "Filtrar trabajo",
+        "pagerPrev": "Ver las fotografías anteriores",
+        "pagerNext": "Ver las fotografías siguientes",
+        "lightbox": "Visor de imágenes",
+        "lightboxClose": "Cerrar visor",
+        "lightboxPrev": "Imagen anterior",
+        "lightboxNext": "Imagen siguiente",
+        "videoModal": "Reproductor de video vertical",
+        "videoClose": "Cerrar reproductor"
+      },
+      "nav": {
+        "work": "Trabajo",
+        "services": "Servicios",
+        "best": "Mejores",
+        "skills": "Skills",
+        "about": "Sobre mí",
+        "contact": "Contacto",
+        "talk": "Hablemos",
+        "foot": "Fotografía · Video · Diseño"
+      },
+      "hero": {
+        "label": "Presentación",
+        "rolesText": "Fotógrafo · Editor de video",
+        "available": "Disponible para proyectos",
+        "titleAria": "Mi portafolio",
+        "lineSmall": "MI",
+        "lineBig": "PORTAFOLIO",
+        "portraitAlt": "Retrato de Diego con gorro de lana",
+        "scroll": "Scroll"
+      },
+      "marquee": {
+        "roles": [
+          "Fotógrafo",
+          "Editor de video",
+          "Filmmaker",
+          "Diseñador gráfico"
+        ]
+      },
+      "work": {
+        "eyebrow": "Mi trabajo",
+        "titleHtml": "Trabajo que habla<br /><em>por sí solo</em>",
+        "lead": "Una selección de fotografía, retrato, producto y cobertura de eventos. Filtra por área y abre cada imagen para verla en grande.",
+        "filterLabel": "Filtrar trabajo",
+        "note": "Cada proyecto se entrega editado, en alta resolución y en formatos listos para redes, impresión o pantalla.",
+        "openImage": "Abrir imagen: {title}",
+        "categories": {
+          "todo": "Todo",
+          "retrato": "Retrato",
+          "bodas": "Bodas",
+          "eventos": "Eventos",
+          "producto": "Producto",
+          "conciertos": "Conciertos",
+          "urbano": "Urbano",
+          "naturaleza": "Naturaleza"
+        },
+        "count": {
+          "one": "1 fotografía",
+          "other": "{count} fotografías"
+        },
+        "countPartial": {
+          "one": "{shown} de 1 fotografía",
+          "other": "{shown} de {count} fotografías"
+        }
+      },
+      "reels": {
+        "eyebrow": "Formatos verticales",
+        "titleHtml": "Trabajo en <br /><em>edición</em>",
+        "lead": "Cinco ejemplos de piezas 9:16 para redes. Desliza el carrusel y pulsa play para ver cada video completo.",
+        "railLabel": "Carrusel de videos verticales",
+        "prev": "Videos anteriores",
+        "next": "Videos siguientes",
+        "open": "Ver {title}",
+        "caption": "{category} — {title}",
+        "items": {
+          "brand": {
+            "title": "Reel de marca",
+            "category": "Comercial"
+          },
+          "live": {
+            "title": "Evento en vivo",
+            "category": "Concierto"
+          },
+          "vertical": {
+            "title": "Historia vertical",
+            "category": "Contenido"
+          },
+          "product": {
+            "title": "Producto en movimiento",
+            "category": "Comercial"
+          },
+          "aftermovie": {
+            "title": "Aftermovie",
+            "category": "Evento"
+          }
+        }
+      },
+      "services": {
+        "eyebrow": "Servicios",
+        "titleHtml": "Lo que puedo<br /><em>hacer por ti</em>",
+        "lead": "Desde una sesión de retrato hasta una pieza audiovisual completa. Cada servicio incluye dirección, producción y entrega final.",
+        "preview": "Vista previa",
+        "ctaQuestion": "¿Tienes un proyecto distinto en mente?",
+        "ctaButton": "Cuéntame la idea",
+        "items": {
+          "portrait": {
+            "title": "Fotografía de retrato y moda",
+            "short": "Retrato",
+            "description": "Sesiones en estudio o exteriores con dirección de pose, iluminación y retoque profesional. Ideal para retratos personales, books y marcas personales.",
+            "tags": [
+              "Estudio",
+              "Exterior",
+              "Retoque"
+            ],
+            "media": [
+              "Retrato con luz azul y magenta"
+            ]
+          },
+          "wedding": {
+            "title": "Bodas y eventos",
+            "short": "Bodas",
+            "description": "Cobertura completa y discreta: ceremonia, recepción y retratos de pareja. Entrego una selección editada lista para imprimir y compartir.",
+            "tags": [
+              "Cobertura",
+              "Ceremonia",
+              "Álbum"
+            ],
+            "media": [
+              "Novios caminando en un campo abierto"
+            ]
+          },
+          "video": {
+            "title": "Edición de video y reels",
+            "short": "Video",
+            "description": "Montaje, corrección de color, sonido y subtítulos para redes o formatos largos. Trabajo en Premiere Pro y DaVinci Resolve.",
+            "tags": [
+              "Reels",
+              "Color",
+              "Sonido"
+            ],
+            "media": [
+              "Reel editado número 1",
+              "Reel editado número 2",
+              "Edición de video en Adobe Premiere Pro"
+            ]
+          },
+          "design": {
+            "title": "Diseño gráfico y branding",
+            "short": "Diseño",
+            "description": "Identidad visual, piezas para redes, flyers y material impreso. Sistemas gráficos coherentes que funcionan en todos los formatos.",
+            "tags": [
+              "Identidad",
+              "Redes",
+              "Impresos"
+            ],
+            "media": [
+              "Diseño de portada en Adobe Photoshop",
+              "Identidad visual de D Arias Food"
+            ]
+          },
+          "film": {
+            "title": "Filmmaking y dirección audiovisual",
+            "short": "Filmmaking",
+            "description": "Concepto, guion visual, rodaje y postproducción de piezas audiovisuales para marcas, artistas y proyectos personales.",
+            "tags": [
+              "Concepto",
+              "Rodaje",
+              "Post"
+            ],
+            "media": [
+              "Cantante bajo luz violeta"
+            ]
+          }
+        }
+      },
+      "best": {
+        "eyebrow": "Mejores trabajos",
+        "titleHtml": "Ocho piezas<br /><em>que me fascinan</em>",
+        "lead": "Proyectos donde la luz, el concepto y la edición se alinearon. Cada caso resume una forma de trabajar.",
+        "caseLabel": "Caso {number}",
+        "imageAlt": "{title} — {category}",
+        "items": {
+          "concert": {
+            "title": "Evento Concierto",
+            "category": "Concierto",
+            "client": "Iglesia Todo x Jesús",
+            "description": "Fue un evento cristiano donde se presentaron varias agrupaciones, en la iglesia TODO X JESÚS ubicada en Parque Valencia, Carabobo.",
+            "tags": [
+              "Concierto",
+              "Luz",
+              "Reportaje"
+            ]
+          },
+          "flower": {
+            "title": "Floración",
+            "category": "Naturaleza",
+            "client": "Proyecto personal",
+            "description": "Naturaleza en primer plano. Un ejercicio de textura, profundidad de campo y paciencia para encontrar el encuadre.",
+            "tags": [
+              "Naturaleza",
+              "Textura",
+              "Detalle"
+            ]
+          },
+          "dock": {
+            "title": "Muelle",
+            "category": "Urbano",
+            "client": "Proyecto personal",
+            "description": "Paisaje costero en tonos suaves. La composición equilibra arquitectura, agua y vegetación en una sola respiración.",
+            "tags": [
+              "Paisaje",
+              "Composición",
+              "Color"
+            ]
+          },
+          "shalom": {
+            "title": "Shalom",
+            "category": "Urbano",
+            "client": "Proyecto personal",
+            "description": "Un barco varado en la arena, en alguna parte de la Isla Margarita.",
+            "tags": [
+              "Documental",
+              "Textura",
+              "B/N"
+            ]
+          },
+          "girlfriend": {
+            "title": "Mi novia",
+            "category": "Retrato",
+            "client": "Sesión personal",
+            "description": "Retrato de mi novia, la mujer que amo con todo mi corazón; amo su sonrisa.",
+            "tags": [
+              "Retrato",
+              "Luz natural",
+              "Color"
+            ]
+          },
+          "dusk": {
+            "title": "Penumbra",
+            "category": "Urbano",
+            "client": "Proyecto personal",
+            "description": "Luz cálida detrás de una ventana. Geometría, desenfoque y penumbra para una imagen que se siente íntima.",
+            "tags": [
+              "Abstracto",
+              "Luz",
+              "Textura"
+            ]
+          },
+          "glass": {
+            "title": "Geometría de vidrio",
+            "category": "Arquitectura",
+            "client": "Proyecto personal",
+            "description": "Arquitectura contemporánea. Líneas, reflejos y repetición: menos es más cuando la estructura habla por sí sola.",
+            "tags": [
+              "Arquitectura",
+              "Líneas",
+              "Minimal"
+            ]
+          },
+          "team": {
+            "title": "Equipo",
+            "category": "Deporte",
+            "client": "Cobertura deportiva",
+            "description": "Cobertura deportiva infantil. Un retrato de equipo que celebra el juego, la complicidad y la energía de la cancha.",
+            "tags": [
+              "Deporte",
+              "Retrato",
+              "Reportaje"
+            ]
+          }
+        }
+      },
+      "skills": {
+        "eyebrow": "Conocimiento y skills",
+        "titleHtml": "Herramientas<br /><em>que domino</em>",
+        "lead": "Software de edición, retoque y diseño que uso a diario para llevar cada proyecto del concepto a la entrega.",
+        "aiLabel": "IA",
+        "aiIntro": "Inteligencia artificial aplicada al trabajo. El nivel depende de cada herramienta.",
+        "softLabel": "Además",
+        "softIntro": "Competencias que aplico en cada proyecto, del primer contacto a la entrega final.",
+        "meterAria": "Nivel {level}",
+        "levels": {
+          "basic": "Básico",
+          "intermediate": "Intermedio",
+          "advanced": "Avanzado"
+        },
+        "tools": {
+          "photoshop": {
+            "area": "Retoque y composición"
+          },
+          "lightroom": {
+            "area": "Revelado y color"
+          },
+          "premiere": {
+            "area": "Montaje y narrativa"
+          },
+          "davinci": {
+            "area": "Color grading"
+          },
+          "capcut": {
+            "area": "Reels y formatos cortos"
+          },
+          "illustrator": {
+            "area": "Identidad y vectores"
+          },
+          "aftereffects": {
+            "area": "Motion y títulos"
+          }
+        },
+        "ai": {
+          "imagegen": {
+            "name": "Generación de imágenes"
+          }
+        },
+        "soft": {
+          "pose": "Dirección de pose",
+          "narrative": "Narrativa visual",
+          "color": "Corrección de color",
+          "editorial": "Diseño editorial",
+          "detail": "Atención al detalle",
+          "pressure": "Trabajo bajo presión",
+          "punctual": "Entrega puntual",
+          "communication": "Comunicación con clientes"
+        }
+      },
+      "about": {
+        "eyebrow": "Sobre mí",
+        "titleHtml": "Detrás de<br /><em>la cámara</em>",
+        "caption": "Retrato · Sesión personal",
+        "imageAlt": "Retrato del autor",
+        "paragraphs": [
+          "Soy fotógrafo, editor de video y diseñador gráfico. Trabajo entre la dirección de cámara y la mesa de edición, lo que me permite acompañar un proyecto completo: la idea, el rodaje, el color y la entrega final.",
+          "Mi estilo busca la luz natural, los encuadres limpios y una edición que se sienta humana. Me interesa que cada pieza tenga intención: que una foto de boda se sienta como un recuerdo y que un reel detenga el pulso.",
+          "He cubierto bodas, eventos deportivos, conciertos, sesiones de retrato y campañas de producto. Trabajo con marcas, familias y artistas que quieren imágenes con carácter.",
+          "Estoy radicado en Valencia, Venezuela, y trabajo con clientes de todo el país y del exterior."
+        ],
+        "stats": {
+          "experience": "Años de experiencia",
+          "projects": "Proyectos entregados",
+          "clients": "Clientes satisfechos"
+        },
+        "pillars": {
+          "editorial": {
+            "title": "Mirada editorial",
+            "text": "Composición limpia, luz cuidada y atención al detalle."
+          },
+          "process": {
+            "title": "Del rodaje a la entrega",
+            "text": "Fotografía, video, color y diseño bajo una misma dirección."
+          },
+          "punctual": {
+            "title": "Entrega puntual",
+            "text": "Flujos claros, comunicación directa y fechas que se respetan."
+          }
+        }
+      },
+      "contact": {
+        "eyebrow": "Contacto",
+        "titleHtml": "Hagamos algo<br /><em>que se recuerde</em>",
+        "label": "Escríbeme directamente",
+        "note": "Respondo normalmente en menos de 24 horas. Cuéntame qué tienes en mente, fechas y referencias.",
+        "downloadCv": "Descargar CV",
+        "qrAlt": "Código QR del perfil de Instagram de DIEGOTVISUALS",
+        "qrLabel": "Instagram",
+        "qrText": "Escanea el código y abre mi perfil al instante.",
+        "cards": {
+          "instagram": "Instagram",
+          "whatsapp": "WhatsApp",
+          "phone": "Teléfono",
+          "gmail": "Gmail"
+        },
+        "marquee": "Hablemos"
+      },
+      "footer": {
+        "mid": "Fotografía · Video · Diseño",
+        "backToTop": "Volver arriba"
+      },
+      "language": {
+        "change": "Cambiar idioma",
+        "menu": "Idioma",
+        "status": "Idioma cambiado a {language}",
+        "names": {
+          "es": "español",
+          "en": "inglés",
+          "pt": "portugués"
+        }
+      },
+      "worksAlts": {
+        "mg-0004": "Niño con uniforme de béisbol señalando a cámara",
+        "mg-0038": "Niño beisbolista con gafas deportivas",
+        "mg-0056": "Niño con gafas de sol y uniforme de béisbol",
+        "mg-0073": "Niño beisbolista sonriendo",
+        "mg-0085": "Jugadores infantiles de espaldas en el dugout",
+        "mg-0113": "Equipo infantil de béisbol en la banca",
+        "mg-0171": "Retrato grupal del equipo infantil de béisbol",
+        "mg-0552": "Jugador de baloncesto colgándose del aro",
+        "mg-1668": "Multitud reunida en una calle con vehículos",
+        "mg-1676": "Grupo de hombres conversando en la calle",
+        "mg-1677": "Flores blancas en un jardín",
+        "mg-1698": "Pareja mayor sentada en una banca",
+        "mg-1738": "Puesto de frutas colorido",
+        "mg-1813": "Casa de campo entre vegetación",
+        "mg-1834": "Personas asando malvaviscos en una fogata",
+        "mg-2098": "Muelle de madera sobre el agua",
+        "mg-2112": "Barco en blanco y negro junto a la costa",
+        "mg-2135": "Pareja abrazándose frente al mar",
+        "mg-2140": "Construcción sobre el mar",
+        "mg-2203": "Vista aérea de la playa",
+        "mg-2339": "Reflejo del sol sobre el agua",
+        "mg-2346-1": "Silueta de una pareja al atardecer",
+        "mg-2397": "Retrato de mujer con gorro de lana",
+        "mg-2414": "Mujer sentada en una silla blanca",
+        "mg-2995": "Globos metálicos atados a un árbol",
+        "mg-3319": "Novios abrazados en el jardín",
+        "mg-3325": "Pareja de novios en el campo",
+        "mg-3378-1": "Novios caminando en un campo abierto",
+        "mg-3398": "Novia con vestido blanco en el campo",
+        "mg-3433": "Novio de traje en el campo",
+        "mg-7651": "Fachada de vidrio con tuberías metálicas",
+        "mg-7654": "Esquina de un edificio de cristal",
+        "mg-7832-1": "Retrato con luz azul y magenta",
+        "mg-8215": "Persona sosteniendo una cámara frente al rostro",
+        "mg-8234": "Mural urbano junto a una cafetería",
+        "mg-8240": "Máquina expendedora vintage de Coca-Cola",
+        "mg-8265": "Botellas rojas iluminadas",
+        "mg-8268": "Cámara analógica en clave cálida",
+        "mg-8667": "Ave rapaz posada en el suelo",
+        "mg-8749": "Tucán en su hábitat",
+        "mg-8839": "Joven con cámara y chaqueta de color",
+        "mg-8854": "Joven de cabello rizado con chaqueta",
+        "mg-8926": "Cantante bajo luz violeta",
+        "mg-8963": "Performer con vestuario rojo",
+        "mg-9033": "Vocalista durante un concierto",
+        "mg-9769": "Niña sonriendo con luz de color",
+        "dsc00289": "Manos de novios con anillos",
+        "dsc00855": "Paisaje costero con montañas",
+        "dsc00860": "Paloma en la arena",
+        "dsc00928": "Hombre recostado en la arena",
+        "dsc00942": "Letrero de bienvenida a Playa Sonrisa",
+        "dsc00952": "Retrato de mujer joven",
+        "dsc01001": "Camioneta vintage estacionada",
+        "dsc01203": "Hombre con sombrero de paja",
+        "dsc01775": "Primer plano de un ojo",
+        "dsc01782": "Hombre con sombrero y anillo",
+        "dsc01838": "Manicura en tonos rosados",
+        "dsc01843": "Detalle de uñas rosadas",
+        "dsc02266": "Niño con gafas leyendo",
+        "dsc02272": "Retrato masculino en clave baja",
+        "dsc02285": "Retrato de joven bajo luz azul",
+        "dsc02444": "Equipo infantil sentado en el campo",
+        "dsc02744": "Persona con capucha en la penumbra",
+        "dsc02759": "Retrato masculino con tatuajes",
+        "dsc03373": "Niño con gafas bajo luz verde",
+        "dsc03398": "Cosplay de personaje con capucha roja",
+        "dsc03435": "Cosplay de Spider-Man",
+        "dsc03524": "Cosplay de personaje con gorra militar",
+        "dsc03649": "Cosplay de personaje con armadura",
+        "dsc04142": "Pastel de chocolate con malvaviscos",
+        "dsc04149": "Pastel con corona de malvaviscos",
+        "dsc04160": "Pastel de chocolate sobre césped",
+        "dsc04163": "Porciones de pastel de chocolate",
+        "dsc04204": "Cupcakes apilados",
+        "dsc04207": "Postre tipo flan con centro de fresa",
+        "dsc04278": "Familia recostada sobre fondo claro",
+        "dsc04306": "Retrato de niña con cabello rizado",
+        "dsc04324": "Retrato de niño sobre fondo amarillo",
+        "dsc06027": "Edificio en blanco y negro",
+        "dsc08882": "Frascos de perfume sobre fondo rojo",
+        "img-1671": "Retrato de espaldas con chaqueta y gorra",
+        "img-20241006-145423-624": "Retrato de joven con camiseta beige",
+        "img-20241006-145424-528": "Retrato de joven pensativo",
+        "img-20241110-180216-591": "Manos sosteniendo un vaso luminoso",
+        "img-20241201-003423-664": "Guitarrista en el escenario",
+        "img-20241201-012441-055": "Cantante en concierto con luz azul",
+        "img-20241201-012441-536": "Cantante en concierto con luz cálida",
+        "img-20241201-012441-550": "Banda en vivo frente al público",
+        "img-4438-01": "Ventana iluminada en la penumbra"
+      }
+    },
+    "en": {
+      "meta": {
+        "title": "DIEGOTVISUALS — Photographer, Filmmaker & Graphic Designer",
+        "description": "Creative portfolio of DIEGOTVISUALS: photography, video editing, filmmaking and graphic design in Valencia, Venezuela.",
+        "ogTitle": "DIEGOTVISUALS — Creative portfolio",
+        "ogDescription": "Photography, video editing, filmmaking and graphic design."
+      },
+      "a11y": {
+        "skip": "Skip to content",
+        "home": "Home",
+        "mainNav": "Main navigation",
+        "mobileNav": "Mobile navigation",
+        "menuOpen": "Open menu",
+        "menuClose": "Close menu",
+        "langChange": "Change language",
+        "langMenu": "Language",
+        "filterWork": "Filter work",
+        "pagerPrev": "View previous photos",
+        "pagerNext": "View next photos",
+        "lightbox": "Image viewer",
+        "lightboxClose": "Close viewer",
+        "lightboxPrev": "Previous image",
+        "lightboxNext": "Next image",
+        "videoModal": "Vertical video player",
+        "videoClose": "Close player"
+      },
+      "nav": {
+        "work": "Work",
+        "services": "Services",
+        "best": "Selected",
+        "skills": "Skills",
+        "about": "About",
+        "contact": "Contact",
+        "talk": "Let's talk",
+        "foot": "Photography · Video · Design"
+      },
+      "hero": {
+        "label": "Introduction",
+        "rolesText": "Photographer · Video editor",
+        "available": "Available for projects",
+        "titleAria": "My portfolio",
+        "lineSmall": "MY",
+        "lineBig": "PORTFOLIO",
+        "portraitAlt": "Portrait of Diego in a wool hat",
+        "scroll": "Scroll"
+      },
+      "marquee": {
+        "roles": [
+          "Photographer",
+          "Video editor",
+          "Filmmaker",
+          "Graphic designer"
+        ]
+      },
+      "work": {
+        "eyebrow": "My work",
+        "titleHtml": "Work that speaks<br /><em>for itself</em>",
+        "lead": "A selection of photography, portraiture, product and event coverage. Filter by area and open each image to view it large.",
+        "filterLabel": "Filter work",
+        "note": "Every project is delivered edited, in high resolution and in formats ready for social media, print or screen.",
+        "openImage": "Open image: {title}",
+        "categories": {
+          "todo": "All",
+          "retrato": "Portrait",
+          "bodas": "Weddings",
+          "eventos": "Events",
+          "producto": "Product",
+          "conciertos": "Concerts",
+          "urbano": "Urban",
+          "naturaleza": "Nature"
+        },
+        "count": {
+          "one": "1 photo",
+          "other": "{count} photos"
+        },
+        "countPartial": {
+          "one": "{shown} of 1 photo",
+          "other": "{shown} of {count} photos"
+        }
+      },
+      "reels": {
+        "eyebrow": "Vertical formats",
+        "titleHtml": "Work in <br /><em>editing</em>",
+        "lead": "Five examples of 9:16 pieces for social media. Slide the carousel and press play to watch each full video.",
+        "railLabel": "Vertical video carousel",
+        "prev": "Previous videos",
+        "next": "Next videos",
+        "open": "Watch {title}",
+        "caption": "{category} — {title}",
+        "items": {
+          "brand": {
+            "title": "Brand reel",
+            "category": "Commercial"
+          },
+          "live": {
+            "title": "Live event",
+            "category": "Concert"
+          },
+          "vertical": {
+            "title": "Vertical story",
+            "category": "Content"
+          },
+          "product": {
+            "title": "Product in motion",
+            "category": "Commercial"
+          },
+          "aftermovie": {
+            "title": "Aftermovie",
+            "category": "Event"
+          }
+        }
+      },
+      "services": {
+        "eyebrow": "Services",
+        "titleHtml": "What I can<br /><em>do for you</em>",
+        "lead": "From a portrait session to a complete audiovisual piece. Every service includes direction, production and final delivery.",
+        "preview": "Preview",
+        "ctaQuestion": "Have a different project in mind?",
+        "ctaButton": "Tell me your idea",
+        "items": {
+          "portrait": {
+            "title": "Portrait and fashion photography",
+            "short": "Portrait",
+            "description": "Studio or outdoor sessions with pose direction, lighting and professional retouching. Ideal for personal portraits, portfolios and personal brands.",
+            "tags": [
+              "Studio",
+              "Outdoor",
+              "Retouching"
+            ],
+            "media": [
+              "Portrait with blue and magenta light"
+            ]
+          },
+          "wedding": {
+            "title": "Weddings and events",
+            "short": "Weddings",
+            "description": "Complete, discreet coverage: ceremony, reception and couple portraits. I deliver an edited selection ready to print and share.",
+            "tags": [
+              "Coverage",
+              "Ceremony",
+              "Album"
+            ],
+            "media": [
+              "Newlyweds walking in an open field"
+            ]
+          },
+          "video": {
+            "title": "Video editing and reels",
+            "short": "Video",
+            "description": "Editing, color correction, sound and subtitles for social media or long formats. I work in Premiere Pro and DaVinci Resolve.",
+            "tags": [
+              "Reels",
+              "Color",
+              "Sound"
+            ],
+            "media": [
+              "Edited reel number 1",
+              "Edited reel number 2",
+              "Video editing in Adobe Premiere Pro"
+            ]
+          },
+          "design": {
+            "title": "Graphic design and branding",
+            "short": "Design",
+            "description": "Visual identity, social media pieces, flyers and printed material. Coherent graphic systems that work in every format.",
+            "tags": [
+              "Identity",
+              "Social media",
+              "Print"
+            ],
+            "media": [
+              "Cover design in Adobe Photoshop",
+              "Visual identity for D Arias Food"
+            ]
+          },
+          "film": {
+            "title": "Filmmaking and audiovisual direction",
+            "short": "Filmmaking",
+            "description": "Concept, visual script, shooting and post-production of audiovisual pieces for brands, artists and personal projects.",
+            "tags": [
+              "Concept",
+              "Shooting",
+              "Post"
+            ],
+            "media": [
+              "Singer under violet light"
+            ]
+          }
+        }
+      },
+      "best": {
+        "eyebrow": "Selected work",
+        "titleHtml": "Eight pieces<br /><em>I love</em>",
+        "lead": "Projects where light, concept and editing aligned. Each case sums up a way of working.",
+        "caseLabel": "Case {number}",
+        "imageAlt": "{title} — {category}",
+        "items": {
+          "concert": {
+            "title": "Concert Event",
+            "category": "Concert",
+            "client": "Iglesia Todo x Jesús",
+            "description": "It was a Christian event featuring several groups, at the TODO X JESÚS church in Parque Valencia, Carabobo.",
+            "tags": [
+              "Concert",
+              "Light",
+              "Reportage"
+            ]
+          },
+          "flower": {
+            "title": "Blooming",
+            "category": "Nature",
+            "client": "Personal project",
+            "description": "Nature up close. An exercise in texture, depth of field and patience to find the frame.",
+            "tags": [
+              "Nature",
+              "Texture",
+              "Detail"
+            ]
+          },
+          "dock": {
+            "title": "Pier",
+            "category": "Urban",
+            "client": "Personal project",
+            "description": "Coastal landscape in soft tones. The composition balances architecture, water and vegetation in a single breath.",
+            "tags": [
+              "Landscape",
+              "Composition",
+              "Color"
+            ]
+          },
+          "shalom": {
+            "title": "Shalom",
+            "category": "Urban",
+            "client": "Personal project",
+            "description": "A boat stranded on the sand, somewhere on Margarita Island.",
+            "tags": [
+              "Documentary",
+              "Texture",
+              "B&W"
+            ]
+          },
+          "girlfriend": {
+            "title": "My girlfriend",
+            "category": "Portrait",
+            "client": "Personal session",
+            "description": "Portrait of my girlfriend, the woman I love with all my heart; I love her smile.",
+            "tags": [
+              "Portrait",
+              "Natural light",
+              "Color"
+            ]
+          },
+          "dusk": {
+            "title": "Half-light",
+            "category": "Urban",
+            "client": "Personal project",
+            "description": "Warm light behind a window. Geometry, blur and half-light for an image that feels intimate.",
+            "tags": [
+              "Abstract",
+              "Light",
+              "Texture"
+            ]
+          },
+          "glass": {
+            "title": "Glass geometry",
+            "category": "Architecture",
+            "client": "Personal project",
+            "description": "Contemporary architecture. Lines, reflections and repetition: less is more when the structure speaks for itself.",
+            "tags": [
+              "Architecture",
+              "Lines",
+              "Minimal"
+            ]
+          },
+          "team": {
+            "title": "Team",
+            "category": "Sports",
+            "client": "Sports coverage",
+            "description": "Youth sports coverage. A team portrait that celebrates the game, the camaraderie and the energy on the field.",
+            "tags": [
+              "Sports",
+              "Portrait",
+              "Reportage"
+            ]
+          }
+        }
+      },
+      "skills": {
+        "eyebrow": "Knowledge and skills",
+        "titleHtml": "Tools<br /><em>I master</em>",
+        "lead": "Editing, retouching and design software I use daily to take each project from concept to delivery.",
+        "aiLabel": "AI",
+        "aiIntro": "Artificial intelligence applied to work. The level depends on each tool.",
+        "softLabel": "Beyond that",
+        "softIntro": "Skills I apply in every project, from first contact to final delivery.",
+        "meterAria": "Level {level}",
+        "levels": {
+          "basic": "Basic",
+          "intermediate": "Intermediate",
+          "advanced": "Advanced"
+        },
+        "tools": {
+          "photoshop": {
+            "area": "Retouching and compositing"
+          },
+          "lightroom": {
+            "area": "Developing and color"
+          },
+          "premiere": {
+            "area": "Editing and storytelling"
+          },
+          "davinci": {
+            "area": "Color grading"
+          },
+          "capcut": {
+            "area": "Reels and short formats"
+          },
+          "illustrator": {
+            "area": "Identity and vectors"
+          },
+          "aftereffects": {
+            "area": "Motion and titles"
+          }
+        },
+        "ai": {
+          "imagegen": {
+            "name": "Image generation"
+          }
+        },
+        "soft": {
+          "pose": "Pose direction",
+          "narrative": "Visual storytelling",
+          "color": "Color correction",
+          "editorial": "Editorial design",
+          "detail": "Attention to detail",
+          "pressure": "Working under pressure",
+          "punctual": "On-time delivery",
+          "communication": "Client communication"
+        }
+      },
+      "about": {
+        "eyebrow": "About me",
+        "titleHtml": "Behind<br /><em>the camera</em>",
+        "caption": "Portrait · Personal session",
+        "imageAlt": "Portrait of the author",
+        "paragraphs": [
+          "I am a photographer, video editor and graphic designer. I work between camera direction and the editing desk, which lets me follow a project end to end: the idea, the shoot, the color and the final delivery.",
+          "My style seeks natural light, clean framing and editing that feels human. I care that every piece has intention: that a wedding photo feels like a memory and that a reel makes you pause.",
+          "I have covered weddings, sports events, concerts, portrait sessions and product campaigns. I work with brands, families and artists who want images with character.",
+          "I am based in Valencia, Venezuela, and work with clients across the country and abroad."
+        ],
+        "stats": {
+          "experience": "Years of experience",
+          "projects": "Projects delivered",
+          "clients": "Satisfied clients"
+        },
+        "pillars": {
+          "editorial": {
+            "title": "Editorial eye",
+            "text": "Clean composition, careful light and attention to detail."
+          },
+          "process": {
+            "title": "From shoot to delivery",
+            "text": "Photography, video, color and design under one direction."
+          },
+          "punctual": {
+            "title": "On-time delivery",
+            "text": "Clear workflows, direct communication and deadlines that are honored."
+          }
+        }
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "titleHtml": "Let's make something<br /><em>worth remembering</em>",
+        "label": "Write to me directly",
+        "note": "I usually reply in under 24 hours. Tell me what you have in mind, dates and references.",
+        "downloadCv": "Download CV",
+        "qrAlt": "QR code for the DIEGOTVISUALS Instagram profile",
+        "qrLabel": "Instagram",
+        "qrText": "Scan the code and open my profile instantly.",
+        "cards": {
+          "instagram": "Instagram",
+          "whatsapp": "WhatsApp",
+          "phone": "Phone",
+          "gmail": "Gmail"
+        },
+        "marquee": "Let's talk"
+      },
+      "footer": {
+        "mid": "Photography · Video · Design",
+        "backToTop": "Back to top"
+      },
+      "language": {
+        "change": "Change language",
+        "menu": "Language",
+        "status": "Language changed to {language}",
+        "names": {
+          "es": "Spanish",
+          "en": "English",
+          "pt": "Portuguese"
+        }
+      },
+      "worksAlts": {
+        "mg-0004": "Boy in a baseball uniform pointing at the camera",
+        "mg-0038": "Boy baseball player with sports glasses",
+        "mg-0056": "Boy with sunglasses and a baseball uniform",
+        "mg-0073": "Smiling boy baseball player",
+        "mg-0085": "Young players from behind in the dugout",
+        "mg-0113": "Youth baseball team on the bench",
+        "mg-0171": "Group portrait of the youth baseball team",
+        "mg-0552": "Basketball player hanging from the rim",
+        "mg-1668": "Crowd gathered on a street with vehicles",
+        "mg-1676": "Group of men talking in the street",
+        "mg-1677": "White flowers in a garden",
+        "mg-1698": "Elderly couple sitting on a bench",
+        "mg-1738": "Colorful fruit stand",
+        "mg-1813": "Country house among vegetation",
+        "mg-1834": "People roasting marshmallows over a campfire",
+        "mg-2098": "Wooden pier over the water",
+        "mg-2112": "Black-and-white ship by the coast",
+        "mg-2135": "Couple embracing in front of the sea",
+        "mg-2140": "Construction over the sea",
+        "mg-2203": "Aerial view of the beach",
+        "mg-2339": "Sun reflection on the water",
+        "mg-2346-1": "Silhouette of a couple at sunset",
+        "mg-2397": "Portrait of a woman in a wool hat",
+        "mg-2414": "Woman sitting on a white chair",
+        "mg-2995": "Metallic balloons tied to a tree",
+        "mg-3319": "Newlyweds embracing in the garden",
+        "mg-3325": "Newlywed couple in the countryside",
+        "mg-3378-1": "Newlyweds walking in an open field",
+        "mg-3398": "Bride in a white dress in the countryside",
+        "mg-3433": "Groom in a suit in the countryside",
+        "mg-7651": "Glass façade with metal pipes",
+        "mg-7654": "Corner of a glass building",
+        "mg-7832-1": "Portrait with blue and magenta light",
+        "mg-8215": "Person holding a camera in front of their face",
+        "mg-8234": "Street mural next to a café",
+        "mg-8240": "Vintage Coca-Cola vending machine",
+        "mg-8265": "Illuminated red bottles",
+        "mg-8268": "Analog camera in warm light",
+        "mg-8667": "Bird of prey perched on the ground",
+        "mg-8749": "Toucan in its habitat",
+        "mg-8839": "Young person with a camera and a colorful jacket",
+        "mg-8854": "Young person with curly hair and a jacket",
+        "mg-8926": "Singer under violet light",
+        "mg-8963": "Performer in a red costume",
+        "mg-9033": "Vocalist during a concert",
+        "mg-9769": "Girl smiling under colored light",
+        "dsc00289": "Newlyweds' hands with rings",
+        "dsc00855": "Coastal landscape with mountains",
+        "dsc00860": "Dove on the sand",
+        "dsc00928": "Man lying on the sand",
+        "dsc00942": "Welcome sign to Playa Sonrisa",
+        "dsc00952": "Portrait of a young woman",
+        "dsc01001": "Vintage pickup truck parked",
+        "dsc01203": "Man in a straw hat",
+        "dsc01775": "Close-up of an eye",
+        "dsc01782": "Man with a hat and a ring",
+        "dsc01838": "Manicure in pink tones",
+        "dsc01843": "Detail of pink nails",
+        "dsc02266": "Boy with glasses reading",
+        "dsc02272": "Male portrait in low key",
+        "dsc02285": "Portrait of a young person in blue light",
+        "dsc02444": "Youth team sitting on the field",
+        "dsc02744": "Hooded person in the shadows",
+        "dsc02759": "Male portrait with tattoos",
+        "dsc03373": "Boy with glasses under green light",
+        "dsc03398": "Cosplay of a character with a red hood",
+        "dsc03435": "Spider-Man cosplay",
+        "dsc03524": "Cosplay of a character with a military cap",
+        "dsc03649": "Cosplay of a character in armor",
+        "dsc04142": "Chocolate cake with marshmallows",
+        "dsc04149": "Cake with a marshmallow crown",
+        "dsc04160": "Chocolate cake on the grass",
+        "dsc04163": "Slices of chocolate cake",
+        "dsc04204": "Stacked cupcakes",
+        "dsc04207": "Flan-style dessert with a strawberry center",
+        "dsc04278": "Family lying on a light background",
+        "dsc04306": "Portrait of a girl with curly hair",
+        "dsc04324": "Portrait of a boy on a yellow background",
+        "dsc06027": "Black-and-white building",
+        "dsc08882": "Perfume bottles on a red background",
+        "img-1671": "Portrait from behind with a jacket and cap",
+        "img-20241006-145423-624": "Portrait of a young person in a beige T-shirt",
+        "img-20241006-145424-528": "Portrait of a pensive young person",
+        "img-20241110-180216-591": "Hands holding a glowing glass",
+        "img-20241201-003423-664": "Guitarist on stage",
+        "img-20241201-012441-055": "Singer at a concert in blue light",
+        "img-20241201-012441-536": "Singer at a concert in warm light",
+        "img-20241201-012441-550": "Live band in front of the audience",
+        "img-4438-01": "Illuminated window in the shadows"
+      }
+    },
+    "pt": {
+      "meta": {
+        "title": "DIEGOTVISUALS — Fotógrafo, Filmmaker e Designer Gráfico",
+        "description": "Portfólio criativo de DIEGOTVISUALS: fotografia, edição de vídeo, filmmaking e design gráfico em Valencia, Venezuela.",
+        "ogTitle": "DIEGOTVISUALS — Portfólio criativo",
+        "ogDescription": "Fotografia, edição de vídeo, filmmaking e design gráfico."
+      },
+      "a11y": {
+        "skip": "Pular para o conteúdo",
+        "home": "Início",
+        "mainNav": "Navegação principal",
+        "mobileNav": "Navegação móvel",
+        "menuOpen": "Abrir menu",
+        "menuClose": "Fechar menu",
+        "langChange": "Mudar idioma",
+        "langMenu": "Idioma",
+        "filterWork": "Filtrar trabalho",
+        "pagerPrev": "Ver as fotos anteriores",
+        "pagerNext": "Ver as próximas fotos",
+        "lightbox": "Visualizador de imagens",
+        "lightboxClose": "Fechar visualizador",
+        "lightboxPrev": "Imagem anterior",
+        "lightboxNext": "Próxima imagem",
+        "videoModal": "Reprodutor de vídeo vertical",
+        "videoClose": "Fechar reprodutor"
+      },
+      "nav": {
+        "work": "Trabalho",
+        "services": "Serviços",
+        "best": "Melhores",
+        "skills": "Skills",
+        "about": "Sobre mim",
+        "contact": "Contato",
+        "talk": "Vamos conversar",
+        "foot": "Fotografia · Vídeo · Design"
+      },
+      "hero": {
+        "label": "Apresentação",
+        "rolesText": "Fotógrafo · Editor de vídeo",
+        "available": "Disponível para projetos",
+        "titleAria": "Meu portfólio",
+        "lineSmall": "MEU",
+        "lineBig": "PORTFÓLIO",
+        "portraitAlt": "Retrato de Diego com gorro de lã",
+        "scroll": "Scroll"
+      },
+      "marquee": {
+        "roles": [
+          "Fotógrafo",
+          "Editor de vídeo",
+          "Filmmaker",
+          "Designer gráfico"
+        ]
+      },
+      "work": {
+        "eyebrow": "Meu trabalho",
+        "titleHtml": "Trabalho que fala<br /><em>por si só</em>",
+        "lead": "Uma seleção de fotografia, retrato, produto e cobertura de eventos. Filtre por área e abra cada imagem para vê-la em tamanho grande.",
+        "filterLabel": "Filtrar trabalho",
+        "note": "Cada projeto é entregue editado, em alta resolução e em formatos prontos para redes sociais, impressão ou tela.",
+        "openImage": "Abrir imagem: {title}",
+        "categories": {
+          "todo": "Tudo",
+          "retrato": "Retrato",
+          "bodas": "Casamentos",
+          "eventos": "Eventos",
+          "producto": "Produto",
+          "conciertos": "Shows",
+          "urbano": "Urbano",
+          "naturaleza": "Natureza"
+        },
+        "count": {
+          "one": "1 fotografia",
+          "other": "{count} fotografias"
+        },
+        "countPartial": {
+          "one": "{shown} de 1 fotografia",
+          "other": "{shown} de {count} fotografias"
+        }
+      },
+      "reels": {
+        "eyebrow": "Formatos verticais",
+        "titleHtml": "Trabalho em <br /><em>edição</em>",
+        "lead": "Cinco exemplos de peças 9:16 para redes sociais. Deslize o carrossel e pressione play para ver cada vídeo completo.",
+        "railLabel": "Carrossel de vídeos verticais",
+        "prev": "Vídeos anteriores",
+        "next": "Próximos vídeos",
+        "open": "Ver {title}",
+        "caption": "{category} — {title}",
+        "items": {
+          "brand": {
+            "title": "Reel de marca",
+            "category": "Comercial"
+          },
+          "live": {
+            "title": "Evento ao vivo",
+            "category": "Show"
+          },
+          "vertical": {
+            "title": "História vertical",
+            "category": "Conteúdo"
+          },
+          "product": {
+            "title": "Produto em movimento",
+            "category": "Comercial"
+          },
+          "aftermovie": {
+            "title": "Aftermovie",
+            "category": "Evento"
+          }
+        }
+      },
+      "services": {
+        "eyebrow": "Serviços",
+        "titleHtml": "O que posso<br /><em>fazer por você</em>",
+        "lead": "De uma sessão de retrato a uma peça audiovisual completa. Cada serviço inclui direção, produção e entrega final.",
+        "preview": "Prévia",
+        "ctaQuestion": "Tem um projeto diferente em mente?",
+        "ctaButton": "Conte sua ideia",
+        "items": {
+          "portrait": {
+            "title": "Fotografia de retrato e moda",
+            "short": "Retrato",
+            "description": "Sessões em estúdio ou externas com direção de pose, iluminação e retoque profissional. Ideal para retratos pessoais, books e marcas pessoais.",
+            "tags": [
+              "Estúdio",
+              "Externo",
+              "Retoque"
+            ],
+            "media": [
+              "Retrato com luz azul e magenta"
+            ]
+          },
+          "wedding": {
+            "title": "Casamentos e eventos",
+            "short": "Casamentos",
+            "description": "Cobertura completa e discreta: cerimônia, recepção e retratos do casal. Entrego uma seleção editada pronta para imprimir e compartilhar.",
+            "tags": [
+              "Cobertura",
+              "Cerimônia",
+              "Álbum"
+            ],
+            "media": [
+              "Noivos caminhando em um campo aberto"
+            ]
+          },
+          "video": {
+            "title": "Edição de vídeo e reels",
+            "short": "Vídeo",
+            "description": "Montagem, correção de cor, som e legendas para redes sociais ou formatos longos. Trabalho com Premiere Pro e DaVinci Resolve.",
+            "tags": [
+              "Reels",
+              "Cor",
+              "Som"
+            ],
+            "media": [
+              "Reel editado número 1",
+              "Reel editado número 2",
+              "Edição de vídeo no Adobe Premiere Pro"
+            ]
+          },
+          "design": {
+            "title": "Design gráfico e branding",
+            "short": "Design",
+            "description": "Identidade visual, peças para redes sociais, flyers e material impresso. Sistemas gráficos coerentes que funcionam em todos os formatos.",
+            "tags": [
+              "Identidade",
+              "Redes sociais",
+              "Impressos"
+            ],
+            "media": [
+              "Design de capa no Adobe Photoshop",
+              "Identidade visual da D Arias Food"
+            ]
+          },
+          "film": {
+            "title": "Filmmaking e direção audiovisual",
+            "short": "Filmmaking",
+            "description": "Conceito, roteiro visual, filmagem e pós-produção de peças audiovisuais para marcas, artistas e projetos pessoais.",
+            "tags": [
+              "Conceito",
+              "Filmagem",
+              "Pós"
+            ],
+            "media": [
+              "Cantor sob luz violeta"
+            ]
+          }
+        }
+      },
+      "best": {
+        "eyebrow": "Melhores trabalhos",
+        "titleHtml": "Oito peças<br /><em>que me encantam</em>",
+        "lead": "Projetos em que a luz, o conceito e a edição se alinharam. Cada caso resume uma forma de trabalhar.",
+        "caseLabel": "Caso {number}",
+        "imageAlt": "{title} — {category}",
+        "items": {
+          "concert": {
+            "title": "Evento Show",
+            "category": "Show",
+            "client": "Igreja Todo x Jesús",
+            "description": "Foi um evento cristão com a apresentação de vários grupos, na igreja TODO X JESÚS, em Parque Valencia, Carabobo.",
+            "tags": [
+              "Show",
+              "Luz",
+              "Reportagem"
+            ]
+          },
+          "flower": {
+            "title": "Floração",
+            "category": "Natureza",
+            "client": "Projeto pessoal",
+            "description": "Natureza em primeiro plano. Um exercício de textura, profundidade de campo e paciência para encontrar o enquadramento.",
+            "tags": [
+              "Natureza",
+              "Textura",
+              "Detalhe"
+            ]
+          },
+          "dock": {
+            "title": "Píer",
+            "category": "Urbano",
+            "client": "Projeto pessoal",
+            "description": "Paisagem costeira em tons suaves. A composição equilibra arquitetura, água e vegetação em um único respiro.",
+            "tags": [
+              "Paisagem",
+              "Composição",
+              "Cor"
+            ]
+          },
+          "shalom": {
+            "title": "Shalom",
+            "category": "Urbano",
+            "client": "Projeto pessoal",
+            "description": "Um barco encalhado na areia, em algum lugar da Ilha de Margarita.",
+            "tags": [
+              "Documental",
+              "Textura",
+              "P&B"
+            ]
+          },
+          "girlfriend": {
+            "title": "Minha namorada",
+            "category": "Retrato",
+            "client": "Sessão pessoal",
+            "description": "Retrato da minha namorada, a mulher que amo de todo o meu coração; amo o sorriso dela.",
+            "tags": [
+              "Retrato",
+              "Luz natural",
+              "Cor"
+            ]
+          },
+          "dusk": {
+            "title": "Penumbra",
+            "category": "Urbano",
+            "client": "Projeto pessoal",
+            "description": "Luz quente atrás de uma janela. Geometria, desfoque e penumbra para uma imagem que parece íntima.",
+            "tags": [
+              "Abstrato",
+              "Luz",
+              "Textura"
+            ]
+          },
+          "glass": {
+            "title": "Geometria de vidro",
+            "category": "Arquitetura",
+            "client": "Projeto pessoal",
+            "description": "Arquitetura contemporânea. Linhas, reflexos e repetição: menos é mais quando a estrutura fala por si só.",
+            "tags": [
+              "Arquitetura",
+              "Linhas",
+              "Minimalista"
+            ]
+          },
+          "team": {
+            "title": "Equipe",
+            "category": "Esporte",
+            "client": "Cobertura esportiva",
+            "description": "Cobertura esportiva infantil. Um retrato de equipe que celebra o jogo, a cumplicidade e a energia da quadra.",
+            "tags": [
+              "Esporte",
+              "Retrato",
+              "Reportagem"
+            ]
+          }
+        }
+      },
+      "skills": {
+        "eyebrow": "Conhecimento e skills",
+        "titleHtml": "Ferramentas<br /><em>que domino</em>",
+        "lead": "Softwares de edição, retoque e design que uso diariamente para levar cada projeto do conceito à entrega.",
+        "aiLabel": "IA",
+        "aiIntro": "Inteligência artificial aplicada ao trabalho. O nível depende de cada ferramenta.",
+        "softLabel": "Além disso",
+        "softIntro": "Competências que aplico em cada projeto, do primeiro contato à entrega final.",
+        "meterAria": "Nível {level}",
+        "levels": {
+          "basic": "Básico",
+          "intermediate": "Intermediário",
+          "advanced": "Avançado"
+        },
+        "tools": {
+          "photoshop": {
+            "area": "Retoque e composição"
+          },
+          "lightroom": {
+            "area": "Revelação e cor"
+          },
+          "premiere": {
+            "area": "Montagem e narrativa"
+          },
+          "davinci": {
+            "area": "Color grading"
+          },
+          "capcut": {
+            "area": "Reels e formatos curtos"
+          },
+          "illustrator": {
+            "area": "Identidade e vetores"
+          },
+          "aftereffects": {
+            "area": "Motion e títulos"
+          }
+        },
+        "ai": {
+          "imagegen": {
+            "name": "Geração de imagens"
+          }
+        },
+        "soft": {
+          "pose": "Direção de pose",
+          "narrative": "Narrativa visual",
+          "color": "Correção de cor",
+          "editorial": "Design editorial",
+          "detail": "Atenção aos detalhes",
+          "pressure": "Trabalho sob pressão",
+          "punctual": "Entrega pontual",
+          "communication": "Comunicação com clientes"
+        }
+      },
+      "about": {
+        "eyebrow": "Sobre mim",
+        "titleHtml": "Por trás<br /><em>da câmera</em>",
+        "caption": "Retrato · Sessão pessoal",
+        "imageAlt": "Retrato do autor",
+        "paragraphs": [
+          "Sou fotógrafo, editor de vídeo e designer gráfico. Trabalho entre a direção de câmera e a mesa de edição, o que me permite acompanhar um projeto completo: a ideia, a filmagem, a cor e a entrega final.",
+          "Meu estilo busca a luz natural, os enquadramentos limpos e uma edição que pareça humana. Me interessa que cada peça tenha intenção: que uma foto de casamento pareça uma lembrança e que um reel faça você pausar.",
+          "Já cobri casamentos, eventos esportivos, shows, sessões de retrato e campanhas de produto. Trabalho com marcas, famílias e artistas que querem imagens com personalidade.",
+          "Moro em Valencia, Venezuela, e trabalho com clientes de todo o país e do exterior."
+        ],
+        "stats": {
+          "experience": "Anos de experiência",
+          "projects": "Projetos entregues",
+          "clients": "Clientes satisfeitos"
+        },
+        "pillars": {
+          "editorial": {
+            "title": "Olhar editorial",
+            "text": "Composição limpa, luz cuidada e atenção aos detalhes."
+          },
+          "process": {
+            "title": "Da filmagem à entrega",
+            "text": "Fotografia, vídeo, cor e design sob uma mesma direção."
+          },
+          "punctual": {
+            "title": "Entrega pontual",
+            "text": "Fluxos claros, comunicação direta e prazos respeitados."
+          }
+        }
+      },
+      "contact": {
+        "eyebrow": "Contato",
+        "titleHtml": "Vamos criar algo<br /><em>que fique na memória</em>",
+        "label": "Escreva para mim diretamente",
+        "note": "Normalmente respondo em menos de 24 horas. Conte o que tem em mente, datas e referências.",
+        "downloadCv": "Baixar CV",
+        "qrAlt": "Código QR do perfil de Instagram da DIEGOTVISUALS",
+        "qrLabel": "Instagram",
+        "qrText": "Escaneie o código e abra meu perfil na hora.",
+        "cards": {
+          "instagram": "Instagram",
+          "whatsapp": "WhatsApp",
+          "phone": "Telefone",
+          "gmail": "Gmail"
+        },
+        "marquee": "Vamos conversar"
+      },
+      "footer": {
+        "mid": "Fotografia · Vídeo · Design",
+        "backToTop": "Voltar ao topo"
+      },
+      "language": {
+        "change": "Mudar idioma",
+        "menu": "Idioma",
+        "status": "Idioma alterado para {language}",
+        "names": {
+          "es": "espanhol",
+          "en": "inglês",
+          "pt": "português"
+        }
+      },
+      "worksAlts": {
+        "mg-0004": "Menino de uniforme de beisebol apontando para a câmera",
+        "mg-0038": "Menino jogador de beisebol com óculos esportivos",
+        "mg-0056": "Menino com óculos de sol e uniforme de beisebol",
+        "mg-0073": "Menino jogador de beisebol sorrindo",
+        "mg-0085": "Jogadores infantis de costas no banco de reservas",
+        "mg-0113": "Equipe infantil de beisebol no banco",
+        "mg-0171": "Retrato em grupo da equipe infantil de beisebol",
+        "mg-0552": "Jogador de basquete pendurado no aro",
+        "mg-1668": "Multidão reunida em uma rua com veículos",
+        "mg-1676": "Grupo de homens conversando na rua",
+        "mg-1677": "Flores brancas em um jardim",
+        "mg-1698": "Casal de idosos sentado em um banco",
+        "mg-1738": "Barraca de frutas colorida",
+        "mg-1813": "Casa de campo entre a vegetação",
+        "mg-1834": "Pessoas assando marshmallows em uma fogueira",
+        "mg-2098": "Píer de madeira sobre a água",
+        "mg-2112": "Navio em preto e branco junto à costa",
+        "mg-2135": "Casal se abraçando diante do mar",
+        "mg-2140": "Construção sobre o mar",
+        "mg-2203": "Vista aérea da praia",
+        "mg-2339": "Reflexo do sol na água",
+        "mg-2346-1": "Silhueta de um casal ao pôr do sol",
+        "mg-2397": "Retrato de mulher com gorro de lã",
+        "mg-2414": "Mulher sentada em uma cadeira branca",
+        "mg-2995": "Balões metálicos amarrados a uma árvore",
+        "mg-3319": "Noivos abraçados no jardim",
+        "mg-3325": "Casal de noivos no campo",
+        "mg-3378-1": "Noivos caminhando em um campo aberto",
+        "mg-3398": "Noiva de vestido branco no campo",
+        "mg-3433": "Noivo de terno no campo",
+        "mg-7651": "Fachada de vidro com tubos metálicos",
+        "mg-7654": "Esquina de um edifício de vidro",
+        "mg-7832-1": "Retrato com luz azul e magenta",
+        "mg-8215": "Pessoa segurando uma câmera diante do rosto",
+        "mg-8234": "Mural urbano ao lado de uma cafeteria",
+        "mg-8240": "Máquina de venda automática vintage da Coca-Cola",
+        "mg-8265": "Garrafas vermelhas iluminadas",
+        "mg-8268": "Câmera analógica em tons quentes",
+        "mg-8667": "Ave de rapina pousada no chão",
+        "mg-8749": "Tucano em seu habitat",
+        "mg-8839": "Jovem com câmera e jaqueta colorida",
+        "mg-8854": "Jovem de cabelo cacheado com jaqueta",
+        "mg-8926": "Cantor sob luz violeta",
+        "mg-8963": "Artista com figurino vermelho",
+        "mg-9033": "Vocalista durante um show",
+        "mg-9769": "Menina sorrindo sob luz colorida",
+        "dsc00289": "Mãos de noivos com alianças",
+        "dsc00855": "Paisagem costeira com montanhas",
+        "dsc00860": "Pomba na areia",
+        "dsc00928": "Homem deitado na areia",
+        "dsc00942": "Placa de boas-vindas a Playa Sonrisa",
+        "dsc00952": "Retrato de mulher jovem",
+        "dsc01001": "Picape vintage estacionada",
+        "dsc01203": "Homem com chapéu de palha",
+        "dsc01775": "Close-up de um olho",
+        "dsc01782": "Homem com chapéu e anel",
+        "dsc01838": "Manicure em tons rosados",
+        "dsc01843": "Detalhe de unhas rosadas",
+        "dsc02266": "Menino de óculos lendo",
+        "dsc02272": "Retrato masculino em clave baixa",
+        "dsc02285": "Retrato de jovem sob luz azul",
+        "dsc02444": "Equipe infantil sentada no campo",
+        "dsc02744": "Pessoa encapuzada na penumbra",
+        "dsc02759": "Retrato masculino com tatuagens",
+        "dsc03373": "Menino de óculos sob luz verde",
+        "dsc03398": "Cosplay de personagem com capuz vermelho",
+        "dsc03435": "Cosplay do Homem-Aranha",
+        "dsc03524": "Cosplay de personagem com boné militar",
+        "dsc03649": "Cosplay de personagem com armadura",
+        "dsc04142": "Bolo de chocolate com marshmallows",
+        "dsc04149": "Bolo com coroa de marshmallows",
+        "dsc04160": "Bolo de chocolate sobre a grama",
+        "dsc04163": "Fatias de bolo de chocolate",
+        "dsc04204": "Cupcakes empilhados",
+        "dsc04207": "Sobremesa tipo pudim com centro de morango",
+        "dsc04278": "Família deitada sobre fundo claro",
+        "dsc04306": "Retrato de menina com cabelo cacheado",
+        "dsc04324": "Retrato de menino sobre fundo amarelo",
+        "dsc06027": "Edifício em preto e branco",
+        "dsc08882": "Frascos de perfume sobre fundo vermelho",
+        "img-1671": "Retrato de costas com jaqueta e boné",
+        "img-20241006-145423-624": "Retrato de jovem com camiseta bege",
+        "img-20241006-145424-528": "Retrato de jovem pensativo",
+        "img-20241110-180216-591": "Mãos segurando um copo luminoso",
+        "img-20241201-003423-664": "Guitarrista no palco",
+        "img-20241201-012441-055": "Cantor em show com luz azul",
+        "img-20241201-012441-536": "Cantor em show com luz quente",
+        "img-20241201-012441-550": "Banda ao vivo diante do público",
+        "img-4438-01": "Janela iluminada na penumbra"
+      }
+    }
+  }
+}

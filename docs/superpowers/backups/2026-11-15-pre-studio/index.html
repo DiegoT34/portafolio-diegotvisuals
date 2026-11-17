@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIEGOTVISUALS — Fotógrafo, Filmmaker y Diseñador Gráfico</title>
+    <meta
+      name="description"
+      content="Portafolio creativo de DIEGOTVISUALS: fotografía, edición de video, filmmaking y diseño gráfico en Valencia, Venezuela."
+    />
+    <meta name="theme-color" content="#0D0D0D" />
+    <meta property="og:title" content="DIEGOTVISUALS — Portafolio creativo" />
+    <meta
+      property="og:description"
+      content="Fotografía, edición de video, filmmaking y diseño gráfico."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/img/og-cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script>
+      (function () {
+        var supported = ['es', 'en', 'pt'];
+        var stored = null;
+        try {
+          stored = localStorage.getItem('dgv-lang');
+        } catch (error) {
+          stored = null;
+        }
+        var param = new URLSearchParams(location.search).get('lang');
+        var lang = supported.indexOf(param) > -1
+          ? param
+          : supported.indexOf(stored) > -1
+            ? stored
+            : 'es';
+        var root = document.documentElement;
+        root.lang = lang;
+        root.dataset.lang = lang;
+        window.__DGV_LANG__ = lang;
+        if (lang !== 'es') root.classList.add('i18n-pending');
+        setTimeout(function () {
+          root.classList.remove('i18n-pending');
+        }, 2000);
+      })();
+    </script>
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/img/portrait-1500.webp?v=4"
+      imagesrcset="/img/portrait-900.webp?v=4 900w, /img/portrait-1500.webp?v=4 1500w"
+      imagesizes="(max-width: 700px) 78vw, 42vw"
+      fetchpriority="high"
+    />
+
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/sections.css" />
+    <link rel="stylesheet" href="/css/animations.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+
+  <body class="is-loading">
+    <a class="skip-link" href="#contenido" data-i18n="a11y.skip">Saltar al contenido</a>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Inicio" data-i18n-attr="aria-label:a11y.home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">DIEGOTVISUALS</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal" data-i18n-attr="aria-label:a11y.mainNav">
+        <a href="#trabajo" data-i18n="nav.work">Trabajo</a>
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#mejores" data-i18n="nav.best">Mejores</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <div class="lang" data-i18n-skip-rune>
+          <button
+            class="lang__button"
+            id="lang-button"
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="lang-menu"
+            aria-label="Cambiar idioma"
+            data-i18n-attr="aria-label:a11y.langChange"
+          >
+            <svg
+              class="lang__icon"
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9"></circle>
+              <path
+                d="M3 12h18M12 3c2.6 2.7 4 5.7 4 9s-1.4 6.3-4 9c-2.6-2.7-4-5.7-4-9s1.4-6.3 4-9Z"
+              ></path>
+            </svg>
+            <span class="lang__code" id="lang-code">ES</span>
+            <span class="lang__chevron" aria-hidden="true"></span>
+          </button>
+
+          <div
+            class="lang__menu"
+            id="lang-menu"
+            role="menu"
+            aria-label="Idioma"
+            aria-hidden="true"
+            data-i18n-attr="aria-label:a11y.langMenu"
+          >
+            <button class="lang__option" type="button" role="menuitemradio" aria-checked="true" data-lang="es">
+              Español
+            </button>
+            <button class="lang__option" type="button" role="menuitemradio" aria-checked="false" data-lang="en">
+              English
+            </button>
+            <button class="lang__option" type="button" role="menuitemradio" aria-checked="false" data-lang="pt">
+              Português
+            </button>
+          </div>
+        </div>
+        <a class="btn btn--ghost" href="#contacto" data-i18n="nav.talk">Hablemos</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="menu-overlay"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <p class="sr-only" id="lang-status" role="status" aria-live="polite" data-i18n-skip-rune></p>
+
+    <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+      <nav class="menu-overlay__nav" aria-label="Navegación móvil" data-i18n-attr="aria-label:a11y.mobileNav">
+        <a href="#trabajo"><span>01</span><span data-i18n="nav.work">Trabajo</span></a>
+        <a href="#servicios"><span>02</span><span data-i18n="nav.services">Servicios</span></a>
+        <a href="#mejores"><span>03</span><span data-i18n="nav.best">Mejores</span></a>
+        <a href="#skills"><span>04</span><span data-i18n="nav.skills">Skills</span></a>
+        <a href="#sobre-mi"><span>05</span><span data-i18n="nav.about">Sobre mí</span></a>
+        <a href="#contacto"><span>06</span><span data-i18n="nav.contact">Contacto</span></a>
+      </nav>
+      <p class="menu-overlay__foot" data-i18n="nav.foot">Fotografía · Video · Diseño</p>
+    </div>
+
+    <main id="contenido">
+      <!-- 01 · HERO -->
+      <section class="hero" id="inicio" aria-label="Presentación" data-i18n-attr="aria-label:hero.label">
+        <div class="hero__glow" aria-hidden="true"></div>
+
+        <div class="hero__reveal" id="hero-reveal" aria-hidden="true">
+          <picture>
+            <source
+              type="image/avif"
+              srcset="
+                /img/hero-reveal-1200.avif?v=1 1200w,
+                /img/hero-reveal-2000.avif?v=1 2000w
+              "
+              sizes="100vw"
+            />
+            <img
+              src="/img/hero-reveal-1200.webp?v=1"
+              srcset="
+                /img/hero-reveal-1200.webp?v=1 1200w,
+                /img/hero-reveal-2000.webp?v=1 2000w
+              "
+              sizes="100vw"
+              width="2000"
+              height="1333"
+              alt=""
+              loading="lazy"
+              decoding="async"
+              fetchpriority="low"
+            />
+          </picture>
+        </div>
+
+        <div class="hero__meta hero__meta--top">
+          <p class="hero__roles" id="hero-roles" data-i18n="hero.rolesText">Fotógrafo · Editor de video</p>
+          <p class="hero__avail">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="hero.available">Disponible para proyectos</span>
+          </p>
+        </div>
+
+        <h1 class="hero__title" aria-label="Mi portafolio" data-i18n-attr="aria-label:hero.titleAria">
+          <span class="hero__masthead">
+            <span class="hero__line hero__line--small" data-i18n="hero.lineSmall">MI</span>
+            <span class="hero__line hero__line--big" data-i18n="hero.lineBig">PORTAFOLIO</span>
+          </span>
+        </h1>
+
+        <div class="hero__portrait" id="hero-portrait">
+          <div class="hero__portrait-inner">
+            <img
+              class="hero__portrait-base"
+              src="/img/portrait-1500.webp?v=4"
+              srcset="
+                /img/portrait-900.webp?v=4 900w,
+                /img/portrait-1500.webp?v=4 1500w
+              "
+              sizes="(max-width: 700px) 78vw, 42vw"
+              width="2352"
+              height="2124"
+              alt="Retrato de Diego con gorro de lana"
+              data-i18n-attr="alt:hero.portraitAlt"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <img
+              class="hero__portrait-reveal"
+              id="hero-portrait-reveal"
+              src="/img/portrait2-1500.webp?v=3"
+              srcset="
+                /img/portrait2-900.webp?v=3 900w,
+                /img/portrait2-1500.webp?v=3 1500w
+              "
+              sizes="(max-width: 700px) 78vw, 42vw"
+              width="1500"
+              height="1353"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+            />
+            <img
+              class="hero__portrait-glow"
+              id="hero-portrait-glow"
+              src="/img/portrait2-glow-1500.webp?v=2"
+              srcset="
+                /img/portrait2-glow-900.webp?v=2 900w,
+                /img/portrait2-glow-1500.webp?v=2 1500w
+              "
+              sizes="(max-width: 700px) 78vw, 42vw"
+              width="1500"
+              height="1353"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+
+        <div class="hero__meta hero__meta--bottom">
+          <p class="hero__location">VALENCIA, VENEZUELA</p>
+          <a class="hero__scroll" href="#trabajo">
+            <span data-i18n="hero.scroll">Scroll</span>
+            <span class="hero__scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 02 · MARQUEE -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marquee-track"></div>
+      </div>
+
+      <!-- 03 · MI TRABAJO -->
+      <section class="section work" id="trabajo">
+        <div class="container">
+          <header class="section-head" data-reveal="a">
+            <p class="eyebrow"><span>01</span> <span data-i18n="work.eyebrow">Mi trabajo</span></p>
+            <div class="section-head__row">
+              <h2 class="section-title" data-i18n-html="work.titleHtml">Trabajo que habla<br /><em>por sí solo</em></h2>
+              <p class="section-lead" data-i18n="work.lead">
+                Una selección de fotografía, retrato, producto y cobertura de eventos.
+                Filtra por área y abre cada imagen para verla en grande.
+              </p>
+            </div>
+          </header>
+
+          <div
+            class="filters"
+            id="work-filters"
+            role="group"
+            aria-label="Filtrar trabajo"
+            data-i18n-attr="aria-label:work.filterLabel"
+          ></div>
+
+          <div class="work-grid" id="work-grid" aria-live="polite"></div>
+
+          <div class="work-pager" id="work-pager" hidden>
+            <button
+              class="work-pager__btn"
+              type="button"
+              data-dir="prev"
+              aria-label="Ver las fotografías anteriores"
+              data-i18n-attr="aria-label:a11y.pagerPrev"
+            >
+              ←
+            </button>
+            <span class="work-pager__info" id="work-pager-info">01 / 05</span>
+            <button
+              class="work-pager__btn"
+              type="button"
+              data-dir="next"
+              aria-label="Ver las fotografías siguientes"
+              data-i18n-attr="aria-label:a11y.pagerNext"
+            >
+              →
+            </button>
+          </div>
+
+          <div class="work__foot">
+            <p class="work__note">
+              <span class="dot" aria-hidden="true"></span>
+              <span data-i18n="work.note">
+                Cada proyecto se entrega editado, en alta resolución y en formatos
+                listos para redes, impresión o pantalla.
+              </span>
+            </p>
+            <p class="work__count" id="work-count">89 fotografías</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 · FORMATOS VERTICALES -->
+      <section class="section reels" id="reels">
+        <div class="container">
+          <header class="section-head" data-reveal="a">
+            <p class="eyebrow"><span>◆</span> <span data-i18n="reels.eyebrow">Formatos verticales</span></p>
+            <div class="section-head__row">
+              <h2 class="section-title" data-i18n-html="reels.titleHtml">Trabajo en <br /><em>edición</em></h2>
+              <p class="section-lead" data-i18n="reels.lead">
+                Cinco ejemplos de piezas 9:16 para redes. Desliza el carrusel y
+                pulsa play para ver cada video completo.
+              </p>
+            </div>
+          </header>
+        </div>
+
+        <div
+          class="reels__rail"
+          id="reels-rail"
+          aria-label="Carrusel de videos verticales"
+          data-i18n-attr="aria-label:reels.railLabel"
+        ></div>
+
+        <div class="reels__nav">
+          <button
+            class="reels__arrow"
+            type="button"
+            data-reel-dir="-1"
+            aria-label="Videos anteriores"
+            data-i18n-attr="aria-label:reels.prev"
+          >
+            ←
+          </button>
+          <button
+            class="reels__arrow"
+            type="button"
+            data-reel-dir="1"
+            aria-label="Videos siguientes"
+            data-i18n-attr="aria-label:reels.next"
+          >
+            →
+          </button>
+        </div>
+      </section>
+
+      <!-- 03 · SERVICIOS -->
+      <section class="section services" id="servicios">
+        <div class="container">
+          <header class="section-head" data-reveal="b">
+            <p class="eyebrow"><span>02</span> <span data-i18n="services.eyebrow">Servicios</span></p>
+            <div class="section-head__row">
+              <h2 class="section-title" data-i18n-html="services.titleHtml">Lo que puedo<br /><em>hacer por ti</em></h2>
+              <p class="section-lead" data-i18n="services.lead">
+                Desde una sesión de retrato hasta una pieza audiovisual completa.
+                Cada servicio incluye dirección, producción y entrega final.
+              </p>
+            </div>
+          </header>
+
+          <div class="services-layout">
+            <div class="services-list" id="services-list"></div>
+
+            <aside class="services-preview" id="services-preview" aria-hidden="true">
+              <div class="services-preview__media" id="services-preview-inner"></div>
+              <p class="services-preview__cap">
+                <span data-i18n="services.preview">Vista previa</span>
+                <span id="services-preview-label"></span>
+              </p>
+            </aside>
+          </div>
+
+          <div class="services-cta" data-reveal="a">
+            <p data-i18n="services.ctaQuestion">¿Tienes un proyecto distinto en mente?</p>
+            <a class="btn btn--solid" href="#contacto" data-i18n="services.ctaButton">Cuéntame la idea</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 · MEJORES TRABAJOS -->
+      <section class="section best" id="mejores">
+        <div class="container">
+          <header class="section-head" data-reveal="c">
+            <p class="eyebrow"><span>03</span> <span data-i18n="best.eyebrow">Mejores trabajos</span></p>
+            <div class="section-head__row">
+              <h2 class="section-title" data-i18n-html="best.titleHtml">Ocho piezas<br /><em>que me fascinan</em></h2>
+              <p class="section-lead" data-i18n="best.lead">
+                Proyectos donde la luz, el concepto y la edición se alinearon.
+                Cada caso resume una forma de trabajar.
+              </p>
+            </div>
+          </header>
+        </div>
+
+        <div class="cases" id="best-works"></div>
+      </section>
+
+      <!-- 06 · SKILLS -->
+      <section class="section skills" id="skills">
+        <div class="container">
+          <header class="section-head" data-reveal="a">
+            <p class="eyebrow"><span>04</span> <span data-i18n="skills.eyebrow">Conocimiento y skills</span></p>
+            <div class="section-head__row">
+              <h2 class="section-title" data-i18n-html="skills.titleHtml">Herramientas<br /><em>que domino</em></h2>
+              <p class="section-lead" data-i18n="skills.lead">
+                Software de edición, retoque y diseño que uso a diario para llevar
+                cada proyecto del concepto a la entrega.
+              </p>
+            </div>
+          </header>
+
+          <div class="tools" id="tools-grid"></div>
+
+          <div class="ai-tools" data-reveal="b">
+            <div class="ai-tools__head">
+              <p class="ai-tools__label" data-i18n="skills.aiLabel">IA</p>
+              <p class="ai-tools__intro" data-i18n="skills.aiIntro">
+                Inteligencia artificial aplicada al trabajo. El nivel depende de
+                cada herramienta.
+              </p>
+            </div>
+            <ul class="ai-tools__list" id="ai-tools-list"></ul>
+          </div>
+
+          <div class="soft" data-reveal="b">
+            <div class="soft__head">
+              <p class="soft__label" data-i18n="skills.softLabel">Además</p>
+              <p class="soft__intro" data-i18n="skills.softIntro">
+                Competencias que aplico en cada proyecto, del primer contacto a
+                la entrega final.
+              </p>
+            </div>
+            <ol class="soft__list" id="soft-skills"></ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 · SOBRE MÍ -->
+      <section class="section about" id="sobre-mi">
+        <div class="container about__grid">
+          <div class="about__media" data-reveal="c">
+            <div class="about__frame">
+              <img
+                src="/img/portrait-900.webp"
+                width="900"
+                height="812"
+                alt="Retrato del autor"
+                data-i18n-attr="alt:about.imageAlt"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <p class="about__caption" data-i18n="about.caption">Retrato · Sesión personal</p>
+          </div>
+
+          <div class="about__body">
+            <header class="section-head section-head--compact" data-reveal="a">
+              <p class="eyebrow"><span>05</span> <span data-i18n="about.eyebrow">Sobre mí</span></p>
+              <h2 class="section-title" data-i18n-html="about.titleHtml">Detrás de<br /><em>la cámara</em></h2>
+            </header>
+
+            <div class="about__text" id="about-text" data-reveal="a"></div>
+
+            <div class="stats" id="stats" data-reveal="b"></div>
+
+            <ul class="pillars" id="pillars" data-reveal="c"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 · CONTACTO -->
+      <section class="section contact" id="contacto">
+        <div class="container">
+          <header class="section-head" data-reveal="a">
+            <p class="eyebrow eyebrow--light"><span>06</span> <span data-i18n="contact.eyebrow">Contacto</span></p>
+            <h2 class="section-title section-title--huge" data-i18n-html="contact.titleHtml">
+              Hagamos algo<br /><em>que se recuerde</em>
+            </h2>
+          </header>
+
+          <div class="contact__grid">
+            <div class="contact__primary" data-reveal="a">
+              <p class="contact__label" data-i18n="contact.label">Escríbeme directamente</p>
+              <a class="contact__mail" id="contact-mail" href="mailto:diegotvisuals@gmail.com">
+                diegotvisuals@gmail.com
+              </a>
+              <p class="contact__note" data-i18n="contact.note">
+                Respondo normalmente en menos de 24 horas. Cuéntame qué tienes en
+                mente, fechas y referencias.
+              </p>
+              <div class="contact__actions">
+                <a class="btn btn--solid" id="contact-whatsapp" href="https://wa.me/qr/NLQKUIZXPUHNJ1" target="_blank" rel="noopener">
+                  WhatsApp
+                </a>
+                <a class="btn btn--outline" id="cv-button" href="/cv/CV-DIEGOTVISUALS.pdf" download="CV-DIEGOTVISUALS.pdf">
+                  <span data-i18n="contact.downloadCv">Descargar CV</span> <span aria-hidden="true">↓</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="contact__qr" data-reveal="b">
+              <div class="contact__qr-code">
+                <img
+                  src="/img/qr-instagram.svg"
+                  width="1024"
+                  height="1024"
+                  alt="Código QR del perfil de Instagram de DIEGOTVISUALS"
+                  data-i18n-attr="alt:contact.qrAlt"
+                  loading="lazy"
+                />
+              </div>
+              <div class="contact__qr-text">
+                <p class="contact__qr-label" data-i18n="contact.qrLabel">Instagram</p>
+                <p data-i18n="contact.qrText">Escanea el código y abre mi perfil al instante.</p>
+                <a
+                  class="contact__qr-link"
+                  id="contact-qr-link"
+                  href="https://www.instagram.com/diegot_visuals"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <span id="contact-qr-handle">@diegot_visuals</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <ul class="contact__cards" id="contact-cards" data-reveal="c"></ul>
+        </div>
+
+        <div class="contact__marquee" aria-hidden="true">
+          <div class="marquee__track" id="contact-marquee-track"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p>© <span id="year">2026</span> DIEGOTVISUALS</p>
+        <p class="site-footer__mid" data-i18n="footer.mid">Fotografía · Video · Diseño</p>
+        <a href="#inicio" class="site-footer__top">
+          <span data-i18n="footer.backToTop">Volver arriba</span> <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <dialog
+      class="lightbox"
+      id="lightbox"
+      aria-label="Visor de imágenes"
+      data-i18n-attr="aria-label:a11y.lightbox"
+    >
+      <button
+        class="lightbox__close"
+        type="button"
+        aria-label="Cerrar visor"
+        data-i18n-attr="aria-label:a11y.lightboxClose"
+      >
+        <span></span><span></span>
+      </button>
+      <div class="lightbox__stage" id="lightbox-stage">
+        <figure class="lightbox__slide" data-pos="-2"><img alt="" /></figure>
+        <figure class="lightbox__slide" data-pos="-1"><img alt="" /></figure>
+        <figure class="lightbox__slide" data-pos="0"><img alt="" /></figure>
+        <figure class="lightbox__slide" data-pos="1"><img alt="" /></figure>
+        <figure class="lightbox__slide" data-pos="2"><img alt="" /></figure>
+      </div>
+      <div class="lightbox__bar">
+        <button
+          class="lightbox__nav lightbox__nav--prev"
+          type="button"
+          aria-label="Imagen anterior"
+          data-i18n-attr="aria-label:a11y.lightboxPrev"
+        >
+          ←
+        </button>
+        <p class="lightbox__count" id="lightbox-count"></p>
+        <button
+          class="lightbox__nav lightbox__nav--next"
+          type="button"
+          aria-label="Imagen siguiente"
+          data-i18n-attr="aria-label:a11y.lightboxNext"
+        >
+          →
+        </button>
+      </div>
+      <div class="photo-lens photo-lens--dialog" aria-hidden="true">
+        <div class="photo-lens__media"></div>
+        <span class="photo-lens__shine" aria-hidden="true"></span>
+      </div>
+      <div class="cursor cursor--dialog" aria-hidden="true">
+        <span class="cursor__ring"></span>
+        <span class="cursor__dot"></span>
+      </div>
+    </dialog>
+
+    <!-- Reproductor de video vertical -->
+    <dialog
+      class="video-modal"
+      id="video-modal"
+      aria-label="Reproductor de video vertical"
+      data-i18n-attr="aria-label:a11y.videoModal"
+    >
+      <button
+        class="video-modal__close"
+        type="button"
+        aria-label="Cerrar reproductor"
+        data-i18n-attr="aria-label:a11y.videoClose"
+      >
+        <span></span><span></span>
+      </button>
+      <figure class="video-modal__figure">
+        <video id="video-modal-player" controls playsinline muted preload="metadata"></video>
+        <figcaption class="video-modal__caption" id="video-modal-caption"></figcaption>
+      </figure>
+      <div class="cursor cursor--dialog" aria-hidden="true">
+        <span class="cursor__ring"></span>
+        <span class="cursor__dot"></span>
+      </div>
+    </dialog>
+
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__ring"></span>
+      <span class="cursor__dot"></span>
+    </div>
+
+    <div class="photo-lens" id="photo-lens" aria-hidden="true">
+      <div class="photo-lens__media" id="photo-lens-media"></div>
+      <span class="photo-lens__shine" aria-hidden="true"></span>
+    </div>
+
+    <noscript>
+      <p style="padding: 2rem; text-align: center">
+        Activa JavaScript para ver la galería interactiva.
+      </p>
+    </noscript>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+publish/
+.playwright-mcp/
+.superpowers/
+*console-*.log
+.env
+content/.backups/
+content/.trash/
+FOTOS PARA LA GALERIA DE IMAGENES/REEL 2.mp4

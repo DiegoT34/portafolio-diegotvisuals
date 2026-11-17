@@ -1,0 +1,32 @@
+[
+  {
+    "id": "brand",
+    "src": "/video/reel-1.mp4",
+    "poster": "/video/reel-poster-1.webp",
+    "version": 2
+  },
+  {
+    "id": "vertical",
+    "src": "/video/reel-1.mp4",
+    "poster": "/video/reel-poster-3.webp",
+    "version": 2
+  },
+  {
+    "id": "live",
+    "src": "/video/reel-2.mp4",
+    "poster": "/video/reel-poster-2.webp",
+    "version": 2
+  },
+  {
+    "id": "product",
+    "src": "/video/reel-2.mp4",
+    "poster": "/video/reel-poster-4.webp",
+    "version": 2
+  },
+  {
+    "id": "aftermovie",
+    "src": "/video/reel-1.mp4",
+    "poster": "/video/reel-poster-5.webp",
+    "version": 2
+  }
+]

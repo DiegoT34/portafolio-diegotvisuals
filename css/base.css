@@ -1,0 +1,412 @@
+/* =========================================================
+   Base — reset, variables, tipografía y utilidades
+   ========================================================= */
+
+:root {
+  --base: #c7d7d9;
+  --base-soft: #dbe6e7;
+  --ink: #0d0d0d;
+  --ink-soft: #171717;
+  --white: #ffffff;
+
+  --ink-70: rgba(13, 13, 13, 0.7);
+  --ink-55: rgba(13, 13, 13, 0.55);
+  --ink-35: rgba(13, 13, 13, 0.35);
+  --line: rgba(13, 13, 13, 0.16);
+  --line-strong: rgba(13, 13, 13, 0.32);
+  --line-light: rgba(255, 255, 255, 0.18);
+  --white-70: rgba(255, 255, 255, 0.7);
+  --white-45: rgba(255, 255, 255, 0.45);
+
+  --font-display: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --gutter: clamp(1.25rem, 4.6vw, 5.5rem);
+  --container: min(1440px, calc(100% - var(--gutter) * 2));
+  --header-h: 74px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+  --rune: #e8c27a;
+
+  --radius: 2px;
+  --radius-lg: 6px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: auto;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+body {
+  background-color: var(--base);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.006em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  animation: page-in 0.9s var(--ease) both;
+}
+
+body.is-locked {
+  overflow: hidden;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 400;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--base);
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* ---------- Tipografía display ---------- */
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 6.2vw, 5.6rem);
+  line-height: 0.94;
+  letter-spacing: -0.022em;
+}
+
+.section-title em {
+  font-style: italic;
+  color: var(--ink-55);
+}
+
+.section-title--huge {
+  font-size: clamp(2.9rem, 8vw, 7.6rem);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-55);
+}
+
+.eyebrow > span:first-child {
+  display: inline-grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  font-size: 0.6rem;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+.eyebrow--light {
+  color: var(--white-45);
+}
+
+.eyebrow--light > span:first-child {
+  border-color: var(--line-light);
+  color: var(--white);
+}
+
+/* ---------- Botones ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.55rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  line-height: 1;
+  transition:
+    background-color 0.4s var(--ease),
+    color 0.4s var(--ease),
+    border-color 0.4s var(--ease),
+    transform 0.4s var(--ease);
+  will-change: transform;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn--ghost {
+  border-color: currentColor;
+}
+
+.btn--ghost:hover {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--ink);
+}
+
+.btn--solid {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.btn--solid:hover {
+  background: var(--base);
+  color: var(--ink);
+}
+
+.btn--outline {
+  border-color: var(--line-light);
+  color: var(--white);
+}
+
+.btn--outline:hover {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--ink);
+}
+
+/* ---------- Utilidades ---------- */
+
+.container {
+  width: var(--container);
+  margin-inline: auto;
+}
+
+.dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  vertical-align: middle;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.8rem 1.2rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 0.8rem;
+  border-radius: 4px;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ---------- Cursor personalizado ---------- */
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  mix-blend-mode: difference;
+  opacity: 0;
+  transition: opacity 0.25s var(--ease);
+  will-change: transform;
+}
+
+.cursor.is-visible {
+  opacity: 1;
+}
+
+.cursor__ring,
+.cursor__dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.cursor__ring {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--white);
+  background: rgba(255, 255, 255, 0);
+  transition:
+    width 0.35s var(--ease),
+    height 0.35s var(--ease),
+    background-color 0.35s var(--ease);
+}
+
+.cursor__dot {
+  width: 5px;
+  height: 5px;
+  background: var(--white);
+  transition: opacity 0.2s var(--ease);
+}
+
+.cursor.is-hover .cursor__ring {
+  width: 58px;
+  height: 58px;
+  background: var(--white);
+}
+
+.cursor.is-hover .cursor__dot {
+  opacity: 0;
+}
+
+.cursor.is-click .cursor__ring {
+  width: 26px;
+  height: 26px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html.has-custom-cursor,
+  html.has-custom-cursor body,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button,
+  html.has-custom-cursor .work-card__btn,
+  html.has-custom-cursor .lightbox,
+  html.has-custom-cursor .lightbox *,
+  html.has-custom-cursor .video-modal,
+  html.has-custom-cursor .video-modal * {
+    cursor: none;
+  }
+}
+
+/* Textura sutil de papel */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Accesibilidad: movimiento reducido */
+html.i18n-pending [data-i18n],
+html.i18n-pending [data-i18n-html],
+html.i18n-pending [data-i18n-attr] {
+  visibility: hidden;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.is-runing {
+  /* Monocromo: el gris se deriva del color propio del texto, así las runas
+     quedan oscuras sobre fondo claro y claras sobre fondo oscuro. */
+  color: color-mix(in srgb, currentColor 62%, transparent) !important;
+  font-family: 'Segoe UI Historic', 'Noto Sans Runic', var(--font-body) !important;
+  font-variant-ligatures: none;
+}
+
+.is-runing * {
+  color: inherit !important;
+  font-family: 'Segoe UI Historic', 'Noto Sans Runic', var(--font-body) !important;
+  font-variant-ligatures: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

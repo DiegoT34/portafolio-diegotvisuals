@@ -1,0 +1,981 @@
+[
+  {
+    "slug": "mg-0004",
+    "file": "_MG_0004.jpg",
+    "width": 2400,
+    "height": 3600,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-0038",
+    "file": "_MG_0038.jpg",
+    "width": 2274,
+    "height": 3600,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-0056",
+    "file": "_MG_0056.jpg",
+    "width": 2400,
+    "height": 3600,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-0073",
+    "file": "_MG_0073.jpg",
+    "width": 2485,
+    "height": 3600,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-0085",
+    "file": "_MG_0085.jpg",
+    "width": 2789,
+    "height": 2586,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-0113",
+    "file": "_MG_0113.jpg",
+    "width": 2400,
+    "height": 3600,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-0171",
+    "file": "_MG_0171.jpg",
+    "width": 3600,
+    "height": 2491,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-0552",
+    "file": "_MG_0552.png",
+    "width": 2420,
+    "height": 4208,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-1668",
+    "file": "_MG_1668.png",
+    "width": 4175,
+    "height": 2783,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-1676",
+    "file": "_MG_1676.png",
+    "width": 4175,
+    "height": 2783,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-1677",
+    "file": "_MG_1677.png",
+    "width": 4175,
+    "height": 2783,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-1698",
+    "file": "_MG_1698.png",
+    "width": 4272,
+    "height": 2748,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-1738",
+    "file": "_MG_1738.png",
+    "width": 4272,
+    "height": 2848,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-1813",
+    "file": "_MG_1813.png",
+    "width": 3989,
+    "height": 2659,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-1834",
+    "file": "_MG_1834.png",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2098",
+    "file": "_MG_2098.jpg",
+    "width": 4214,
+    "height": 2604,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2112",
+    "file": "_MG_2112.jpg",
+    "width": 4234,
+    "height": 2823,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2135",
+    "file": "_MG_2135.jpg",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2140",
+    "file": "_MG_2140.jpg",
+    "width": 4268,
+    "height": 2541,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2203",
+    "file": "_MG_2203.jpg",
+    "width": 4265,
+    "height": 2843,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2339",
+    "file": "_MG_2339.jpg",
+    "width": 2829,
+    "height": 4028,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2346-1",
+    "file": "_MG_2346 (1).jpg",
+    "width": 4149,
+    "height": 2767,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2397",
+    "file": "_MG_2397.jpg",
+    "width": 4258,
+    "height": 2662,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2414",
+    "file": "_MG_2414.jpg",
+    "width": 2662,
+    "height": 4258,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-2995",
+    "file": "_MG_2995.jpg",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-3319",
+    "file": "_MG_3319.jpg",
+    "width": 2808,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-3325",
+    "file": "_MG_3325.jpg",
+    "width": 2641,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-3378-1",
+    "file": "_MG_3378 (1).jpg",
+    "width": 4090,
+    "height": 2783,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-3398",
+    "file": "_MG_3398.jpg",
+    "width": 3890,
+    "height": 2782,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-3433",
+    "file": "_MG_3433.jpg",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-7651",
+    "file": "_MG_7651.jpg",
+    "width": 2821,
+    "height": 3626,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-7654",
+    "file": "_MG_7654.jpg",
+    "width": 3556,
+    "height": 2371,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-7832-1",
+    "file": "_MG_7832 (1).jpg",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8215",
+    "file": "_MG_8215.jpg",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8234",
+    "file": "_MG_8234.png",
+    "width": 4272,
+    "height": 2235,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8240",
+    "file": "_MG_8240.png",
+    "width": 2751,
+    "height": 4126,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8265",
+    "file": "_MG_8265.png",
+    "width": 4031,
+    "height": 2603,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8268",
+    "file": "_MG_8268.png",
+    "width": 4031,
+    "height": 2603,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8667",
+    "file": "_MG_8667.png",
+    "width": 4272,
+    "height": 2848,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8749",
+    "file": "_MG_8749.png",
+    "width": 2761,
+    "height": 4141,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8839",
+    "file": "_MG_8839.jpg",
+    "width": 2467,
+    "height": 3891,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8854",
+    "file": "_MG_8854.png",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8926",
+    "file": "_MG_8926.jpg",
+    "width": 4081,
+    "height": 2721,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-8963",
+    "file": "_MG_8963.png",
+    "width": 4272,
+    "height": 2848,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-9033",
+    "file": "_MG_9033.jpg",
+    "width": 2653,
+    "height": 4081,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "mg-9769",
+    "file": "_MG_9769.jpg",
+    "width": 2512,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc00289",
+    "file": "DSC00289.jpg",
+    "width": 3056,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc00855",
+    "file": "DSC00855.jpg",
+    "width": 4592,
+    "height": 3056,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc00860",
+    "file": "DSC00860.jpg",
+    "width": 1838,
+    "height": 2428,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc00928",
+    "file": "DSC00928.jpg",
+    "width": 3056,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc00942",
+    "file": "DSC00942.jpg",
+    "width": 4424,
+    "height": 3056,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc00952",
+    "file": "DSC00952.jpg",
+    "width": 3056,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc01001",
+    "file": "DSC01001.jpg",
+    "width": 4592,
+    "height": 3056,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc01203",
+    "file": "DSC01203.jpg",
+    "width": 3033,
+    "height": 4558,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc01775",
+    "file": "DSC01775.jpg",
+    "width": 3430,
+    "height": 2399,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc01782",
+    "file": "DSC01782.jpg",
+    "width": 3056,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc01838",
+    "file": "DSC01838.jpg",
+    "width": 3056,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc01843",
+    "file": "DSC01843.jpg",
+    "width": 2720,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc02266",
+    "file": "DSC02266.jpg",
+    "width": 3056,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc02272",
+    "file": "DSC02272.jpg",
+    "width": 2895,
+    "height": 4331,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc02285",
+    "file": "DSC02285.jpg",
+    "width": 2916,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc02444",
+    "file": "DSC02444.jpg",
+    "width": 4592,
+    "height": 3056,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc02744",
+    "file": "DSC02744.jpg",
+    "width": 3056,
+    "height": 3915,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc02759",
+    "file": "DSC02759.jpg",
+    "width": 2921,
+    "height": 4344,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc03373",
+    "file": "DSC03373.jpg",
+    "width": 2631,
+    "height": 3790,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc03398",
+    "file": "DSC03398.jpg",
+    "width": 2689,
+    "height": 4155,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc03435",
+    "file": "DSC03435.jpg",
+    "width": 2383,
+    "height": 3188,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc03524",
+    "file": "DSC03524.jpg",
+    "width": 2803,
+    "height": 3625,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc03649",
+    "file": "DSC03649.jpg",
+    "width": 3056,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04142",
+    "file": "DSC04142.jpg",
+    "width": 3056,
+    "height": 3994,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04149",
+    "file": "DSC04149.jpg",
+    "width": 3033,
+    "height": 3326,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04160",
+    "file": "DSC04160.jpg",
+    "width": 3933,
+    "height": 2924,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04163",
+    "file": "DSC04163.jpg",
+    "width": 4247,
+    "height": 2924,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04204",
+    "file": "DSC04204.jpg",
+    "width": 3051,
+    "height": 4584,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04207",
+    "file": "DSC04207.jpg",
+    "width": 2619,
+    "height": 4592,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04278",
+    "file": "DSC04278.jpg",
+    "width": 4573,
+    "height": 3043,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04306",
+    "file": "DSC04306.jpg",
+    "width": 3047,
+    "height": 4579,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc04324",
+    "file": "DSC04324.jpg",
+    "width": 2895,
+    "height": 4470,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc06027",
+    "file": "DSC06027.jpg",
+    "width": 4592,
+    "height": 2576,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "dsc08882",
+    "file": "DSC08882.jpg",
+    "width": 3676,
+    "height": 2955,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-1671",
+    "file": "IMG_1671.jpg",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-20241006-145423-624",
+    "file": "IMG_20241006_145423_624.jpg",
+    "width": 2848,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-20241006-145424-528",
+    "file": "IMG_20241006_145424_528.jpg",
+    "width": 2548,
+    "height": 4272,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-20241110-180216-591",
+    "file": "IMG_20241110_180216_591.png",
+    "width": 1820,
+    "height": 2516,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-20241201-003423-664",
+    "file": "IMG_20241201_003423_664.png",
+    "width": 4272,
+    "height": 2848,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-20241201-012441-055",
+    "file": "IMG_20241201_012441_055.png",
+    "width": 3770,
+    "height": 2821,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-20241201-012441-536",
+    "file": "IMG_20241201_012441_536.png",
+    "width": 4272,
+    "height": 2848,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-20241201-012441-550",
+    "file": "IMG_20241201_012441_550.png",
+    "width": 4254,
+    "height": 2499,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  },
+  {
+    "slug": "img-4438-01",
+    "file": "IMG_4438-01.jpeg",
+    "width": 3670,
+    "height": 2222,
+    "variants": [
+      480,
+      1000,
+      1600
+    ]
+  }
+]

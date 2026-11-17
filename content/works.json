@@ -1,0 +1,493 @@
+{
+  "categories": [
+    {
+      "id": "todo"
+    },
+    {
+      "id": "retrato"
+    },
+    {
+      "id": "diseno-grafico-y-branding"
+    },
+    {
+      "id": "bodas"
+    },
+    {
+      "id": "eventos"
+    },
+    {
+      "id": "producto"
+    },
+    {
+      "id": "conciertos"
+    },
+    {
+      "id": "urbano"
+    },
+    {
+      "id": "naturaleza"
+    }
+  ],
+  "items": [
+    {
+      "slug": "mg-0171",
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0085",
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0004",
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0038",
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-0113",
+      "cat": "eventos"
+    },
+    {
+      "slug": "img-20241110-180216-591",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-0552",
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-1668",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-1676",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-1677",
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "mg-1698",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-1738",
+      "cat": "producto"
+    },
+    {
+      "slug": "mg-1813",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-1834",
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-2098",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-2112",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-2135",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-2140",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-2203",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-2339",
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "mg-2346-1",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-2397",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-2414",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-2995",
+      "cat": "eventos"
+    },
+    {
+      "slug": "mg-3319",
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-3325",
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-3378-1",
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-3398",
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-3433",
+      "cat": "bodas"
+    },
+    {
+      "slug": "mg-7651",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-7654",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-7832-1",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-8215",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-8234",
+      "cat": "urbano"
+    },
+    {
+      "slug": "mg-8240",
+      "cat": "producto"
+    },
+    {
+      "slug": "mg-8265",
+      "cat": "producto"
+    },
+    {
+      "slug": "mg-8268",
+      "cat": "producto"
+    },
+    {
+      "slug": "mg-8667",
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "mg-8749",
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "mg-8839",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-8854",
+      "cat": "retrato"
+    },
+    {
+      "slug": "mg-8926",
+      "cat": "conciertos"
+    },
+    {
+      "slug": "mg-8963",
+      "cat": "conciertos"
+    },
+    {
+      "slug": "mg-9033",
+      "cat": "conciertos"
+    },
+    {
+      "slug": "mg-9769",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc00289",
+      "cat": "bodas"
+    },
+    {
+      "slug": "dsc00855",
+      "cat": "urbano"
+    },
+    {
+      "slug": "dsc00860",
+      "cat": "naturaleza"
+    },
+    {
+      "slug": "dsc00928",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc00942",
+      "cat": "urbano"
+    },
+    {
+      "slug": "dsc00952",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc01001",
+      "cat": "urbano"
+    },
+    {
+      "slug": "dsc01203",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc01775",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc01782",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc01838",
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc01843",
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc02266",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc02272",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc02285",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc02444",
+      "cat": "eventos"
+    },
+    {
+      "slug": "dsc02744",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc02759",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03373",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03398",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03435",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03524",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc03649",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc04142",
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04149",
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04160",
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04163",
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04204",
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04207",
+      "cat": "producto"
+    },
+    {
+      "slug": "dsc04278",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc04306",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc04324",
+      "cat": "retrato"
+    },
+    {
+      "slug": "dsc06027",
+      "cat": "urbano"
+    },
+    {
+      "slug": "img-1671",
+      "cat": "retrato"
+    },
+    {
+      "slug": "img-20241006-145423-624",
+      "cat": "retrato"
+    },
+    {
+      "slug": "img-20241006-145424-528",
+      "cat": "retrato"
+    },
+    {
+      "slug": "img-20241201-003423-664",
+      "cat": "conciertos"
+    },
+    {
+      "slug": "img-20241201-012441-055",
+      "cat": "conciertos"
+    },
+    {
+      "slug": "img-20241201-012441-536",
+      "cat": "conciertos"
+    },
+    {
+      "slug": "img-20241201-012441-550",
+      "cat": "conciertos"
+    },
+    {
+      "slug": "img-4438-01",
+      "cat": "urbano"
+    },
+    {
+      "slug": "1-1",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "ayden",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "prestamos-alexis",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "flyer-combo-1kg",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "0e42d1d1b4c65b1a416a66a9319ff95d",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "box-sticker-mockup",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "brand-lelath",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "camisa-2",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "camisa",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "curso-photoshop-entrenamiento",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "delivery-2",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "di-maria",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "diseno-4",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "diseno-postres",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "el-gordito-del-sabor-flyer",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "flyer-combo-2kg",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "free-round-coasters-design-psd-mockups",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "free-id-holder-mockup-ayden",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "img-20240906-205111-868",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "img-20240906-205112-053",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "img-20240906-205112-402",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "img-20240916-232241-285",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "3x3-48-und",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "jadesing",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "messi",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "nombre",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "sticker",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "ronaldo",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "tendencia-deportiva-logo",
+      "cat": "diseno-grafico-y-branding"
+    }
+  ]
+}

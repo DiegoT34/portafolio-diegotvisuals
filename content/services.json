@@ -1,0 +1,93 @@
+[
+  {
+    "id": "portrait",
+    "media": [
+      {
+        "type": "image",
+        "slug": "mg-2346-1"
+      },
+      {
+        "type": "image",
+        "slug": "dsc01775"
+      }
+    ],
+    "rotate": {
+      "range": [
+        3000,
+        5000
+      ]
+    }
+  },
+  {
+    "id": "wedding",
+    "media": [
+      {
+        "type": "image",
+        "slug": "mg-3378-1"
+      },
+      {
+        "type": "image",
+        "slug": "mg-3325"
+      },
+      {
+        "type": "image",
+        "slug": "mg-3319"
+      }
+    ],
+    "rotate": {
+      "interval": 2000
+    }
+  },
+  {
+    "id": "video",
+    "media": [
+      {
+        "type": "video",
+        "src": "/video/reel-1.mp4",
+        "poster": "/video/reel-1.jpg",
+        "version": 2
+      },
+      {
+        "type": "video",
+        "src": "/video/reel-2.mp4",
+        "poster": "/video/reel-2.jpg",
+        "version": 2
+      },
+      {
+        "type": "image",
+        "slug": "edicion"
+      }
+    ],
+    "rotate": {
+      "range": [
+        3000,
+        5000
+      ]
+    }
+  },
+  {
+    "id": "design",
+    "media": [
+      {
+        "type": "image",
+        "slug": "diseno-grafico"
+      },
+      {
+        "type": "image",
+        "slug": "branding"
+      }
+    ],
+    "rotate": {
+      "interval": 1500
+    }
+  },
+  {
+    "id": "film",
+    "media": [
+      {
+        "type": "image",
+        "slug": "mg-8926"
+      }
+    ]
+  }
+]
