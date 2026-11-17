@@ -35,6 +35,7 @@ export async function runDeployJob({
   publishImpl,
   deployImpl,
   onPhase = () => {},
+  gitSync = null,
 } = {}) {
   const job = jobs.get(id);
   if (!job) throw new Error('Trabajo no encontrado.');
@@ -46,10 +47,18 @@ export async function runDeployJob({
       root,
       onPhase: (phase, progress, message) => emit(id, onPhase, phase, progress, message),
     });
+    let synced = null;
+    if (gitSync) {
+      try {
+        synced = await gitSync({ root });
+      } catch (error) {
+        synced = { committed: false, pushed: false, output: [], error: error.message };
+      }
+    }
     emit(id, onPhase, 'listo', 100, 'Publicado.');
     job.done = true;
-    job.result = result;
-    return result;
+    job.result = { ...result, gitSync: synced };
+    return job.result;
   } catch (error) {
     job.error = error.message;
     emit(id, onPhase, 'error', job.progress, error.message);

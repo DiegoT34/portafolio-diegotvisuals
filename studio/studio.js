@@ -650,7 +650,11 @@ async function publishNow() {
         netlifyStatus = job.result?.status ?? netlifyStatus;
         deployCount.textContent = `${netlifyStatus.remaining}/${netlifyStatus.limit}`;
         showDeploy(job.result);
-        toast('Publicado en Netlify.');
+        if (job.result?.gitSync?.error) {
+          toast(`Publicado, pero el repo no se actualizó: ${job.result.gitSync.error}`);
+        } else {
+          toast('Publicado en Netlify y repositorio actualizado.');
+        }
       }
       await refreshNetlifyStatus();
       deployButton.disabled = false;

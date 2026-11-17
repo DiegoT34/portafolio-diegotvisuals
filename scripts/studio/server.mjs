@@ -11,6 +11,7 @@ import { validateContent } from './validate.mjs';
 import { buildPreflight } from './preflight.mjs';
 import { publish, previewArgs } from './publish.mjs';
 import { createJob, runDeployJob, getJob } from './deploy-job.mjs';
+import { gitSync as syncGitRepo } from './git-sync.mjs';
 import { assertInside } from './paths.mjs';
 import { syncLibrary } from './library.mjs';
 import { probe, encodeImage } from './ffmpeg.mjs';
@@ -140,6 +141,7 @@ export async function startStudioServer({
             root,
             publishImpl: deps.publishImpl ?? publish,
             deployImpl: (args) => deployToNetlify({ root, ...netlifyDeps, ...args }),
+            gitSync: deps.gitSync ?? ((args) => syncGitRepo(args)),
             onPhase: () => {},
           }).catch(() => {});
           return send(res, 200, { id });

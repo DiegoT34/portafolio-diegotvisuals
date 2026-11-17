@@ -72,5 +72,12 @@ export function buildPreflight({ content, library, status = {}, dirtyKeys = [], 
     info.push(check('last-deploy', 'Última subida registrada', 1, status.lastDeploy.at, ['ajustes']));
   }
 
+  info.push({
+    id: 'git-sync',
+    label: 'Al publicar se actualizará el repositorio privado',
+    count: 1,
+    detail: '',
+  });
+
   return { blocking, warnings: notices, info };
 }

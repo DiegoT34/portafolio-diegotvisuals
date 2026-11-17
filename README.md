@@ -33,7 +33,10 @@ foto de la biblioteca. La cabecera avisa si hay cambios sin publicar, y el
 estudio recuerda panel, idioma, filtro y scroll. Las subidas muestran un mini
 panel con total, completadas y pendientes, y **Subir** abre un checklist antes
 de publicar con historial y restauración de deploys. Guarda un borrador local
-en traducción asistida por IA con DeepL (bajo demanda y con confirmación).
+- **Historial y respaldo:** el proyecto se publica en Netlify y, si el deploy
+  termina bien, se actualiza el repo privado de GitHub automáticamente.
+- **Subida visible:** el panel muestra las fases reales del deploy.
+- **Edición en vivo:** lo que escribes se ve en la vista previa al momento.
 
 Guía completa: [`docs/studio.md`](docs/studio.md).
 

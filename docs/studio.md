@@ -118,6 +118,21 @@ traducciones pendientes, servicios, casos y reels. Cada tarjeta abre su panel.
   activo; en Traducciones, **Copiar EN → PT** rellena los pendientes desde el
   inglés. Ambas acciones se deshacen de una vez.
 
+## Edición en vivo y respaldo
+
+Al escribir en un campo, la vista previa muestra el texto al instante, hace
+scroll a esa zona y la resalta. Si el iframe estaba recargando, el cambio se
+aplica al cargar.
+
+Durante la subida a Netlify aparece un panel con los pasos reales (construyendo,
+preparando, creando deploy, subiendo, esperando y listo), barra de progreso y
+animaciones de carga, éxito y error.
+
+El proyecto tiene un repositorio privado en GitHub. Al publicar correctamente
+se hace commit y push automático; si el push falla se muestra un aviso sin
+deshacer el deploy. El historial de Git está en `D:\portafolio-git.git` porque
+la unidad C: se quedó sin espacio, y el enlace `.git` apunta allí.
+
 ## Traducción automática (IA)
 
 En **Ajustes → Traducción automática (IA)** pega una clave de **DeepL** y pulsa
