@@ -121,6 +121,8 @@ export default {
         textField({
           label: 'Etiqueta',
           value: contact.eyebrow,
+          path: 'contact.eyebrow',
+          onLive: ctx.previewText,
           reference: ref(esContact.eyebrow),
           onCopy: copy(esContact.eyebrow),
           onChange: (value) => updateI18n('contact.eyebrow', value),
@@ -128,6 +130,8 @@ export default {
         titleField({
           label: 'Título',
           value: contact.titleHtml,
+          path: 'contact.titleHtml',
+          onLive: ctx.previewText,
           reference: ref(esContact.titleHtml),
           onCopy: copy(esContact.titleHtml),
           onChange: (value) => updateI18n('contact.titleHtml', value),
@@ -135,6 +139,8 @@ export default {
         textField({
           label: 'Llamada',
           value: contact.label,
+          path: 'contact.label',
+          onLive: ctx.previewText,
           reference: ref(esContact.label),
           onCopy: copy(esContact.label),
           onChange: (value) => updateI18n('contact.label', value),
@@ -143,6 +149,8 @@ export default {
           label: 'Nota',
           value: contact.note,
           multiline: true,
+          path: 'contact.note',
+          onLive: ctx.previewText,
           reference: ref(esContact.note),
           onCopy: copy(esContact.note),
           onChange: (value) => updateI18n('contact.note', value),
@@ -150,6 +158,8 @@ export default {
         textField({
           label: 'Botón de CV',
           value: contact.downloadCv,
+          path: 'contact.downloadCv',
+          onLive: ctx.previewText,
           reference: ref(esContact.downloadCv),
           onCopy: copy(esContact.downloadCv),
           onChange: (value) => updateI18n('contact.downloadCv', value),
@@ -157,6 +167,8 @@ export default {
         textField({
           label: 'Etiqueta del QR',
           value: contact.qrLabel,
+          path: 'contact.qrLabel',
+          onLive: ctx.previewText,
           reference: ref(esContact.qrLabel),
           onCopy: copy(esContact.qrLabel),
           onChange: (value) => updateI18n('contact.qrLabel', value),
@@ -164,6 +176,8 @@ export default {
         textField({
           label: 'Texto del QR',
           value: contact.qrText,
+          path: 'contact.qrText',
+          onLive: ctx.previewText,
           reference: ref(esContact.qrText),
           onCopy: copy(esContact.qrText),
           onChange: (value) => updateI18n('contact.qrText', value),
@@ -171,6 +185,8 @@ export default {
         textField({
           label: 'Marquesina',
           value: contact.marquee,
+          path: 'contact.marquee',
+          onLive: ctx.previewText,
           reference: ref(esContact.marquee),
           onCopy: copy(esContact.marquee),
           onChange: (value) => updateI18n('contact.marquee', value),
@@ -182,6 +198,8 @@ export default {
           textField({
             label: `Tarjeta · ${card}`,
             value: contact.cards?.[card] ?? '',
+            path: `contact.cards.${card}`,
+            onLive: ctx.previewText,
             reference: ref(esValue),
             onCopy: copy(esValue),
             onChange: (value) => updateI18n(`contact.cards.${card}`, value),

@@ -134,6 +134,8 @@ export default {
           const label = textField({
             label: `Nombre traducido (${lang.toUpperCase()})`,
             value: state().i18n[lang].skills.ai[tool.nameKey] ?? '',
+            path: `skills.ai.${tool.nameKey}.name`,
+            onLive: ctx.previewText,
             onChange: (value) =>
               ctx.store.update('i18n', (i18n) => {
                 i18n[lang].skills.ai[tool.nameKey] = value;
@@ -187,6 +189,8 @@ export default {
             textField({
               label: code.toUpperCase(),
               value: state().i18n[code].skills.soft[key] ?? '',
+              path: `skills.soft.${key}`,
+              onLive: ctx.previewText,
               onChange: (value) =>
                 ctx.store.update('i18n', (i18n) => {
                   i18n[code].skills.soft[key] = value;
@@ -220,6 +224,8 @@ export default {
             textField({
               label: code.toUpperCase(),
               value: state().i18n[code].skills.tools[key]?.area ?? '',
+              path: `skills.tools.${key}.area`,
+              onLive: ctx.previewText,
               onChange: (value) =>
                 ctx.store.update('i18n', (i18n) => {
                   i18n[code].skills.tools[key].area = value;
@@ -256,6 +262,8 @@ export default {
             textField({
               label: level,
               value: state().i18n[code].skills.levels?.[level] ?? '',
+              path: `skills.levels.${level}`,
+              onLive: ctx.previewText,
               onChange: (value) =>
                 ctx.store.update('i18n', (i18n) => {
                   i18n[code].skills.levels[level] = value;

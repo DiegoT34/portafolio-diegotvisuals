@@ -85,6 +85,20 @@ test('applyText actualiza nodos i18n, html y atributos', () => {
   assert.equal(nodes.get('work.titleHtml').innerHTML, 'Nuevo <em>título</em>');
 });
 
+test('applyText resuelve rutas dinámicas de servicios y casos', () => {
+  const { frame, nodes } = fakeTextFrame();
+  nodes.set('services.items.portrait.title', {
+    key: 'services.items.portrait.title',
+    textContent: '',
+    style: {},
+    dataset: {},
+    scrollIntoView() {},
+  });
+  const controller = createPreviewController({ getFrame: () => frame });
+  controller.applyText('services.items.portrait.title', 'Retrato en vivo');
+  assert.equal(nodes.get('services.items.portrait.title').textContent, 'Retrato en vivo');
+});
+
 test('applyText no falla si no existe el nodo', () => {
   const { frame } = fakeTextFrame();
   const controller = createPreviewController({ getFrame: () => frame });

@@ -117,6 +117,8 @@ export default {
           textField({
             label: `Título (${lang.toUpperCase()})`,
             value: item.title,
+            path: `reels.items.${id}.title`,
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esItem.title ?? '',
             onCopy: lang === 'es' ? null : () => esItem.title ?? '',
             onChange: (value) =>
@@ -127,6 +129,8 @@ export default {
           textField({
             label: `Categoría (${lang.toUpperCase()})`,
             value: item.category,
+            path: `reels.items.${id}.category`,
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esItem.category ?? '',
             onCopy: lang === 'es' ? null : () => esItem.category ?? '',
             onChange: (value) =>

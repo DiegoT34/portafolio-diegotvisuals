@@ -334,6 +334,8 @@ export default {
             label: `Texto alternativo (${lang.toUpperCase()})`,
             value: state().i18n[lang].worksAlts?.[slug] ?? '',
             multiline: true,
+            path: `worksAlts.${slug}`,
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esValue,
             onCopy: lang === 'es' ? null : () => esValue,
             onChange: (value) => {
@@ -366,6 +368,8 @@ export default {
           textField({
             label: 'Etiqueta',
             value: state().i18n[lang].work.eyebrow,
+            path: 'work.eyebrow',
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esWork.eyebrow,
             onCopy: lang === 'es' ? null : () => esWork.eyebrow,
             onChange: (value) =>
@@ -376,6 +380,8 @@ export default {
           titleField({
             label: 'Título',
             value: state().i18n[lang].work.titleHtml,
+            path: 'work.titleHtml',
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esWork.titleHtml,
             onCopy: lang === 'es' ? null : () => esWork.titleHtml,
             onChange: (value) =>
@@ -387,6 +393,8 @@ export default {
             label: 'Párrafo de entrada',
             value: state().i18n[lang].work.lead,
             multiline: true,
+            path: 'work.lead',
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esWork.lead,
             onCopy: lang === 'es' ? null : () => esWork.lead,
             onChange: (value) =>
@@ -398,6 +406,8 @@ export default {
             label: 'Nota',
             value: state().i18n[lang].work.note,
             multiline: true,
+            path: 'work.note',
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esWork.note,
             onCopy: lang === 'es' ? null : () => esWork.note,
             onChange: (value) =>

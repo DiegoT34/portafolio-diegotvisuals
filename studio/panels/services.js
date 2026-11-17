@@ -65,6 +65,8 @@ export default {
           textField({
             label: `Título (${lang.toUpperCase()})`,
             value: item.title ?? '',
+            path: `services.items.${service.id}.title`,
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esItem.title ?? '',
             onCopy: lang === 'es' ? null : () => esItem.title ?? '',
             onChange: (value) =>
@@ -86,6 +88,8 @@ export default {
             label: 'Descripción',
             value: item.description ?? '',
             multiline: true,
+            path: `services.items.${service.id}.description`,
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esItem.description ?? '',
             onCopy: lang === 'es' ? null : () => esItem.description ?? '',
             onChange: (value) =>
@@ -96,6 +100,9 @@ export default {
           chipsField({
             label: 'Tags',
             values: item.tags ?? [],
+            path: `services.items.${service.id}.tags`,
+            onLive: (path, values) =>
+              values.forEach((value, index) => ctx.previewText(`${path}.${index}`, value)),
             reference: lang === 'es' ? null : esItem.tags ?? [],
             onCopy: lang === 'es' ? null : () => esItem.tags ?? [],
             onChange: (values) =>

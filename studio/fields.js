@@ -119,6 +119,8 @@ export function chipsField({
   onChange,
   reference = null,
   onCopy = null,
+  path = '',
+  onLive = null,
 }) {
   const wrapper = document.createElement('div');
   wrapper.className = 'field';
@@ -128,6 +130,10 @@ export function chipsField({
   list.className = 'chips';
   let current = [...values];
   let warning = null;
+  const commit = () => {
+    onChange([...current]);
+    if (path && onLive) onLive(path, [...current]);
+  };
   const validateTags = () => {
     if (!reference) return;
     const result = validateField({ value: current, rule: 'tagCount', reference });
@@ -152,7 +158,7 @@ export function chipsField({
         const [item] = next.splice(index, 1);
         next.splice(to, 0, item);
         current = next;
-        onChange([...current]);
+        commit();
         render();
       };
       const up = document.createElement('button');
@@ -168,7 +174,7 @@ export function chipsField({
       remove.textContent = '×';
       remove.addEventListener('click', () => {
         current = current.filter((_, position) => position !== index);
-        onChange([...current]);
+        commit();
         render();
       });
       chip.append(up, down, remove);
@@ -181,7 +187,7 @@ export function chipsField({
       const value = prompt(`${label}: nuevo valor`);
       if (!value) return;
       current = [...current, value];
-      onChange([...current]);
+      commit();
       render();
     });
     list.append(add);
@@ -195,7 +201,7 @@ export function chipsField({
     wrapper.append(
       copyButton(onCopy, (next) => {
         current = Array.isArray(next) ? [...next] : [];
-        onChange([...current]);
+        commit();
         render();
       })
     );

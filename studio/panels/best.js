@@ -83,6 +83,8 @@ export default {
           textField({
             label: `Título (${lang.toUpperCase()})`,
             value: copy.title ?? '',
+            path: `best.items.${item.id}.title`,
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esCopy.title ?? '',
             onCopy: lang === 'es' ? null : () => esCopy.title ?? '',
             onChange: (value) =>
@@ -93,6 +95,8 @@ export default {
           textField({
             label: 'Categoría',
             value: copy.category ?? '',
+            path: `best.items.${item.id}.category`,
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esCopy.category ?? '',
             onCopy: lang === 'es' ? null : () => esCopy.category ?? '',
             onChange: (value) =>
@@ -114,6 +118,8 @@ export default {
             label: 'Descripción',
             value: copy.description ?? '',
             multiline: true,
+            path: `best.items.${item.id}.description`,
+            onLive: ctx.previewText,
             reference: lang === 'es' ? '' : esCopy.description ?? '',
             onCopy: lang === 'es' ? null : () => esCopy.description ?? '',
             onChange: (value) =>
@@ -124,6 +130,9 @@ export default {
           chipsField({
             label: 'Tags',
             values: copy.tags ?? [],
+            path: `best.items.${item.id}.tags`,
+            onLive: (path, values) =>
+              values.forEach((value, index) => ctx.previewText(`${path}.${index}`, value)),
             reference: lang === 'es' ? null : esCopy.tags ?? [],
             onCopy: lang === 'es' ? null : () => esCopy.tags ?? [],
             onChange: (values) =>

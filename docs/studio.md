@@ -121,8 +121,11 @@ traducciones pendientes, servicios, casos y reels. Cada tarjeta abre su panel.
 ## Edición en vivo y respaldo
 
 Al escribir en un campo, la vista previa muestra el texto al instante, hace
-scroll a esa zona y la resalta. Si el iframe estaba recargando, el cambio se
-aplica al cargar.
+scroll a esa zona y la resalta. Funciona en todos los paneles con textos:
+Inicio, Trabajo, Reels, Servicios, Mejores, Skills, Sobre mí, Contacto y
+Traducciones, incluidos los tags y los alts. Si el iframe estaba recargando, el
+cambio se aplica al cargar. Si la vista previa está oculta, no puede desplazarse:
+actívala con **Mostrar vista** o el modo flotante.
 
 Durante la subida a Netlify aparece un panel con los pasos reales (construyendo,
 preparando, creando deploy, subiendo, esperando y listo), barra de progreso y

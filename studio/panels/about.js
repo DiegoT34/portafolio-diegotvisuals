@@ -56,6 +56,8 @@ export default {
         textField({
           label: 'Etiqueta',
           value: about.eyebrow,
+          path: 'about.eyebrow',
+          onLive: ctx.previewText,
           reference: ref(esAbout.eyebrow),
           onCopy: copy(esAbout.eyebrow),
           onChange: (value) => update('about.eyebrow', value),
@@ -63,6 +65,8 @@ export default {
         titleField({
           label: 'Título',
           value: about.titleHtml,
+          path: 'about.titleHtml',
+          onLive: ctx.previewText,
           reference: ref(esAbout.titleHtml),
           onCopy: copy(esAbout.titleHtml),
           onChange: (value) => update('about.titleHtml', value),
@@ -70,6 +74,8 @@ export default {
         textField({
           label: 'Pie de foto',
           value: about.caption,
+          path: 'about.caption',
+          onLive: ctx.previewText,
           reference: ref(esAbout.caption),
           onCopy: copy(esAbout.caption),
           onChange: (value) => update('about.caption', value),
@@ -87,6 +93,8 @@ export default {
             label: `Párrafo ${index + 1}`,
             value: paragraph,
             multiline: true,
+            path: `about.paragraphs.${index}`,
+            onLive: ctx.previewText,
             reference: ref(esParagraph),
             onCopy: copy(esParagraph),
             onChange: (value) =>
@@ -107,6 +115,8 @@ export default {
           textField({
             label: id,
             value: about.stats?.[id] ?? '',
+            path: `about.stats.${id}`,
+            onLive: ctx.previewText,
             reference: ref(esValue),
             onCopy: copy(esValue),
             onChange: (value) => update(`about.stats.${id}`, value),
@@ -154,6 +164,8 @@ export default {
           textField({
             label: `${key} · título`,
             value: about.pillars?.[key]?.title ?? '',
+            path: `about.pillars.${key}.title`,
+            onLive: ctx.previewText,
             reference: ref(esTitle),
             onCopy: copy(esTitle),
             onChange: (value) => update(`about.pillars.${key}.title`, value),
@@ -162,6 +174,8 @@ export default {
             label: `${key} · texto`,
             value: about.pillars?.[key]?.text ?? '',
             multiline: true,
+            path: `about.pillars.${key}.text`,
+            onLive: ctx.previewText,
             reference: ref(esText),
             onCopy: copy(esText),
             onChange: (value) => update(`about.pillars.${key}.text`, value),
