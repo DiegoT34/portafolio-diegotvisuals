@@ -799,8 +799,8 @@
 .float-card {
   flex: none;
   margin-right: 1rem;
-  border: 3px solid rgba(255, 255, 255, 0.32);
-  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 22%;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.07);
   backdrop-filter: blur(6px) saturate(120%);
