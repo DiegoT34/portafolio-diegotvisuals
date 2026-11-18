@@ -70,6 +70,14 @@
   <body class="is-loading">
     <a class="skip-link" href="#contenido" data-i18n="a11y.skip">Saltar al contenido</a>
 
+    <!-- Ojo de pez muy suave para las miniaturas del carrusel flotante -->
+    <svg class="fisheye-defs" aria-hidden="true" focusable="false" width="0" height="0">
+      <filter id="fisheye" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+        <feImage href="/img/fisheye-map.png" result="lens" />
+        <feDisplacementMap in="SourceGraphic" in2="lens" scale="45" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+
     <div class="grain" aria-hidden="true"></div>
 
     <header class="site-header">
