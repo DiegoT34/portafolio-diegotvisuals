@@ -1,13 +1,22 @@
 import libraryData from '../../content/library.json' with { type: 'json' };
 import { site } from '../data/site.js';
 import { works, getWorkImage } from '../data/works.js';
-import { t } from '../i18n/index.js';
+import { t, bindAttr } from '../i18n/index.js';
 import { prefersReducedMotion } from './scroll.js';
 import {
   floatConfig,
   selectFloatPhotos,
   duplicateForLoop,
 } from '../data/float-carousel.js';
+
+// Las fotos que solo están en la biblioteca pueden no tener alt en worksAlts.
+// t() devuelve la propia clave cuando falta, así que se detecta ese caso y se
+// usa una etiqueta genérica con el slug. Al registrar bindAttr, el texto se
+// re-traduce igual que el resto del sitio al cambiar de idioma.
+const altBinding = (slug) => {
+  const key = `worksAlts.${slug}`;
+  return t(key) === key ? { key: 'work.floatAlt', vars: { slug } } : { key, vars: {} };
+};
 
 /**
  * Carrusel flotante infinito bajo la galería de Trabajo.
@@ -29,15 +38,15 @@ export function initFloatCarousel({ lightbox } = {}) {
     slug: photo.slug,
     w: photo.w,
     h: photo.h,
-    alt: t(`worksAlts.${photo.slug}`) || photo.slug,
   }));
 
   rail.hidden = false;
   rail.style.setProperty('--float-speed', `${config.speed}s`);
-  rail.style.setProperty('--float-size', `${config.size}px`);
+  rail.style.setProperty('--float-size-config', `${config.size}px`);
 
   const fragment = document.createDocumentFragment();
   duplicateForLoop(items).forEach((item, index) => {
+    const alt = altBinding(item.slug);
     const card = document.createElement('div');
     card.className = 'float-card';
     // Un ciclo completo de vaivén repartido entre todas las fotos: así se ve
@@ -51,7 +60,7 @@ export function initFloatCarousel({ lightbox } = {}) {
     button.type = 'button';
     button.className = 'float-card__btn';
     button.dataset.index = String(index);
-    button.setAttribute('aria-label', item.alt);
+    bindAttr(button, 'aria-label', alt.key, alt.vars);
 
     const picture = document.createElement('picture');
     const source = document.createElement('source');
@@ -60,9 +69,9 @@ export function initFloatCarousel({ lightbox } = {}) {
 
     const img = document.createElement('img');
     img.src = getWorkImage(item.slug, 480, 'webp');
-    img.alt = item.alt;
     img.loading = 'lazy';
     img.decoding = 'async';
+    bindAttr(img, 'alt', alt.key, alt.vars);
 
     picture.append(source, img);
     button.append(picture);

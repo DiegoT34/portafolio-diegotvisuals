@@ -781,6 +781,7 @@
 /* ---------- Carrusel flotante de fotos ---------- */
 
 .float-rail {
+  --float-size: var(--float-size-config, 96px);
   overflow: hidden;
   margin-top: clamp(2rem, 4vw, 3.4rem);
   padding: 1.4rem 0;

@@ -59,6 +59,14 @@ test('selectFloatPhotos baraja con rng inyectable y respeta slugs', () => {
     ['b', 'd']
   );
 
+  const repeated = selectFloatPhotos({
+    library,
+    works,
+    config: { ...config, slugs: ['b', 'b', 'd', 'd'] },
+    rng: () => 0.5,
+  });
+  assert.equal(new Set(repeated.map((item) => item.slug)).size, repeated.length);
+
   const onlyWorks = selectFloatPhotos({
     library,
     works,

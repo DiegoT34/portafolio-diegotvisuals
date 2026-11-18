@@ -78,7 +78,8 @@
     "countPartial": {
       "one": "{shown} of 1 photo",
       "other": "{shown} of {count} photos"
-    }
+    },
+    "floatAlt": "Photo {slug}"
   },
   "reels": {
     "eyebrow": "Vertical formats",
@@ -520,6 +521,11 @@
     "ronaldo": "Ronaldo",
     "sticker": "STICKER",
     "tendencia-deportiva-logo": "SPORTS TREND LOGO",
-    "0e42d1d1b4c65b1a416a66a9319ff95d": "The DGa"
+    "0e42d1d1b4c65b1a416a66a9319ff95d": "The DGa",
+    "mg-0056": "Image mg-0056",
+    "mg-0073": "Image mg-0073",
+    "branding": "Branding image",
+    "diseno-grafico": "Graphic design image",
+    "edicion": "Editing image"
   }
 }

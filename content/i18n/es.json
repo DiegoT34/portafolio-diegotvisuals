@@ -78,7 +78,8 @@
     "countPartial": {
       "one": "{shown} de 1 fotografía",
       "other": "{shown} de {count} fotografías"
-    }
+    },
+    "floatAlt": "Fotografía {slug}"
   },
   "reels": {
     "eyebrow": "Formatos verticales",
@@ -520,6 +521,11 @@
     "ronaldo": "ronaldo",
     "sticker": "STICKER",
     "tendencia-deportiva-logo": "TENDENCIA DEPORTIVA LOGO",
-    "0e42d1d1b4c65b1a416a66a9319ff95d": "0e42d1d1b4c65b1a416a66a9319ff95d"
+    "0e42d1d1b4c65b1a416a66a9319ff95d": "0e42d1d1b4c65b1a416a66a9319ff95d",
+    "mg-0056": "Imagen mg-0056",
+    "mg-0073": "Imagen mg-0073",
+    "branding": "Imagen de branding",
+    "diseno-grafico": "Imagen de diseño gráfico",
+    "edicion": "Imagen de edición"
   }
 }

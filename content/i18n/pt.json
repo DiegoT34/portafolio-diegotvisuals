@@ -78,7 +78,8 @@
     "countPartial": {
       "one": "{shown} de 1 fotografia",
       "other": "{shown} de {count} fotografias"
-    }
+    },
+    "floatAlt": "Fotografia {slug}"
   },
   "reels": {
     "eyebrow": "Formatos verticais",
@@ -520,6 +521,11 @@
     "ronaldo": "ronaldo",
     "sticker": "AUTOCOLANTES",
     "tendencia-deportiva-logo": "TENDÊNCIA DESPORTIVA LOGOTIPO",
-    "0e42d1d1b4c65b1a416a66a9319ff95d": "A DGa"
+    "0e42d1d1b4c65b1a416a66a9319ff95d": "A DGa",
+    "mg-0056": "Imagem mg-0056",
+    "mg-0073": "Imagem mg-0073",
+    "branding": "Imagem de branding",
+    "diseno-grafico": "Imagem de design gráfico",
+    "edicion": "Imagem de edição"
   }
 }

@@ -46,7 +46,7 @@ export function selectFloatPhotos({ library, works = [], config, rng = Math.rand
   let slugs;
 
   if (config.slugs?.length) {
-    slugs = config.slugs.filter((slug) => bySlug.has(slug));
+    slugs = [...new Set(config.slugs)].filter((slug) => bySlug.has(slug));
   } else if (config.source === 'works') {
     slugs = works.map((work) => work.slug).filter((slug) => bySlug.has(slug));
   } else {
