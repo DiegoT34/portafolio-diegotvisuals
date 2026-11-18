@@ -364,6 +364,10 @@
     gap: 0.8rem;
   }
 
+  .float-rail {
+    --float-size: 72px;
+  }
+
   .stats {
     grid-template-columns: 1fr 1fr;
     gap: 1.4rem 1rem;
@@ -492,6 +496,10 @@
     display: none;
   }
 
+  .float-rail:hover .float-rail__track {
+    animation-play-state: running;
+  }
+
   .work-card__overlay {
     opacity: 1;
     background: linear-gradient(to top, rgba(13, 13, 13, 0.45), transparent 42%);
@@ -506,6 +514,7 @@
   .site-header,
   .menu-overlay,
   .marquee,
+  .float-rail,
   .grain,
   .lightbox {
     display: none !important;

@@ -58,6 +58,7 @@
     "lead": "Una selección de fotografía, retrato, producto y cobertura de eventos. Filtra por área y abre cada imagen para verla en grande.",
     "filterLabel": "Filtrar trabajo",
     "note": "Cada proyecto se entrega editado, en alta resolución y en formatos listos para redes, impresión o pantalla.",
+    "floatLabel": "Galería flotante de fotos",
     "openImage": "Abrir imagen: {title}",
     "categories": {
       "todo": "Todo",

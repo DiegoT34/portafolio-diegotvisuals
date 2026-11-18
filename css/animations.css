@@ -11,6 +11,15 @@
   }
 }
 
+@keyframes float-right {
+  from { transform: translate3d(-50%, 0, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes float-bob {
+  50% { transform: translate3d(0, -8px, 0); }
+}
+
 @keyframes scroll-line {
   0% {
     transform: scaleY(0);
@@ -63,6 +72,11 @@
 
 @media (prefers-reduced-motion: reduce) {
   .marquee__track {
+    animation: none;
+  }
+
+  .float-rail__track,
+  .float-card {
     animation: none;
   }
 

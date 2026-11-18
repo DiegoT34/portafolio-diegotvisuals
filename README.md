@@ -37,6 +37,9 @@ de publicar con historial y restauración de deploys. Guarda un borrador local
   termina bien, se actualiza el repo privado de GitHub automáticamente.
 - **Subida visible:** el panel muestra las fases reales del deploy.
 - **Edición en vivo:** lo que escribes se ve en la vista previa al momento.
+- **Carrusel flotante:** bajo la galería de Trabajo, fotos aleatorias de la
+  biblioteca desfilan hacia la derecha con vaivén; se ajusta desde
+  **Ajustes → Carrusel flotante de fotos**.
 
 Guía completa: [`docs/studio.md`](docs/studio.md).
 

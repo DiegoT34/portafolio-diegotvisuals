@@ -58,6 +58,7 @@
     "lead": "A selection of photography, portraiture, product and event coverage. Filter by area and open each image to view it large.",
     "filterLabel": "Filter work",
     "note": "Every project is delivered edited, in high resolution and in formats ready for social media, print or screen.",
+    "floatLabel": "Floating photo gallery",
     "openImage": "Open image: {title}",
     "categories": {
       "todo": "All",

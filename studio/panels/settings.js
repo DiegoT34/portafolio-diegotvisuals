@@ -1,5 +1,7 @@
 import { sectionCoverage } from '../state.js';
 import { PANEL_BY_SECTION } from '../overview.js';
+import { openPicker } from '../pickers.js';
+import { floatConfig } from '../../js/data/float-carousel.js';
 
 const DEFAULT_NETLIFY_SITE = 'diegotvisuals-portafolio.netlify.app';
 
@@ -265,6 +267,114 @@ export default {
         'Cada traducción llama a DeepL y puede tener coste. El estudio siempre pide confirmación antes de traducir.';
       aiBox.append(aiHint);
       box.append(aiBox);
+
+      const floatBox = block('Carrusel flotante de fotos');
+      const floatHint = document.createElement('p');
+      floatHint.className = 'hint';
+      floatHint.textContent =
+        'Una muestra aleatoria de la biblioteca desfila hacia la derecha bajo la galería de Trabajo.';
+      floatBox.append(floatHint);
+
+      const storedFloat = ctx.store.get().site.floatCarousel ?? {};
+      const floatCfg = floatConfig({ floatCarousel: storedFloat });
+      const setFloat = (patch) => {
+        ctx.store.update('site', (site) => {
+          site.floatCarousel = { ...(site.floatCarousel ?? {}), ...patch };
+        });
+      };
+
+      const enabledLabel = document.createElement('label');
+      enabledLabel.className = 'field';
+      const enabledCheck = document.createElement('input');
+      enabledCheck.type = 'checkbox';
+      enabledCheck.checked = floatCfg.enabled;
+      enabledCheck.addEventListener('change', () =>
+        setFloat({ enabled: enabledCheck.checked })
+      );
+      enabledLabel.append(enabledCheck, document.createTextNode(' Activado'));
+      floatBox.append(enabledLabel);
+
+      const numberField = (labelText, key, min, max) => {
+        const label = document.createElement('label');
+        label.className = 'field';
+        const span = document.createElement('span');
+        span.textContent = labelText;
+        const input = document.createElement('input');
+        input.type = 'number';
+        input.min = String(min);
+        input.max = String(max);
+        input.value = String(floatCfg[key]);
+        input.addEventListener('change', () => {
+          const parsed = Number(input.value);
+          if (!Number.isFinite(parsed)) return;
+          const value = Math.min(max, Math.max(min, Math.round(parsed)));
+          input.value = String(value);
+          setFloat({ [key]: value });
+        });
+        label.append(span, input);
+        floatBox.append(label);
+      };
+      numberField('Velocidad (s por vuelta)', 'speed', 10, 180);
+      numberField('Fotos visibles', 'count', 4, 30);
+      numberField('Tamaño de los cuadros (px)', 'size', 64, 160);
+
+      const sourceLabel = document.createElement('label');
+      sourceLabel.className = 'field';
+      const sourceSpan = document.createElement('span');
+      sourceSpan.textContent = 'Origen de las fotos';
+      const sourceSelect = document.createElement('select');
+      [
+        ['library', 'Toda la biblioteca'],
+        ['works', 'Solo la galería'],
+      ].forEach(([value, text]) => {
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = text;
+        sourceSelect.append(option);
+      });
+      sourceSelect.value = floatCfg.source;
+      sourceSelect.addEventListener('change', () =>
+        setFloat({ source: sourceSelect.value })
+      );
+      sourceLabel.append(sourceSpan, sourceSelect);
+      floatBox.append(sourceLabel);
+
+      const pickRow = document.createElement('div');
+      pickRow.className = 'toolbar';
+      const pickBtn = document.createElement('button');
+      pickBtn.type = 'button';
+      pickBtn.textContent = 'Elegir fotos concretas';
+      pickBtn.addEventListener('click', () => {
+        openPicker({
+          ctx,
+          mode: 'images',
+          multiple: true,
+          title: 'Fotos del carrusel flotante',
+          onSelect: (images) => {
+            setFloat({ slugs: images.map((image) => image.slug) });
+            render();
+            ctx.toast(`${images.length} foto(s) elegida(s) para el carrusel.`);
+          },
+        });
+      });
+      const clearBtn = document.createElement('button');
+      clearBtn.type = 'button';
+      clearBtn.textContent = 'Usar todas';
+      clearBtn.addEventListener('click', () => {
+        setFloat({ slugs: [] });
+        render();
+        ctx.toast('El carrusel vuelve a usar todas las fotos del origen elegido.');
+      });
+      pickRow.append(pickBtn, clearBtn);
+      floatBox.append(pickRow);
+
+      if (floatCfg.slugs.length) {
+        const chosen = document.createElement('p');
+        chosen.className = 'hint';
+        chosen.textContent = `${floatCfg.slugs.length} foto(s) concreta(s): ${floatCfg.slugs.join(', ')}`;
+        floatBox.append(chosen);
+      }
+      box.append(floatBox);
 
       const diag = block('Diagnóstico');
       const diagText = document.createElement('p');

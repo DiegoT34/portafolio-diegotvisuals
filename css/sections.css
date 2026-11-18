@@ -778,6 +778,47 @@
   color: var(--ink-55);
 }
 
+/* ---------- Carrusel flotante de fotos ---------- */
+
+.float-rail {
+  overflow: hidden;
+  margin-top: clamp(2rem, 4vw, 3.4rem);
+  padding: 1.4rem 0;
+}
+.float-rail[hidden] { display: none; }
+.float-rail__track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: float-right var(--float-speed, 42s) linear infinite;
+  will-change: transform;
+}
+.float-rail:hover .float-rail__track,
+.float-rail:focus-within .float-rail__track { animation-play-state: paused; }
+.float-card {
+  flex: none;
+  margin-right: 1rem;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(13, 13, 13, 0.18);
+  animation: float-bob 4s ease-in-out infinite;
+  animation-delay: var(--bob-delay, 0s);
+}
+.float-card img {
+  width: var(--float-size, 96px);
+  height: var(--float-size, 96px);
+  object-fit: cover;
+  display: block;
+}
+.float-card__btn {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+.float-card__btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
 /* ---------- Formatos verticales ---------- */
 
 .reels {

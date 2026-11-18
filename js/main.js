@@ -4,6 +4,7 @@ import { initNav } from './modules/nav.js';
 import { initLanguage } from './modules/language.js';
 import { initMarquees } from './modules/marquee.js';
 import { initWork } from './modules/work.js';
+import { initFloatCarousel } from './modules/float-carousel.js';
 import { initServices } from './modules/services.js';
 import { initCases } from './modules/cases.js';
 import { initSkills } from './modules/skills.js';
@@ -52,6 +53,7 @@ function bootstrap() {
   initCases();
   initServices();
   initWork({ lightbox });
+  initFloatCarousel({ lightbox });
   initReels();
   prefetchExtras();
 

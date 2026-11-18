@@ -52,7 +52,7 @@ Se abre `http://127.0.0.1:4317/studio/`. Si el puerto está ocupado, prueba
 | **Contacto** | Identidad, email, teléfono, WhatsApp, Instagram y QR |
 | **CV** | Subir o reemplazar los tres PDFs |
 | **Biblioteca** | Todas las imágenes, usos, alta, baja, añadir a la galería |
-| **Ajustes** | Diagnóstico, cobertura, copias, papelera y mantenimiento |
+| **Ajustes** | Carrusel flotante, diagnóstico, cobertura, copias, papelera y mantenimiento |
 
 Los textos de accesibilidad (`a11y.*`), los mensajes del sistema y las
 plantillas de aria quedan fijos. Los alts de la galería sí se editan.
@@ -135,6 +135,20 @@ El proyecto tiene un repositorio privado en GitHub. Al publicar correctamente
 se hace commit y push automático; si el push falla se muestra un aviso sin
 deshacer el deploy. El historial de Git está en `D:\portafolio-git.git` porque
 la unidad C: se quedó sin espacio, y el enlace `.git` apunta allí.
+
+## Carrusel flotante de fotos
+
+Bajo la galería de Trabajo hay una franja de fotos que desfilan hacia la
+derecha con un leve vaivén. Al cargar se elige una muestra aleatoria de la
+biblioteca y se duplica para que el giro sea continuo; al pulsar una foto se
+abre el visor.
+
+En **Ajustes → Carrusel flotante de fotos** puedes activarlo o desactivarlo,
+ajustar la velocidad (segundos por vuelta), el número de fotos y el tamaño de
+los cuadros, elegir si salen de toda la biblioteca o solo de la galería, y
+seleccionar slugs concretos. **Usar todas** vuelve al origen elegido. Los
+cambios se guardan con el botón **Guardar** y se ven al recargar la página.
+Si el sistema pide reducir movimiento, los cuadros se muestran quietos.
 
 ## Traducción automática (IA)
 
