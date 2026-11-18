@@ -40,7 +40,12 @@ export function initFloatCarousel({ lightbox } = {}) {
   duplicateForLoop(items).forEach((item, index) => {
     const card = document.createElement('div');
     card.className = 'float-card';
-    card.style.setProperty('--bob-delay', `${(index % 6) * -0.7}s`);
+    // Un ciclo completo de vaivén repartido entre todas las fotos: así se ve
+    // una onda continua a lo largo de la franja, y la copia duplicada coincide.
+    card.style.setProperty(
+      '--bob-delay',
+      `${(-(index % items.length) * 4) / items.length}s`
+    );
 
     const button = document.createElement('button');
     button.type = 'button';
