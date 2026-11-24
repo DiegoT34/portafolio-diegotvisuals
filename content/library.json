@@ -1004,6 +1004,23 @@
       "mtimeMs": 1794856817325.787
     },
     {
+      "slug": "diseno-esport",
+      "file": "diseno-esport.png",
+      "w": 1080,
+      "h": 1350,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 2103990,
+      "mtimeMs": 1795500627152.7336
+    },
+    {
       "slug": "diseno-postres",
       "file": "diseno-postres.png",
       "w": 2160,
@@ -1939,6 +1956,40 @@
       "mtimeMs": 1794856891974.2417
     },
     {
+      "slug": "jornada-veterinaria",
+      "file": "jornada-veterinaria.png",
+      "w": 1080,
+      "h": 1920,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 1997494,
+      "mtimeMs": 1795500632756.6409
+    },
+    {
+      "slug": "jovenes-servicio",
+      "file": "jovenes-servicio.png",
+      "w": 1080,
+      "h": 1350,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 1080902,
+      "mtimeMs": 1795500638313.1267
+    },
+    {
       "slug": "messi",
       "file": "messi.png",
       "w": 1080,
@@ -1954,6 +2005,23 @@
       ],
       "size": 2967318,
       "mtimeMs": 1794856900712.5464
+    },
+    {
+      "slug": "mustang-gt",
+      "file": "mustang-gt.png",
+      "w": 1080,
+      "h": 1350,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 2126861,
+      "mtimeMs": 1795500642438.703
     },
     {
       "slug": "nombre",
@@ -2022,6 +2090,23 @@
       ],
       "size": 2142069,
       "mtimeMs": 1794856932141.2925
+    },
+    {
+      "slug": "taller-comida",
+      "file": "taller-comida.png",
+      "w": 1080,
+      "h": 1920,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 2025003,
+      "mtimeMs": 1795500646842.879
     },
     {
       "slug": "tendencia-deportiva-logo",

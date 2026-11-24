@@ -374,7 +374,15 @@
       "cat": "urbano"
     },
     {
+      "slug": "jovenes-servicio",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
       "slug": "1-1",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "diseno-esport",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -390,11 +398,19 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
+      "slug": "taller-comida",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
       "slug": "0e42d1d1b4c65b1a416a66a9319ff95d",
       "cat": "diseno-grafico-y-branding"
     },
     {
       "slug": "box-sticker-mockup",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "mustang-gt",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -487,6 +503,10 @@
     },
     {
       "slug": "tendencia-deportiva-logo",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "jornada-veterinaria",
       "cat": "diseno-grafico-y-branding"
     }
   ]
