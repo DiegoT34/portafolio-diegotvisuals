@@ -16,21 +16,23 @@ se publica: solo existe mientras ejecutas `npm run studio` en tu PC.
 ## Cómo abrirlo
 
 - Doble clic en `ABRIR ESTUDIO.bat`: arranca la página (`http://localhost:5173/`)
-  y el estudio (`http://127.0.0.1:4317/studio/`) y abre las dos pestañas.
+  y el estudio (`http://127.0.0.1:4317/estudio-x7k2/`) y abre las dos pestañas.
 - O en una terminal:
 
 ```bash
 npm run studio
 ```
 
-Se abre `http://127.0.0.1:4317/studio/`. Si el puerto está ocupado, prueba
-4318 y 4319. La API solo escucha en `127.0.0.1`.
+Se abre `http://127.0.0.1:4317/estudio-x7k2/`. Si el puerto está ocupado,
+prueba 4318 y 4319. La API solo escucha en `127.0.0.1`.
 
 ## Modo serverless (GitHub Pages)
 
 El estudio también se publica junto al sitio: ábrelo en
-<https://diegot34.github.io/portafolio-diegotvisuals/studio/> desde cualquier
-navegador, sin node ni git:
+<https://diegot34.github.io/portafolio-diegotvisuals/estudio-x7k2/> desde
+cualquier navegador, sin node ni git. Es **privado**: la carpeta `estudio-x7k2/`
+es la URL oculta y un portón pide contraseña (`estudio2026`; cámbiala en
+`estudio-x7k2/access.js` y haz commit):
 
 - **Lee** `content/` de la API de GitHub (o de los archivos servidos si no
   hay token).
@@ -347,7 +349,7 @@ maquetados.
 - **Ver compilado** levanta `vite preview` en el puerto 4174; se detiene desde
   el mismo diálogo.
 
-El ZIP contiene solo `dist/`, con rutas `/`. No incluye `studio/`, `content/`,
+El ZIP contiene solo `dist/`, con rutas `/`. No incluye `estudio-x7k2/`, `content/`,
 `scripts/`, `tests/` ni `docs/`.
 
 ## Publicación en GitHub

@@ -3,11 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
     <title>Estudio — DIEGOTVISUALS</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./studio.css?v=20261117-12" />
+    <script>
+      // Si ya entraste en este navegador, el portón ni se pinta.
+      try {
+        if (localStorage.getItem('dgv-studio-open') === '1') {
+          document.documentElement.classList.add('gate-open');
+        }
+      } catch {}
+    </script>
   </head>
   <body>
+    <div class="gate" id="gate">
+      <form class="gate__card" id="gate-form">
+        <strong>DIEGOTVISUALS · Estudio</strong>
+        <p>Estudio privado: introduce la contraseña.</p>
+        <input id="gate-key" type="password" autocomplete="off" placeholder="contraseña" />
+        <button type="submit">Entrar</button>
+        <span class="gate__error" id="gate-error"></span>
+      </form>
+    </div>
     <div class="studio">
       <div class="draft-banner" id="draft-banner" hidden>
         Hay un borrador sin guardar.
@@ -46,5 +64,19 @@
     <div id="toast" role="status" aria-live="polite"></div>
     <div id="upload-panel" hidden></div>
     <script type="module" src="./studio.js"></script>
+    <script type="module">
+      import { STUDIO_KEY } from './access.js';
+      document.getElementById('gate-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        if (document.getElementById('gate-key').value === STUDIO_KEY) {
+          try {
+            localStorage.setItem('dgv-studio-open', '1');
+          } catch {}
+          document.documentElement.classList.add('gate-open');
+        } else {
+          document.getElementById('gate-error').textContent = 'Contraseña incorrecta.';
+        }
+      });
+    </script>
   </body>
 </html>

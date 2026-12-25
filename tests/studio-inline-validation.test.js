@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validateField } from '../studio/inline-validation.js';
+import { validateField } from '../estudio-x7k2/inline-validation.js';
 
 test('validateField compara el número de tags con la referencia ES', () => {
   assert.equal(

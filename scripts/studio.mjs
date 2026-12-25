@@ -13,9 +13,9 @@ const studio = await startStudioServer({
   middleware: vite.middlewares,
 });
 
-console.log(`\n  Estudio: ${studio.url}/studio/\n`);
+console.log(`\n  Estudio: ${studio.url}/estudio-x7k2/\n`);
 if (process.platform === 'win32') {
-  execFile('cmd', ['/c', 'start', '', `${studio.url}/studio/`]);
+  execFile('cmd', ['/c', 'start', '', `${studio.url}/estudio-x7k2/`]);
 }
 
 async function shutdown() {

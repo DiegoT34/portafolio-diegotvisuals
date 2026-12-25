@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createDraft } from '../studio/draft.js';
+import { createDraft } from '../estudio-x7k2/draft.js';
 
 function memoryStorage(initial = {}) {
   const values = new Map(Object.entries(initial));

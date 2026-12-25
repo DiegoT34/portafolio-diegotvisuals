@@ -15,8 +15,8 @@ export function asset(path) {
   let base = env && env.BASE_URL;
   if (!base && typeof location !== 'undefined') {
     // Estudio serverless: los módulos js/ se sirven junto al sitio, desde
-    // /<owner>/<repo>/studio/. El base se deduce de la propia URL.
-    const match = location.pathname.match(/^(.*\/)studio\/?/);
+    // /<owner>/<repo>/estudio-x7k2/. El base se deduce de la propia URL.
+    const match = location.pathname.match(/^(.*\/)estudio-x7k2\/?/);
     base = match ? match[1] : '/';
   }
   return `${base || '/'}${String(path).replace(/^\/+/, '')}`;

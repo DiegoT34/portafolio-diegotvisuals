@@ -1,5 +1,5 @@
 import { validateContent } from './validate.mjs';
-import { panelForPath } from '../../studio/overview.js';
+import { panelForPath } from '../../estudio-x7k2/overview.js';
 
 const check = (id, label, count, detail = '', byPanel = []) => ({
   id,

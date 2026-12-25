@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { sectionCoverage } from '../studio/state.js';
+import { sectionCoverage } from '../estudio-x7k2/state.js';
 
 test('sectionCoverage agrupa por sección', () => {
   const i18n = {

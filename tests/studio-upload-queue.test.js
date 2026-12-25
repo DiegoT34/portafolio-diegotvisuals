@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { enqueue, getSnapshot, subscribe, clear, retryFailed } from '../studio/upload-queue.js';
+import { enqueue, getSnapshot, subscribe, clear, retryFailed } from '../estudio-x7k2/upload-queue.js';
 
 test('enqueue procesa en orden y actualiza los contadores', async () => {
   clear();

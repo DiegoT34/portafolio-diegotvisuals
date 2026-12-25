@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStore, moveItem, splitTitle, composeTitle, coverage, getAtPath, setAtPath, undoCountForIndex } from '../studio/state.js';
-import { removeGalleryItem } from '../studio/ops.js';
+import { createStore, moveItem, splitTitle, composeTitle, coverage, getAtPath, setAtPath, undoCountForIndex } from '../estudio-x7k2/state.js';
+import { removeGalleryItem } from '../estudio-x7k2/ops.js';
 
 test('update acepta label y undo lo devuelve', () => {
   const store = createStore({ site: { email: 'a' } });

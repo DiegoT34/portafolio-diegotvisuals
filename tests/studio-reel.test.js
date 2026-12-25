@@ -7,7 +7,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { buildReelArgs, buildPosterArgs, saveReel } from '../scripts/studio/media.mjs';
 import { ffmpegBinary } from '../scripts/studio/binaries.mjs';
-import { addReel, removeReel, moveReel, replaceReel } from '../studio/ops.js';
+import { addReel, removeReel, moveReel, replaceReel } from '../estudio-x7k2/ops.js';
 
 const run = promisify(execFile);
 

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { windowedRange } from '../studio/virtual-list.js';
+import { windowedRange } from '../estudio-x7k2/virtual-list.js';
 
 test('windowedRange calcula el trozo visible con margen', () => {
   assert.deepEqual(

@@ -10,7 +10,7 @@ import {
   removeSoftSkill,
   addArea,
   removeArea,
-} from '../studio/ops.js';
+} from '../estudio-x7k2/ops.js';
 
 const content = () => ({
   bestWorks: [{ id: 'a', slug: 'img-a', year: '2024' }],

@@ -6,7 +6,7 @@ import {
   removeServiceMedia,
   moveServiceMedia,
   setServiceRotation,
-} from '../studio/ops.js';
+} from '../estudio-x7k2/ops.js';
 import { validateContent } from '../scripts/studio/validate.mjs';
 
 const content = () => ({

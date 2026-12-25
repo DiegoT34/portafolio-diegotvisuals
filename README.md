@@ -12,17 +12,19 @@ npm run studio
 ```
 
 El estudio también vive en GitHub: se abre en
-<https://diegot34.github.io/portafolio-diegotvisuals/studio/> desde cualquier
-navegador (**modo serverless**: lee y escribe contra la API de GitHub, con un
-token guardado en el navegador; vídeos con ffmpeg.wasm). El modo local añade
+<https://diegot34.github.io/portafolio-diegotvisuals/estudio-x7k2/> desde
+cualquier navegador (**modo serverless**: lee y escribe contra la API de
+GitHub, con un token guardado en el navegador; vídeos con ffmpeg.wasm). Está
+privado: la URL oculta es `estudio-x7k2/` y un portón pide contraseña
+(`estudio2026`, se cambia en `estudio-x7k2/access.js`). El modo local añade
 ffmpeg nativo, `npm test`, ZIP de respaldo y copias `.backups`.
 
 También puedes hacer doble clic en `ABRIR ESTUDIO.bat`: arranca la página
-(`http://localhost:5173/`) y el estudio (`http://127.0.0.1:4317/studio/`) y abre
-las dos pestañas. `CERRAR ESTUDIO.bat` cierra ambos servidores, la vista previa
-compilada y el túnel de Cloudflare. `CLOUDFLARE TEST.bat` abre o cierra un túnel
-rápido de Cloudflare para probar el portafolio desde fuera; apúntalo siempre al
-5173, nunca al 4317 (el estudio no tiene login).
+(`http://localhost:5173/`) y el estudio (`http://127.0.0.1:4317/estudio-x7k2/`)
+y abre las dos pestañas. `CERRAR ESTUDIO.bat` cierra ambos servidores, la vista
+previa compilada y el túnel de Cloudflare. `CLOUDFLARE TEST.bat` abre o cierra
+un túnel rápido de Cloudflare para probar el portafolio desde fuera; apúntalo
+siempre al 5173, nunca al 4317 (el estudio es privado y de uso local).
 
 El estudio abre en un **Resumen** con métricas y atajos, permite cambiar fotos,
 reels, servicios, casos, skills, sobre mí,
@@ -147,7 +149,7 @@ js/modules/     scroll, hero, galería, lightbox, servicios, casos, skills, abou
 js/data/        envoltorios de content/*.json
 js/i18n/        envoltorios de content/i18n/*.json y motor de runas
 content/        fuente de verdad editable (no se publica)
-studio/         panel local (no se publica)
+estudio-x7k2/   panel del estudio (local y serverless, privado)
 assets/         carpeta pública: img/, video/, cv/, favicon, sw.js
 scripts/        optimización, compresión, QR, CV y servidor del estudio
 tools/          ffmpeg.exe, ffprobe.exe y DLLs incluidos (sin instalar ni PATH)
@@ -167,8 +169,8 @@ El resultado queda en `dist/`. Para publicar usa **Subir** en la cabecera del
 estudio: construye el sitio, hace commit + push a
 `DiegoT34/portafolio-diegotvisuals` y **GitHub Actions** compila con Vite y
 publica en Pages (~2 minutos). El ZIP de respaldo queda en
-`publish/portafolio-AAAAMMDD-HHmm.zip` (no incluye `content/`, `studio/`,
-`scripts/`, `tests/` ni `docs/`).
+`publish/portafolio-AAAAMMDD-HHmm.zip` (no incluye `content/`,
+`estudio-x7k2/`, `scripts/`, `tests/` ni `docs/`).
 
 También puedes publicar desde la terminal: `git add -A`, `git commit` y
 `git push`. Las credenciales de git viven en `~/.git-credentials` de tu PC,

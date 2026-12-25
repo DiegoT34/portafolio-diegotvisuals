@@ -8,7 +8,7 @@ import {
   swapGalleryItems,
   moveCategory,
   setGalleryCategory,
-} from '../studio/ops.js';
+} from '../estudio-x7k2/ops.js';
 
 const content = () => ({
   works: {

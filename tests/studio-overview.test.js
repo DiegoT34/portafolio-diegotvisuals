@@ -5,7 +5,7 @@ import {
   PANEL_BY_SECTION,
   SECTION_BY_PANEL,
   badgeCountsFor,
-} from '../studio/overview.js';
+} from '../estudio-x7k2/overview.js';
 test('badgeCountsFor ignora la información y cuenta errores y avisos', () => {
   assert.deepEqual(badgeCountsFor(null, 'ajustes'), { errors: 0, warnings: 0 });
   assert.deepEqual(

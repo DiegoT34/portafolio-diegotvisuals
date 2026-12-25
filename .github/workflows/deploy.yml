@@ -35,7 +35,7 @@ jobs:
 
       # El estudio serverless vive junto al sitio: se sirve sin compilar.
       - name: Copy serverless studio
-        run: cp -r studio js content scripts dist/
+        run: cp -r estudio-x7k2 js content scripts dist/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

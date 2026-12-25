@@ -25,15 +25,15 @@ if errorlevel 1 (
 
 powershell -NoProfile -Command "if (Get-NetTCPConnection -LocalPort 4317 -State Listen -ErrorAction SilentlyContinue) { exit 0 } else { exit 1 }"
 if errorlevel 1 (
-  echo  - Estudio: iniciando http://127.0.0.1:4317/studio/
+  echo  - Estudio: iniciando http://127.0.0.1:4317/estudio-x7k2/
   start "Portafolio Estudio" cmd /k "npm run studio"
 ) else (
-  echo  - Estudio: ya esta abierto en http://127.0.0.1:4317/studio/
-  start "" "http://127.0.0.1:4317/studio/"
+  echo  - Estudio: ya esta abierto en http://127.0.0.1:4317/estudio-x7k2/
+  start "" "http://127.0.0.1:4317/estudio-x7k2/"
 )
 
 echo.
-echo  Se abren dos pestanas: el portafolio (5173) y el estudio (4317/studio).
+echo  Se abren dos pestanas: el portafolio (5173) y el estudio (4317/estudio-x7k2).
 echo  Para cerrar todo usa CERRAR ESTUDIO.bat.
 echo.
 pause

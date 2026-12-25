@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createUiState } from '../studio/ui-state.js';
+import { createUiState } from '../estudio-x7k2/ui-state.js';
 
 function memoryStorage(initial = {}) {
   const values = new Map(Object.entries(initial));

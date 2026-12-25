@@ -36,10 +36,10 @@ export function setToken(token) {
 export function repoFromLocation() {
   const path = location.pathname;
   if (location.hostname.endsWith('.github.io')) {
-    const project = path.match(/^\/([^/]+)\/studio\/?$/);
+    const project = path.match(/^\/([^/]+)\/estudio-x7k2\/?$/);
     if (project) return { owner: location.hostname.split('.')[0], repo: project[1] };
   }
-  const nested = path.match(/^\/([^/]+)\/([^/]+)\/studio\/?/);
+  const nested = path.match(/^\/([^/]+)\/([^/]+)\/estudio-x7k2\/?/);
   if (nested) return { owner: nested[1], repo: nested[2] };
   return null;
 }

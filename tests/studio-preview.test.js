@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createPreviewController, sectionForPanel } from '../studio/preview.js';
+import { createPreviewController, sectionForPanel } from '../estudio-x7k2/preview.js';
 
 function fakeFrame({ readyState = 'complete', hasTarget = true } = {}) {
   const calls = [];

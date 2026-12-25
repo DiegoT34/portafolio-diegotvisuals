@@ -14,13 +14,13 @@ globalThis.localStorage = {
   removeItem: (key) => store.delete(key),
 };
 globalThis.location = {
-  pathname: '/portafolio-diegotvisuals/studio/',
+  pathname: '/portafolio-diegotvisuals/estudio-x7k2/',
   hostname: 'diegot34.github.io',
-  href: 'https://diegot34.github.io/portafolio-diegotvisuals/studio/',
+  href: 'https://diegot34.github.io/portafolio-diegotvisuals/estudio-x7k2/',
 };
 // node 24 ya trae navigator (con platform); no hace falta shim.
 
-const { createGithubBackend } = await import('../studio/backend-github.js');
+const { createGithubBackend } = await import('../estudio-x7k2/backend-github.js');
 
 const assert = (condition, label) => {
   if (!condition) throw new Error(`FALLO: ${label}`);

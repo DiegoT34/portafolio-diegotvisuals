@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildCommands, searchCommands } from '../studio/command-palette.js';
+import { buildCommands, searchCommands } from '../estudio-x7k2/command-palette.js';
 
 const content = {
   works: { items: [{ slug: 'bodas-01', cat: 'bodas' }] },

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { duplicateSlugs, filterWorkItems, workUsageMap } from '../studio/work-filters.js';
+import { duplicateSlugs, filterWorkItems, workUsageMap } from '../estudio-x7k2/work-filters.js';
 
 const items = [
   { slug: 'a', cat: 'bodas' },

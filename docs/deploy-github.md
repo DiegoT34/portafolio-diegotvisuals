@@ -61,7 +61,7 @@ incluye solo cambios de contenido, el sitio cambia en ~2 minutos.
 1. `actions/checkout` — descarga el código.
 2. `actions/setup-node` con `node-version: 24` y caché de npm.
 3. `npm ci` + `npm run build` — compila el sitio en `dist/`.
-4. `cp -r studio js content scripts dist/` — incluye el **estudio
+4. `cp -r estudio-x7k2 js content scripts dist/` — incluye el **estudio
    serverless** junto al sitio (se sirve sin compilar).
 5. `actions/upload-pages-artifact` + `actions/deploy-pages` — publica `dist/`
    en GitHub Pages.
@@ -94,7 +94,7 @@ bajar los binarios reales.
 
 - `content/`: JSON editable, copias y papelera. **Sí** se sube: son la fuente
   de verdad del contenido (están versionados).
-- `studio/`: panel local (también versionado).
+- `estudio-x7k2/`: panel del estudio (local y serverless), también versionado.
 - `dist/` y `publish/`: artefactos de build; Actions recompila en cada push.
 - `node_modules/`: Actions instala lo que necesita con `npm ci`.
 - `FOTOS PARA LA GALERIA DE IMAGENES/`: originales de trabajo (versionados

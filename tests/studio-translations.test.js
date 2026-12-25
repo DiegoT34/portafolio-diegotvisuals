@@ -6,7 +6,7 @@ import {
   collectPendingTexts,
   pendingCounts,
   translateWithConfirm,
-} from '../studio/translations-data.js';
+} from '../estudio-x7k2/translations-data.js';
 
 const i18n = {
   es: {

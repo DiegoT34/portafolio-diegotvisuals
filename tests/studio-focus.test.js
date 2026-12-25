@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { requestFocus, consumeFocus, clearFocus } from '../studio/focus.js';
+import { requestFocus, consumeFocus, clearFocus } from '../estudio-x7k2/focus.js';
 
 test('consumeFocus solo entrega el destino al panel correcto y lo vacía', () => {
   clearFocus();
