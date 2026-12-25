@@ -1,4 +1,5 @@
 import { enqueue } from './upload-queue.js';
+import { createGithubBackend } from './backend-github.js';
 
 async function request(url, options = {}) {
   const response = await fetch(url, options);
@@ -15,7 +16,9 @@ async function request(url, options = {}) {
 
 const upload = (type, label, run) => enqueue({ label, type, run });
 
-export const api = {
+/** Backend HTTP: el estudio corre con su servidor node local. */
+const httpBackend = {
+  mode: 'server',
   load: () => request('/api/content'),
   save: (changes, baseHashes) =>
     request('/api/content', {
@@ -145,3 +148,40 @@ export const api = {
       body: JSON.stringify({ texts, target }),
     }),
 };
+
+let backend = null;
+
+/**
+ * Elige el backend al arrancar el estudio:
+ * - con servidor node (`/api/content` responde JSON) → modo local completo;
+ * - sin servidor (estudio serverless en GitHub Pages) → API de GitHub.
+ */
+export async function initBackend() {
+  if (backend) return backend;
+  try {
+    const response = await fetch('/api/content', { headers: { accept: 'application/json' } });
+    if (response.ok && (response.headers.get('content-type') ?? '').includes('json')) {
+      backend = httpBackend;
+    }
+  } catch {
+    // Sin servidor: se usará el backend de GitHub.
+  }
+  if (!backend) backend = createGithubBackend();
+  return backend;
+}
+
+/** Fachada: delega en el backend elegido por initBackend(). */
+export const api = new Proxy(
+  {},
+  {
+    get(_target, property) {
+      if (property === 'mode') return backend?.mode ?? null;
+      if (property === 'then') return undefined;
+      if (typeof property !== 'string') return undefined;
+      return (...args) => {
+        if (!backend) throw new Error('El estudio aún no inicializa su backend.');
+        return backend[property](...args);
+      };
+    },
+  }
+);

@@ -12,6 +12,12 @@
  */
 export function asset(path) {
   const env = import.meta.env;
-  const base = (env && env.BASE_URL) || '/';
-  return `${base}${String(path).replace(/^\/+/, '')}`;
+  let base = env && env.BASE_URL;
+  if (!base && typeof location !== 'undefined') {
+    // Estudio serverless: los módulos js/ se sirven junto al sitio, desde
+    // /<owner>/<repo>/studio/. El base se deduce de la propia URL.
+    const match = location.pathname.match(/^(.*\/)studio\/?/);
+    base = match ? match[1] : '/';
+  }
+  return `${base || '/'}${String(path).replace(/^\/+/, '')}`;
 }

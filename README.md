@@ -11,6 +11,12 @@ La forma recomendada de editar el contenido es el estudio local:
 npm run studio
 ```
 
+El estudio también vive en GitHub: se abre en
+<https://diegot34.github.io/portafolio-diegotvisuals/studio/> desde cualquier
+navegador (**modo serverless**: lee y escribe contra la API de GitHub, con un
+token guardado en el navegador; vídeos con ffmpeg.wasm). El modo local añade
+ffmpeg nativo, `npm test`, ZIP de respaldo y copias `.backups`.
+
 También puedes hacer doble clic en `ABRIR ESTUDIO.bat`: arranca la página
 (`http://localhost:5173/`) y el estudio (`http://127.0.0.1:4317/studio/`) y abre
 las dos pestañas. `CERRAR ESTUDIO.bat` cierra ambos servidores, la vista previa

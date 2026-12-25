@@ -1,7 +1,8 @@
 import { createStore, undoCountForIndex } from './state.js';
 import { panelForPath, badgeCountsFor } from './overview.js';
 import { pendingCounts } from './translations-data.js';
-import { api } from './api.js';
+import { api, initBackend } from './api.js';
+import { getToken, setToken } from './github.js';
 import { panels } from './panels/index.js';
 import { createPreviewController, sectionForPanel } from './preview.js';
 import { createUiState } from './ui-state.js';
@@ -11,6 +12,7 @@ import { mountUploadPanel } from './upload-panel.js';
 import { createDraft } from './draft.js';
 import { showDeployProgress } from './upload-progress.js';
 
+await initBackend();
 const loaded = await api.load().catch((error) => {
   document.body.textContent = `No se pudo abrir el estudio: ${error.message}`;
   throw error;
@@ -77,6 +79,26 @@ function toast(message, { actionLabel = '', onAction = null, timeout = 2600 } = 
   node.classList.add('is-visible');
   clearTimeout(toast.timer);
   toast.timer = setTimeout(() => node.classList.remove('is-visible'), timeout);
+}
+
+function promptGithubToken() {
+  const dialog = document.createElement('dialog');
+  dialog.innerHTML =
+    '<h3>Token de GitHub</h3><p class="hint">El estudio serverless escribe en el repositorio con un Personal Access Token (scope <code>repo</code>). Se guarda solo en este navegador.</p><label class="field"><span>Token</span><input type="password" id="gh-token-input" autocomplete="off" placeholder="ghp_… o github_pat_…"></label><menu><button value="ok" class="primary">Guardar</button><button value="cancel">Cancelar</button></menu>';
+  document.body.append(dialog);
+  const input = dialog.querySelector('#gh-token-input');
+  dialog.querySelector('button[value=ok]').addEventListener('click', () => {
+    const value = input.value.trim();
+    if (value) {
+      setToken(value);
+      toast('Token guardado. Ya puedes guardar y publicar.');
+      refreshGithubStatus();
+    }
+    dialog.close();
+  });
+  dialog.querySelector('button[value=cancel]').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => dialog.remove());
+  dialog.showModal();
 }
 
 function refreshPreview({ section = sectionForPanel(currentPanel) } = {}) {
@@ -168,6 +190,31 @@ function setDeployStateLabel(long, short) {
 }
 
 function renderDeployState() {
+  if (api.mode === 'github') {
+    // Modo serverless: cada Guardar commitea; el estado depende del store.
+    if (!githubStatus.configured) {
+      setDeployStateLabel('Sin registro', '—');
+      deployState.dataset.state = 'unknown';
+      deployState.disabled = true;
+      deployState.title = githubStatus.error ?? 'El estudio serverless vive en /<owner>/<repo>/studio/.';
+      return;
+    }
+    deployState.disabled = false;
+    if (store.dirty()) {
+      setDeployStateLabel('Cambios sin publicar', '●');
+      deployState.dataset.state = 'dirty';
+      deployState.title = 'Hay cambios en el estudio que aún no se guardan (y commitean) en GitHub.';
+    } else if (githubStatus.lastCommit) {
+      setDeployStateLabel('Publicado', '✓');
+      deployState.dataset.state = 'clean';
+      deployState.title = 'Cada Guardar commitea en GitHub; Actions publica el sitio en ~2 minutos.';
+    } else {
+      setDeployStateLabel('Sin registro', '—');
+      deployState.dataset.state = 'unknown';
+      deployState.title = 'El repositorio no tiene commits que comparar.';
+    }
+    return;
+  }
   if (!githubStatus.configured) {
     setDeployStateLabel('Sin registro', '—');
     deployState.dataset.state = 'unknown';
@@ -734,4 +781,15 @@ let currentPanel = null;
 mountUploadPanel();
 openPanel(ui.panel());
 renderStatus();
+if (api.mode === 'github') {
+  // La vista previa del modo serverless es el sitio publicado en Pages.
+  frame.src = new URL('../', location.href).href;
+  if (!getToken()) {
+    toast('Estudio serverless: pega tu token de GitHub para guardar y publicar.', {
+      actionLabel: 'Token',
+      onAction: promptGithubToken,
+      timeout: 9000,
+    });
+  }
+}
 refreshGithubStatus();

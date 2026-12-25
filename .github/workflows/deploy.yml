@@ -33,6 +33,10 @@ jobs:
       - name: Build
         run: npm run build
 
+      # El estudio serverless vive junto al sitio: se sirve sin compilar.
+      - name: Copy serverless studio
+        run: cp -r studio js content scripts dist/
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

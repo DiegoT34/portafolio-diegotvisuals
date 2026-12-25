@@ -2,6 +2,7 @@ import { sectionCoverage } from '../state.js';
 import { PANEL_BY_SECTION } from '../overview.js';
 import { openPicker } from '../pickers.js';
 import { floatConfig } from '../../js/data/float-carousel.js';
+import { getToken, setToken } from '../github.js';
 
 export default {
   label: 'Ajustes',
@@ -59,6 +60,35 @@ export default {
           : 'Sin remoto de GitHub. Configura origin: git remote add origin https://github.com/usuario/repo.git';
       }
       githubBox.append(githubState);
+
+      if (ctx.api.mode === 'github') {
+        const tokenField = document.createElement('label');
+        tokenField.className = 'field';
+        const tokenLabel = document.createElement('span');
+        tokenLabel.textContent = getToken()
+          ? 'Token de GitHub (guardado en este navegador)'
+          : 'Token de GitHub — necesario para guardar y publicar';
+        const tokenInput = document.createElement('input');
+        tokenInput.type = 'password';
+        tokenInput.autocomplete = 'off';
+        tokenInput.placeholder = getToken() ? '•••••• (guardado)' : 'ghp_… o github_pat_…';
+        tokenField.append(tokenLabel, tokenInput);
+        const saveTokenButton = document.createElement('button');
+        saveTokenButton.type = 'button';
+        saveTokenButton.textContent = getToken() ? 'Cambiar token' : 'Guardar token';
+        saveTokenButton.addEventListener('click', () => {
+          const value = tokenInput.value.trim();
+          if (!value) {
+            ctx.toast('Pega el token primero.');
+            return;
+          }
+          setToken(value);
+          ctx.toast('Token guardado.');
+          ctx.refreshGithubStatus();
+          render();
+        });
+        githubBox.append(tokenField, saveTokenButton);
+      }
 
       if (github.configured) {
         if (github.lastCommit) {

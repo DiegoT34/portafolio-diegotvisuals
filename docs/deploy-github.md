@@ -61,7 +61,9 @@ incluye solo cambios de contenido, el sitio cambia en ~2 minutos.
 1. `actions/checkout` — descarga el código.
 2. `actions/setup-node` con `node-version: 24` y caché de npm.
 3. `npm ci` + `npm run build` — compila el sitio en `dist/`.
-4. `actions/upload-pages-artifact` + `actions/deploy-pages` — publica `dist/`
+4. `cp -r studio js content scripts dist/` — incluye el **estudio
+   serverless** junto al sitio (se sirve sin compilar).
+5. `actions/upload-pages-artifact` + `actions/deploy-pages` — publica `dist/`
    en GitHub Pages.
 
 ## Qué se publica (contenido de `dist/`)

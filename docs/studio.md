@@ -26,6 +26,26 @@ npm run studio
 Se abre `http://127.0.0.1:4317/studio/`. Si el puerto está ocupado, prueba
 4318 y 4319. La API solo escucha en `127.0.0.1`.
 
+## Modo serverless (GitHub Pages)
+
+El estudio también se publica junto al sitio: ábrelo en
+<https://diegot34.github.io/portafolio-diegotvisuals/studio/> desde cualquier
+navegador, sin node ni git:
+
+- **Lee** `content/` de la API de GitHub (o de los archivos servidos si no
+  hay token).
+- **Guarda y sube** con commits reales vía Git Data; Actions republica el
+  sitio en ~2 minutos. En este modo *cada Guardar publica*.
+- **Fotos, retrato y hero** se codifican en el navegador (canvas → WebP/AVIF).
+- **Vídeos** se comprimen con ffmpeg.wasm (~30 MB la primera vez).
+- **Token**: un PAT de GitHub (scope `repo`) se pide al primer uso y vive en
+  localStorage del navegador. Sin token el estudio es de solo lectura.
+- **Solo local**: `npm test` (Revisar), ZIP de respaldo, copias `.backups`,
+  vista previa compilada y ffmpeg nativo.
+
+El modo local sigue siendo el más completo (ffmpeg nativo, pruebas, ZIP);
+el serverless permite editar desde cualquier máquina sin instalar nada.
+
 ## Cerrar y probar desde fuera
 
 - `CERRAR ESTUDIO.bat`: pide confirmación y cierra la página (5173/5174), el
