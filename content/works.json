@@ -194,15 +194,7 @@
       "cat": "retrato"
     },
     {
-      "slug": "mg-8926",
-      "cat": "conciertos"
-    },
-    {
       "slug": "mg-8963",
-      "cat": "conciertos"
-    },
-    {
-      "slug": "mg-9033",
       "cat": "conciertos"
     },
     {
@@ -378,7 +370,23 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "1-1",
+      "slug": "25-nov",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "dic-3-dia-de-las-personas-discapacitadas",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "diseno-sin-titulo-2",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "clases-virtuales",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "aprender-piano",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -386,11 +394,7 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "ayden",
-      "cat": "diseno-grafico-y-branding"
-    },
-    {
-      "slug": "prestamos-alexis",
+      "slug": "remy-ratatuille-2-final",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -398,7 +402,15 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "taller-comida",
+      "slug": "29-nov-andres-belloo",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "prestamos-alexis",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "1-1",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -406,11 +418,11 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "box-sticker-mockup",
+      "slug": "mustang-gt",
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "mustang-gt",
+      "slug": "ayden",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -426,19 +438,7 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "curso-photoshop-entrenamiento",
-      "cat": "diseno-grafico-y-branding"
-    },
-    {
-      "slug": "delivery-2",
-      "cat": "diseno-grafico-y-branding"
-    },
-    {
       "slug": "di-maria",
-      "cat": "diseno-grafico-y-branding"
-    },
-    {
-      "slug": "diseno-4",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -446,7 +446,7 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "el-gordito-del-sabor-flyer",
+      "slug": "taller-comida",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -459,22 +459,6 @@
     },
     {
       "slug": "free-id-holder-mockup-ayden",
-      "cat": "diseno-grafico-y-branding"
-    },
-    {
-      "slug": "img-20240906-205111-868",
-      "cat": "diseno-grafico-y-branding"
-    },
-    {
-      "slug": "img-20240906-205112-053",
-      "cat": "diseno-grafico-y-branding"
-    },
-    {
-      "slug": "img-20240906-205112-402",
-      "cat": "diseno-grafico-y-branding"
-    },
-    {
-      "slug": "img-20240916-232241-285",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -494,11 +478,23 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
+      "slug": "29-nov",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "gemini-generated-image-v2xhknv2xhknv2xh",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "5-diciembre-dia-del-profesor-universitario",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
       "slug": "sticker",
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "ronaldo",
+      "slug": "remy-ratatuille",
       "cat": "diseno-grafico-y-branding"
     },
     {
@@ -506,7 +502,11 @@
       "cat": "diseno-grafico-y-branding"
     },
     {
-      "slug": "jornada-veterinaria",
+      "slug": "ronaldo",
+      "cat": "diseno-grafico-y-branding"
+    },
+    {
+      "slug": "el-gordito-del-sabor-flyer",
       "cat": "diseno-grafico-y-branding"
     }
   ]

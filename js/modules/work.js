@@ -39,7 +39,6 @@ function interleave(items) {
 }
 
 function cardMarkup(work, index) {
-  const label = t(`work.categories.${work.cat}`);
   const alt = t(`worksAlts.${work.slug}`);
   const openLabel = t('work.openImage', { title: alt });
   const number = String(index + 1).padStart(2, '0');
@@ -70,7 +69,6 @@ function cardMarkup(work, index) {
           />
         </picture>
         <span class="work-card__overlay">
-          <span class="work-card__cat">${label}</span>
           <span class="work-card__index">${number}</span>
           <span class="work-card__plus" aria-hidden="true">+</span>
         </span>
@@ -99,7 +97,6 @@ export function initWork({ lightbox }) {
     const card = template.content.firstElementChild;
     cards.set(work.slug, card);
 
-    bindText(card.querySelector('.work-card__cat'), `work.categories.${work.cat}`);
     bindAttr(card.querySelector('img'), 'alt', `worksAlts.${work.slug}`);
     bindAttr(
       card.querySelector('.work-card__btn'),

@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { bumpPortraitVersion, savePortrait } from '../scripts/studio/media.mjs';
+import { ffmpegBinary } from '../scripts/studio/binaries.mjs';
 
 const run = promisify(execFile);
 
@@ -24,7 +25,7 @@ test('savePortrait genera las dos variantes y sube la versión', async () => {
   await mkdir(join(root, 'assets', 'img'), { recursive: true });
   await writeFile(join(root, 'index.html'), '<img src="/img/portrait-900.webp?v=4">');
   const input = join(root, 'source.png');
-  await run('ffmpeg', [
+  await run(ffmpegBinary, [
     '-y',
     '-loglevel',
     'error',

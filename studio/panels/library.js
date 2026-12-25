@@ -28,13 +28,24 @@ export default {
     });
 
     root.querySelector('input[type=file]').addEventListener('change', async (event) => {
-      for (const file of event.target.files) {
-        const { entry } = await ctx.api.uploadImage(file);
-        ctx.registerImage(entry);
-      }
+      const files = [...event.target.files];
       event.target.value = '';
+      if (!files.length) return;
+      const results = await Promise.allSettled(
+        files.map((file) =>
+          ctx.api.uploadImage(file).then(({ entry }) => {
+            ctx.registerImage(entry);
+          })
+        )
+      );
       await renderLibrary();
-      ctx.toast('Imágenes añadidas a la biblioteca.');
+      const added = results.filter((result) => result.status === 'fulfilled').length;
+      const failed = files.length - added;
+      ctx.toast(
+        failed
+          ? `${added} imagen(es) añadidas · ${failed} con error (ver panel de subidas).`
+          : `${added} imagen(es) añadidas a la biblioteca.`
+      );
     });
 
     async function renderLibrary() {

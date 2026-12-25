@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { mkdir, readdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
@@ -5,6 +6,7 @@ import { dirname, join, relative } from 'node:path';
 import { slugify, timestamp } from './paths.mjs';
 import { syncLibrary } from './library.mjs';
 import { probe, encodeImage, encodeHeroReveal } from './ffmpeg.mjs';
+import { ffmpegBinary } from './binaries.mjs';
 import { renderInstagramQr } from './qr.mjs';
 
 const run = promisify(execFile);
@@ -21,6 +23,28 @@ async function filesIn(dir) {
   }
 }
 
+function sha256(buffer) {
+  return createHash('sha256').update(buffer).digest('hex');
+}
+
+async function findDuplicate({ root, libraryFile, hash }) {
+  let library = { images: [] };
+  try {
+    library = JSON.parse(await readFile(libraryFile, 'utf8'));
+  } catch {}
+  const known = library.images.find((image) => image.sha256 === hash);
+  if (known) return known;
+  // Entradas anteriores al hash: se comparan contra el original en disco.
+  for (const image of library.images) {
+    if (image.sha256) continue;
+    const source = join(root, 'FOTOS PARA LA GALERIA DE IMAGENES', image.file);
+    try {
+      if (sha256(await readFile(source)) === hash) return image;
+    } catch {}
+  }
+  return null;
+}
+
 export async function saveImage({
   root,
   filename,
@@ -34,6 +58,16 @@ export async function saveImage({
   const sourceDir = join(root, 'FOTOS PARA LA GALERIA DE IMAGENES');
   const outDir = join(root, 'assets', 'img', 'works');
   const libraryFile = join(root, 'content', 'library.json');
+  const hash = sha256(buffer);
+  const duplicate = await findDuplicate({ root, libraryFile, hash });
+  if (duplicate) {
+    const error = new Error(
+      `Ya existe esta imagen en la biblioteca: ${duplicate.file} (${duplicate.slug}).`
+    );
+    error.code = 'DUPLICATE';
+    error.status = 409;
+    throw error;
+  }
   await mkdir(sourceDir, { recursive: true });
   await mkdir(outDir, { recursive: true });
 
@@ -258,8 +292,8 @@ export async function saveReel({ root, filename, tempPath, now = new Date() }) {
   await mkdir(dirname(output), { recursive: true });
 
   try {
-    await run('ffmpeg', buildReelArgs({ input: tempPath, output }));
-    await run('ffmpeg', buildPosterArgs({ input: output, output: poster }));
+    await run(ffmpegBinary, buildReelArgs({ input: tempPath, output }));
+    await run(ffmpegBinary, buildPosterArgs({ input: output, output: poster }));
     const info = await stat(output);
     if (info.size < 1000) throw new Error('El video quedó vacío.');
     return {
@@ -303,7 +337,7 @@ export async function savePortrait({ root, buffer, now = new Date() }) {
       const output = join(root, 'assets', 'img', `portrait-${width}.webp`);
       const temp = `${output}.tmp-${process.pid}.webp`;
       temps.push(temp);
-      await run('ffmpeg', [
+      await run(ffmpegBinary, [
         '-y',
         '-loglevel',
         'error',

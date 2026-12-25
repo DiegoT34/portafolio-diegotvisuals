@@ -7,7 +7,7 @@ se publica: solo existe mientras ejecutas `npm run studio` en tu PC.
 ## Requisitos
 
 - Node.js 20.19 o superior (probado con Node 24).
-- ffmpeg y ffprobe en el PATH.
+- ffmpeg y ffprobe incluidos en `tools/` (no hace falta instalarlos ni tenerlos en el PATH).
 - Windows 10 o superior para `ABRIR ESTUDIO.bat` y el ZIP con `tar.exe`.
 - `cloudflared` en el PATH solo para `CLOUDFLARE TEST.bat`.
 - Un token de Netlify solo si quieres usar **Subir** (publicación automática).
@@ -238,6 +238,10 @@ correspondiente y se resalta el elemento durante 2,5 segundos.
 4. Se añaden a la biblioteca y a la galería con la categoría del filtro activo.
 5. El alt se rellena en ES y se copia a EN/PT como pendiente de traducir.
 
+Antes de copiar el archivo se calcula su SHA-256. Si esa misma imagen ya está en
+la biblioteca (aunque tenga otro nombre), la subida se bloquea con un aviso que
+indica el archivo existente; no se crea ninguna copia.
+
 También puedes usar **Trabajo → Desde biblioteca**: se abre el selector
 flotante con las fotos que aún no están en la galería. Puedes marcar varias y
 añadirlas de una vez a la categoría del filtro activo.
@@ -412,8 +416,10 @@ avisos**. Cancelar no publica nada.
 ## Problemas frecuentes
 
 - **Puerto ocupado:** el estudio prueba 4317, 4318 y 4319.
-- **ffmpeg ausente:** el diagnóstico lo marca en rojo; los medios quedan
-  deshabilitados, pero textos, contacto, CV y ZIP siguen funcionando.
+- **ffmpeg ausente:** si falta `tools/ffmpeg.exe` o `tools/ffprobe.exe`, el
+  estudio busca los ejecutables en el PATH. Si no están en ninguno de los dos
+  sitios, el diagnóstico lo marca en rojo y los medios quedan deshabilitados,
+  aunque textos, contacto, CV y ZIP siguen funcionando.
 - **Conflicto al guardar:** otro proceso cambió un JSON. Elige sobrescribir o
   recarga el estudio.
 - **Caché del service worker:** las fotos nuevas usan un slug nuevo y los reels

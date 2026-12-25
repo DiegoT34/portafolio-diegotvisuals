@@ -5,6 +5,7 @@ import {
   addGalleryItem,
   removeGalleryItem,
   moveGalleryItem,
+  swapGalleryItems,
   moveCategory,
   setGalleryCategory,
 } from '../studio/ops.js';
@@ -45,6 +46,21 @@ test('moveGalleryItem y setGalleryCategory actualizan sin duplicar', () => {
   assert.deepEqual(data.works.items.map((item) => item.slug), ['b', 'a']);
   setGalleryCategory(data, ['a', 'b'], 'retrato');
   assert.ok(data.works.items.every((item) => item.cat === 'retrato'));
+});
+
+test('swapGalleryItems intercambia dos fotos sin desplazar las intermedias', () => {
+  const data = content();
+  data.works.items = ['a', 'b', 'c', 'd'].map((slug) => ({ slug, cat: 'retrato' }));
+  swapGalleryItems(data, 0, 3);
+  assert.deepEqual(
+    data.works.items.map((item) => item.slug),
+    ['d', 'b', 'c', 'a']
+  );
+  swapGalleryItems(data, 2, 2);
+  assert.deepEqual(
+    data.works.items.map((item) => item.slug),
+    ['d', 'b', 'c', 'a']
+  );
 });
 
 test('addCategory crea la categoría y su etiqueta en los tres idiomas', () => {

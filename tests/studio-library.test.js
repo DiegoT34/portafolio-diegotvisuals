@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, writeFile, readdir } from 'node:fs/promises';
+import { mkdtemp, mkdir, writeFile, readFile, readdir } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { syncLibrary, planVariants } from '../scripts/studio/library.mjs';
@@ -37,6 +37,7 @@ test('syncLibrary crea variantes, resuelve colisiones y es idempotente', async (
   const first = await syncLibrary({ sourceDir, outDir, libraryFile, probe, encode });
   assert.equal(first.images.length, 3);
   assert.equal(encodes, 18);
+  assert.ok(first.images.every((image) => /^[a-f0-9]{64}$/.test(image.sha256)));
   assert.ok(first.images.some((image) => image.slug === 'diseno-grafico'));
 
   const second = await syncLibrary({ sourceDir, outDir, libraryFile, probe, encode });
@@ -45,4 +46,27 @@ test('syncLibrary crea variantes, resuelve colisiones y es idempotente', async (
 
   const files = await readdir(outDir);
   assert.equal(files.length, 18);
+});
+
+test('syncLibrary no recodifica si el mtime se desplaza al copiar o descomprimir', async () => {
+  const { sourceDir, outDir, libraryFile } = await fixture();
+  let encodes = 0;
+  const encode = async ({ output }) => {
+    encodes += 1;
+    await writeFile(output, 'variant'.padEnd(1200, 'x'));
+  };
+
+  await syncLibrary({ sourceDir, outDir, libraryFile, probe, encode });
+  assert.equal(encodes, 18);
+
+  // ZIP y copias redondean/ desplazan mtime hasta ~2 s sin tocar el contenido.
+  const stored = JSON.parse(await readFile(libraryFile, 'utf8'));
+  stored.images.forEach((image) => {
+    image.mtimeMs += 1500;
+  });
+  await writeFile(libraryFile, JSON.stringify(stored));
+
+  const again = await syncLibrary({ sourceDir, outDir, libraryFile, probe, encode });
+  assert.equal(again.images.length, 3);
+  assert.equal(encodes, 18, 'las variantes existentes no deben recodificarse');
 });

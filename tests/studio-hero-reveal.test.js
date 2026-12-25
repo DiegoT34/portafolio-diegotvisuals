@@ -12,12 +12,13 @@ import {
   saveHeroRevealFromLibrary,
 } from '../scripts/studio/media.mjs';
 import { probe } from '../scripts/studio/ffmpeg.mjs';
+import { ffmpegBinary } from '../scripts/studio/binaries.mjs';
 
 const run = promisify(execFile);
 
 async function tinyPng(root, name = 'fondo.png') {
   const file = join(root, name);
-  await run('ffmpeg', [
+  await run(ffmpegBinary, [
     '-y',
     '-loglevel',
     'error',
@@ -107,7 +108,7 @@ test('saveHeroReveal recorta una imagen vertical a 3:2', async () => {
   await mkdir(join(root, 'assets', 'img'), { recursive: true });
   await writeFile(join(root, 'index.html'), '<img src="/img/hero-reveal-1200.webp?v=1">');
   const source = join(root, 'vertical.png');
-  await run('ffmpeg', [
+  await run(ffmpegBinary, [
     '-y',
     '-loglevel',
     'error',

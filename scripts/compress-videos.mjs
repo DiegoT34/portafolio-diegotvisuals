@@ -6,6 +6,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
+import { ffmpegBinary } from './studio/binaries.mjs';
 
 const run = promisify(execFile);
 const ROOT = process.cwd();
@@ -28,7 +29,7 @@ const jobs = [
 ];
 
 const encode = (job) =>
-  run('ffmpeg', [
+  run(ffmpegBinary, [
     '-y', '-loglevel', 'error',
     '-i', join(SRC, job.input),
     '-vf', job.filter,
@@ -45,7 +46,7 @@ const encode = (job) =>
   ]);
 
 const poster = (job) =>
-  run('ffmpeg', [
+  run(ffmpegBinary, [
     '-y', '-loglevel', 'error',
     '-ss', '1',
     '-i', join(SRC, job.input),

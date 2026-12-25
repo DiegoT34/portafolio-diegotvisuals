@@ -632,19 +632,6 @@
   opacity: 1;
 }
 
-.work-card__cat {
-  font-size: 0.56rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--white);
-  background: rgba(255, 255, 255, 0.14);
-  backdrop-filter: blur(6px);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  padding: 0.3rem 0.55rem;
-  border-radius: 999px;
-}
-
 .work-card__index {
   margin-left: auto;
   font-size: 0.6rem;

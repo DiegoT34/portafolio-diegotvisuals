@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { buildReelArgs, buildPosterArgs, saveReel } from '../scripts/studio/media.mjs';
+import { ffmpegBinary } from '../scripts/studio/binaries.mjs';
 import { addReel, removeReel, moveReel, replaceReel } from '../studio/ops.js';
 
 const run = promisify(execFile);
@@ -22,7 +23,7 @@ test('saveReel transcodifica, genera póster y devuelve versión', async () => {
   const root = await mkdtemp(join(tmpdir(), 'dgv-reel-'));
   await mkdir(join(root, 'assets', 'video'), { recursive: true });
   const input = join(root, 'input.mp4');
-  await run('ffmpeg', [
+  await run(ffmpegBinary, [
     '-y',
     '-loglevel',
     'error',

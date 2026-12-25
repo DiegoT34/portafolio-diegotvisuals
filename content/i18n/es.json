@@ -69,7 +69,7 @@
       "conciertos": "Conciertos",
       "urbano": "Urbano",
       "naturaleza": "Naturaleza",
-      "diseno-grafico-y-branding": "DISEÑO GRAFICO Y BRANDING"
+      "diseno-grafico-y-branding": "DISEÑO GRAFICO"
     },
     "count": {
       "one": "1 fotografía",
@@ -189,7 +189,7 @@
           "Post"
         ],
         "media": [
-          "Cantante bajo luz violeta"
+          "img-20241201-003423-664"
         ]
       }
     }
@@ -350,8 +350,8 @@
     "caption": "Retrato · Sesión personal",
     "imageAlt": "Retrato del autor",
     "paragraphs": [
-      "Soy fotógrafo, editor de video y diseñador gráfico. Trabajo entre la dirección de cámara y la mesa de edición, lo que me permite acompañar un proyecto completo: la idea, el rodaje, el color y la entrega final.",
-      "Mi estilo busca la luz natural, los encuadres limpios y una edición que se sienta humana. Me interesa que cada pieza tenga intención: que una foto de boda se sienta como un recuerdo y que un reel detenga el pulso.",
+      "Soy fotógrafo, editor de video y diseñador gráfico. Trabajo desde el uso de la camara hasta la edicion y entrega, lo que me permite acompañar un proyecto completo: la idea, el rodaje, el color y la entrega final.",
+      "Mi estilo busca la luz natural, los encuadres limpios y una edición que se sienta humana.",
       "He cubierto bodas, eventos deportivos, conciertos, sesiones de retrato y campañas de producto. Trabajo con marcas, familias y artistas que quieren imágenes con carácter.",
       "Estoy radicado en Valencia, Venezuela, y trabajo con clientes de todo el país y del exterior."
     ],
@@ -447,9 +447,7 @@
     "mg-8749": "Tucán en su hábitat",
     "mg-8839": "Joven con cámara y chaqueta de color",
     "mg-8854": "Joven de cabello rizado con chaqueta",
-    "mg-8926": "Cantante bajo luz violeta",
     "mg-8963": "Performer con vestuario rojo",
-    "mg-9033": "Vocalista durante un concierto",
     "mg-9769": "Niña sonriendo con luz de color",
     "dsc00289": "Manos de novios con anillos",
     "dsc00855": "Paisaje costero con montañas",
@@ -496,24 +494,16 @@
     "1-1": "1 (1)",
     "3x3-48-und": "3x3 48 und",
     "ayden": "AYDEN",
-    "box-sticker-mockup": "Box Sticker Mockup",
     "brand-lelath": "BRAND LELATH",
     "camisa-2": "camisa (2)",
     "camisa": "CAMISA",
-    "curso-photoshop-entrenamiento": "curso photoshop entrenamiento",
-    "delivery-2": "DELIVERY-2",
     "di-maria": "DI MARIA",
-    "diseno-4": "DISEÑO 4",
     "diseno-postres": "diseño postres",
     "el-gordito-del-sabor-flyer": "el gordito del sabor flyer",
     "flyer-combo-1kg": "flyer combo 1kg",
     "flyer-combo-2kg": "flyer combo 2kg",
     "free-round-coasters-design-psd-mockups": "Free Round Coasters Design PSD Mockups",
     "free-id-holder-mockup-ayden": "Free_Id_Holder_Mockup_AYDEN",
-    "img-20240906-205111-868": "IMG_20240906_205111_868",
-    "img-20240906-205112-053": "IMG_20240906_205112_053",
-    "img-20240906-205112-402": "IMG_20240906_205112_402",
-    "img-20240916-232241-285": "IMG_20240916_232241_285",
     "jadesing": "JADESING",
     "messi": "messi",
     "nombre": "nombre",
@@ -528,9 +518,19 @@
     "diseno-grafico": "Imagen de diseño gráfico",
     "edicion": "Imagen de edición",
     "diseno-esport": "diseno-esport",
-    "jornada-veterinaria": "jornada-veterinaria",
     "jovenes-servicio": "jovenes-servicio",
     "mustang-gt": "mustang-gt",
-    "taller-comida": "taller-comida"
+    "taller-comida": "taller-comida",
+    "25-nov": "25-nov",
+    "5-diciembre-dia-del-profesor-universitario": "5-diciembre-dia-del-profesor-universitario",
+    "29-nov": "29-nov",
+    "aprender-piano": "APRENDER PIANO",
+    "dic-3-dia-de-las-personas-discapacitadas": "DIC 3 DIA DE LAS PERSONAS DISCAPACITADAS",
+    "remy-ratatuille-2-final": "remy ratatuille 2 final",
+    "remy-ratatuille": "remy ratatuille",
+    "clases-virtuales": "CLASES VIRTUALES",
+    "diseno-sin-titulo-2": "diseno-sin-titulo-2",
+    "gemini-generated-image-v2xhknv2xhknv2xh": "gemini-generated-image-v2xhknv2xhknv2xh",
+    "29-nov-andres-belloo": "29-nov-andres-belloo"
   }
 }

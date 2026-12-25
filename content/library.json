@@ -15,7 +15,8 @@
         "webp"
       ],
       "size": 1697793,
-      "mtimeMs": 1731184486950
+      "mtimeMs": 1731184486950,
+      "sha256": "86f9c0132335dee1bb8d8b4f2be82787a09cad8bd9857cf26b81d53a617eb2eb"
     },
     {
       "slug": "mg-0038",
@@ -32,7 +33,8 @@
         "webp"
       ],
       "size": 1588612,
-      "mtimeMs": 1731184490480
+      "mtimeMs": 1731184490480,
+      "sha256": "524cc6eccee42475a895414c52eba758beef8a08c26dd69a30c0f4ae7c546dc4"
     },
     {
       "slug": "mg-0056",
@@ -49,7 +51,8 @@
         "webp"
       ],
       "size": 1631641,
-      "mtimeMs": 1731184487010
+      "mtimeMs": 1731184487010,
+      "sha256": "cd654be38369044c40a28cd81606d4a0504cb2ce57717d2182549cda01b42824"
     },
     {
       "slug": "mg-0073",
@@ -66,7 +69,8 @@
         "webp"
       ],
       "size": 1688560,
-      "mtimeMs": 1731184489370
+      "mtimeMs": 1731184489370,
+      "sha256": "f162c54bc8baa311ed064af8804254ad97b3287e082fec639e8b3e11c5ca0d4b"
     },
     {
       "slug": "mg-0085",
@@ -83,7 +87,8 @@
         "webp"
       ],
       "size": 1372742,
-      "mtimeMs": 1731184491400
+      "mtimeMs": 1731184491400,
+      "sha256": "7f29d1633500a233d4e704e893b6e6a4c684195d11e63a4c41a5ae31bd04e1ed"
     },
     {
       "slug": "mg-0113",
@@ -100,7 +105,8 @@
         "webp"
       ],
       "size": 2277356,
-      "mtimeMs": 1731184490680
+      "mtimeMs": 1731184490680,
+      "sha256": "88efb935fb2793348a7a55a4d73f50af92c98e7336c93c9b405ba49e62657c7f"
     },
     {
       "slug": "mg-0171",
@@ -117,7 +123,8 @@
         "webp"
       ],
       "size": 2462374,
-      "mtimeMs": 1731184490900
+      "mtimeMs": 1731184490900,
+      "sha256": "e6447ddcaf0a3e4b8c6a38c30a25d742f2ed32f428a4399e79ad96851a902710"
     },
     {
       "slug": "mg-0552",
@@ -134,7 +141,8 @@
         "webp"
       ],
       "size": 17361128,
-      "mtimeMs": 1732679817230
+      "mtimeMs": 1732679817230,
+      "sha256": "7c984a8a90c865be29cb1e27e286ec33dde7b14a2b75ee73a7989f74d71d684c"
     },
     {
       "slug": "mg-1668",
@@ -151,7 +159,8 @@
         "webp"
       ],
       "size": 13654571,
-      "mtimeMs": 1751830698000
+      "mtimeMs": 1751830698000,
+      "sha256": "6a37671dafff4b252ac7573d5114c3a07c577c4ac1cb8628c1a91c240518e33f"
     },
     {
       "slug": "mg-1676",
@@ -168,7 +177,8 @@
         "webp"
       ],
       "size": 12888194,
-      "mtimeMs": 1751830642000
+      "mtimeMs": 1751830642000,
+      "sha256": "b4647bd05f4bc985a1da65fab2adbd72fcc8d2f6668175a54e6191e1035238bc"
     },
     {
       "slug": "mg-1677",
@@ -185,7 +195,8 @@
         "webp"
       ],
       "size": 16439581,
-      "mtimeMs": 1751830614000
+      "mtimeMs": 1751830614000,
+      "sha256": "f4a3219232cba3ee5835ad994c03fe8305c13fa54243ce3f4baf9df2a2a9ada0"
     },
     {
       "slug": "mg-1698",
@@ -202,7 +213,8 @@
         "webp"
       ],
       "size": 19578736,
-      "mtimeMs": 1751830062000
+      "mtimeMs": 1751830062000,
+      "sha256": "a4b50003ad3235c19cf96d312c3238f369f7569f80bdbda701568b50c58cc73a"
     },
     {
       "slug": "mg-1738",
@@ -219,7 +231,8 @@
         "webp"
       ],
       "size": 16885143,
-      "mtimeMs": 1751829542000
+      "mtimeMs": 1751829542000,
+      "sha256": "1be4a9980455aa51cf670a5d09b455992d02a4e3be2afec73aa27cad3ee2ae6a"
     },
     {
       "slug": "mg-1813",
@@ -236,7 +249,8 @@
         "webp"
       ],
       "size": 15445960,
-      "mtimeMs": 1751828206000
+      "mtimeMs": 1751828206000,
+      "sha256": "babaae7ecc3834c818e5cd43c7e51fae149fae90141b00f02eb734668d0aa58e"
     },
     {
       "slug": "mg-1834",
@@ -253,7 +267,8 @@
         "webp"
       ],
       "size": 14394837,
-      "mtimeMs": 1751773898000
+      "mtimeMs": 1751773898000,
+      "sha256": "11ee50e15f51eacdf39b8bf43c0ebc692c83f0f24378e6a9c7105317f01b7822"
     },
     {
       "slug": "mg-2098",
@@ -270,7 +285,8 @@
         "webp"
       ],
       "size": 13506507,
-      "mtimeMs": 1754177284000
+      "mtimeMs": 1754177284000,
+      "sha256": "b67fb881cb811ae9f4b440a65306fa9a65ea21beeaefb9d90757bc68102b1b19"
     },
     {
       "slug": "mg-2112",
@@ -287,7 +303,8 @@
         "webp"
       ],
       "size": 3845276,
-      "mtimeMs": 1754177040000
+      "mtimeMs": 1754177040000,
+      "sha256": "f796acbe1933f76341c9063b2c71705c2ad00f2986ec4b9d34710a797da1eeb9"
     },
     {
       "slug": "mg-2135",
@@ -304,7 +321,8 @@
         "webp"
       ],
       "size": 5830441,
-      "mtimeMs": 1754177044000
+      "mtimeMs": 1754177044000,
+      "sha256": "cb34ee8c74f4302acbcf9f998fcefccd6993b51998b9ba28023e8576dd2cdd2a"
     },
     {
       "slug": "mg-2140",
@@ -321,7 +339,8 @@
         "webp"
       ],
       "size": 5654742,
-      "mtimeMs": 1754177042000
+      "mtimeMs": 1754177042000,
+      "sha256": "d2c053be3af52438d9f890d4328228d700d5ce8c8aea33eeef55d582ca13e75e"
     },
     {
       "slug": "mg-2203",
@@ -338,7 +357,8 @@
         "webp"
       ],
       "size": 5364254,
-      "mtimeMs": 1754177046000
+      "mtimeMs": 1754177046000,
+      "sha256": "38d7472342e6f57c1665fc9972272e5d59e6fb0bd20e756bdab6cf3f14531ccb"
     },
     {
       "slug": "mg-2339",
@@ -355,7 +375,8 @@
         "webp"
       ],
       "size": 7148677,
-      "mtimeMs": 1754177054000
+      "mtimeMs": 1754177054000,
+      "sha256": "33d800dc8c7376c7e820a74f37d9393fd2973876811075bd513b064e60f232b0"
     },
     {
       "slug": "mg-2346-1",
@@ -372,7 +393,8 @@
         "webp"
       ],
       "size": 5580415,
-      "mtimeMs": 1754177054000
+      "mtimeMs": 1754177054000,
+      "sha256": "9ccbf3fc9445bdf40e4c8acdfe8a2c033d2a4f47859fd5f31088624f3de03972"
     },
     {
       "slug": "mg-2397",
@@ -389,7 +411,8 @@
         "webp"
       ],
       "size": 6976482,
-      "mtimeMs": 1754177058000
+      "mtimeMs": 1754177058000,
+      "sha256": "429d5ac2330bb6e6f434a0d108a9c1f88cf3eee0351db509937ca018cb7f4035"
     },
     {
       "slug": "mg-2414",
@@ -406,7 +429,8 @@
         "webp"
       ],
       "size": 4383114,
-      "mtimeMs": 1754177058000
+      "mtimeMs": 1754177058000,
+      "sha256": "4ea0ea1c68c2778f9ca610e9a8b4a7e2fc136af55432b3e460f4d6beabb89088"
     },
     {
       "slug": "mg-2995",
@@ -423,7 +447,8 @@
         "webp"
       ],
       "size": 8301484,
-      "mtimeMs": 1714580878000
+      "mtimeMs": 1714580878000,
+      "sha256": "af571220e1e3c4b699cba627452dd91989b31a5729951ccb886413633c3d7fcc"
     },
     {
       "slug": "mg-3319",
@@ -440,7 +465,8 @@
         "webp"
       ],
       "size": 3711155,
-      "mtimeMs": 1755276788000
+      "mtimeMs": 1755276788000,
+      "sha256": "23abdbe4f17d405101512d0262f3975946e6b3a5a6690df1a15857cfc3889f46"
     },
     {
       "slug": "mg-3325",
@@ -457,7 +483,8 @@
         "webp"
       ],
       "size": 4888056,
-      "mtimeMs": 1755276314000
+      "mtimeMs": 1755276314000,
+      "sha256": "e4c6cd8815e474ac33ad8a0a9766cc05d949b75178dc6d2b77ece8f5ca2764c7"
     },
     {
       "slug": "mg-3378-1",
@@ -474,7 +501,8 @@
         "webp"
       ],
       "size": 4120443,
-      "mtimeMs": 1755288810000
+      "mtimeMs": 1755288810000,
+      "sha256": "d8ceb71d01d6a1873497ccef81a2f088f46c3dc7c9af7e7df070057b588ae4cb"
     },
     {
       "slug": "mg-3398",
@@ -491,7 +519,8 @@
         "webp"
       ],
       "size": 3674053,
-      "mtimeMs": 1755289918000
+      "mtimeMs": 1755289918000,
+      "sha256": "4b4dd895e5e7f6cb6f08151dd7b71dbe1bc27a4ab5f6b88971d2933d89056c82"
     },
     {
       "slug": "mg-3433",
@@ -508,7 +537,8 @@
         "webp"
       ],
       "size": 4386662,
-      "mtimeMs": 1755291984000
+      "mtimeMs": 1755291984000,
+      "sha256": "e0310ca4636c149744fdd1364976d1110292b5554facfac5b7d6fe6c0afca9e0"
     },
     {
       "slug": "mg-7651",
@@ -525,7 +555,8 @@
         "webp"
       ],
       "size": 634383,
-      "mtimeMs": 1718130158000
+      "mtimeMs": 1718130158000,
+      "sha256": "535bd9a255aa96671f1fbefaf486bee1f31d155e468fb90563869e6dbaa62bae"
     },
     {
       "slug": "mg-7654",
@@ -542,7 +573,8 @@
         "webp"
       ],
       "size": 361220,
-      "mtimeMs": 1718130160000
+      "mtimeMs": 1718130160000,
+      "sha256": "acb706bcdfae3e27291e06461bf13059d4cf670cc03cee6697d5d212d028ed4a"
     },
     {
       "slug": "mg-7832-1",
@@ -559,7 +591,8 @@
         "webp"
       ],
       "size": 3447532,
-      "mtimeMs": 1718228677000
+      "mtimeMs": 1718228677000,
+      "sha256": "f51798c107aee2d0c80c83a9e01a6b1a19cd031b32d58b1287cb5ae5c96d68b5"
     },
     {
       "slug": "mg-8215",
@@ -576,7 +609,8 @@
         "webp"
       ],
       "size": 2159399,
-      "mtimeMs": 1719228509000
+      "mtimeMs": 1719228509000,
+      "sha256": "a96f8ac59052366ed30c9a67e7012c75295faef0ad9745c317a97a8102f2a3cc"
     },
     {
       "slug": "mg-8234",
@@ -593,7 +627,8 @@
         "webp"
       ],
       "size": 15858724,
-      "mtimeMs": 1719347662000
+      "mtimeMs": 1719347662000,
+      "sha256": "cb7369eeda97719471b8f5cd72eb4f4a3c18358bfc0dbc230474a827505eb7af"
     },
     {
       "slug": "mg-8240",
@@ -610,7 +645,8 @@
         "webp"
       ],
       "size": 20680973,
-      "mtimeMs": 1719347824000
+      "mtimeMs": 1719347824000,
+      "sha256": "01682b477a0be9dea0c4c9f2e337a110942543cae67fd3e2aaef4c037d6c86c0"
     },
     {
       "slug": "mg-8265",
@@ -627,7 +663,8 @@
         "webp"
       ],
       "size": 15215981,
-      "mtimeMs": 1719347790000
+      "mtimeMs": 1719347790000,
+      "sha256": "0dd83513ba485ec169f76a1c296268966ecd8a12305c7428cea18b0a87a1b765"
     },
     {
       "slug": "mg-8268",
@@ -644,7 +681,8 @@
         "webp"
       ],
       "size": 14256952,
-      "mtimeMs": 1719347790000
+      "mtimeMs": 1719347790000,
+      "sha256": "e46d16c4932cbbab53cb54365f82299a4e09144b5eecfd946ee60df928ad3c1f"
     },
     {
       "slug": "mg-8667",
@@ -661,7 +699,8 @@
         "webp"
       ],
       "size": 18441074,
-      "mtimeMs": 1768375305000
+      "mtimeMs": 1768375305000,
+      "sha256": "1c017655296bf33ba4a76dde12550ac5598834f6e7045aea387ad0dc59f146ca"
     },
     {
       "slug": "mg-8749",
@@ -678,7 +717,8 @@
         "webp"
       ],
       "size": 16958745,
-      "mtimeMs": 1768377156000
+      "mtimeMs": 1768377156000,
+      "sha256": "acb340af4e9d05df1f5266819aa050dce7c7b70461db257e480017c8ea03b7f6"
     },
     {
       "slug": "mg-8839",
@@ -695,7 +735,8 @@
         "webp"
       ],
       "size": 3081231,
-      "mtimeMs": 1721415887000
+      "mtimeMs": 1721415887000,
+      "sha256": "1d52ad3f600927121d8d943d6910bab0fae6ddea36e87fec8f0d991a3adaf309"
     },
     {
       "slug": "mg-8854",
@@ -712,24 +753,8 @@
         "webp"
       ],
       "size": 25517967,
-      "mtimeMs": 1768379437000
-    },
-    {
-      "slug": "mg-8926",
-      "file": "_MG_8926.jpg",
-      "w": 4081,
-      "h": 2721,
-      "widths": [
-        480,
-        1000,
-        1600
-      ],
-      "formats": [
-        "avif",
-        "webp"
-      ],
-      "size": 1651314,
-      "mtimeMs": 1721415948000
+      "mtimeMs": 1768379437000,
+      "sha256": "3e9751b40ca3b35ae351ed9761bb8e8a371d531fd5627d369d7bb34472fa7982"
     },
     {
       "slug": "mg-8963",
@@ -746,24 +771,8 @@
         "webp"
       ],
       "size": 19317241,
-      "mtimeMs": 1768382156000
-    },
-    {
-      "slug": "mg-9033",
-      "file": "_MG_9033.jpg",
-      "w": 2653,
-      "h": 4081,
-      "widths": [
-        480,
-        1000,
-        1600
-      ],
-      "formats": [
-        "avif",
-        "webp"
-      ],
-      "size": 2907642,
-      "mtimeMs": 1721416003000
+      "mtimeMs": 1768382156000,
+      "sha256": "5b4e67fe10e436362034147bc936df80dbf165e1706499d703c68379346f1a34"
     },
     {
       "slug": "mg-9769",
@@ -780,7 +789,8 @@
         "webp"
       ],
       "size": 1284338,
-      "mtimeMs": 1726616487910
+      "mtimeMs": 1726616487910,
+      "sha256": "0dfc61d1b275fb7b872192a666784837896b03ed203467f528efbd0c6a05a708"
     },
     {
       "slug": "0e42d1d1b4c65b1a416a66a9319ff95d",
@@ -797,7 +807,8 @@
         "webp"
       ],
       "size": 239902,
-      "mtimeMs": 1794912446534.3047
+      "mtimeMs": 1794912446534.3047,
+      "sha256": "af3cb9a27dcb13d551a4561ab6db1f307fed03dafd8b37b7d3c2e58f41ebfff4"
     },
     {
       "slug": "1-1",
@@ -814,7 +825,62 @@
         "webp"
       ],
       "size": 216353,
-      "mtimeMs": 1794856652154.5837
+      "mtimeMs": 1794856652154.5837,
+      "sha256": "fcd899160c27a0bd924a8fb9052b071cb78b779fe58bc332de721c3d55ee3d03"
+    },
+    {
+      "slug": "25-nov",
+      "file": "25-nov.png",
+      "w": 1080,
+      "h": 1920,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 4477211,
+      "mtimeMs": 1795855464679.8708,
+      "sha256": "7309831b2650402d2cb52266ba5c4658feb33b923b690004f07dff0ab19b46df"
+    },
+    {
+      "slug": "29-nov-andres-belloo",
+      "file": "29-nov-andres-belloo.png",
+      "w": 1080,
+      "h": 1920,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 3817134,
+      "mtimeMs": 1797651742794.5483,
+      "sha256": "20172e159df12906edf8bbcb50e73b8d0424601ce3d2f6dd74dd048ea63728d0"
+    },
+    {
+      "slug": "29-nov",
+      "file": "29-nov.png",
+      "w": 1080,
+      "h": 1920,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 2749875,
+      "mtimeMs": 1795855487774.4365,
+      "sha256": "ed1d87cbcb2c34c2675ccd12fd0228e47f5d24f06db22c719294e0c1c33ed3c0"
     },
     {
       "slug": "3x3-48-und",
@@ -831,7 +897,44 @@
         "webp"
       ],
       "size": 2129592,
-      "mtimeMs": 1794856659570.3667
+      "mtimeMs": 1794856659570.3667,
+      "sha256": "2b4d5f4c9ecdbaef607fa215e124536e3a725846db42d24f70e00c182f1556ed"
+    },
+    {
+      "slug": "5-diciembre-dia-del-profesor-universitario",
+      "file": "5-diciembre-dia-del-profesor-universitario.png",
+      "w": 1080,
+      "h": 1920,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 4124800,
+      "mtimeMs": 1795855087197.912,
+      "sha256": "737b32519b93b124708a2dedb42f827aac544135e64e5c9d33979d7827a13ebd"
+    },
+    {
+      "slug": "aprender-piano",
+      "file": "aprender-piano.png",
+      "w": 1080,
+      "h": 1350,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 2049671,
+      "mtimeMs": 1795855679639.0134,
+      "sha256": "4ed7df6a75bc80360deae8b478bf868ff4bda19d9359ffced00979606a9de973"
     },
     {
       "slug": "ayden",
@@ -848,7 +951,8 @@
         "webp"
       ],
       "size": 2222693,
-      "mtimeMs": 1794856677077.9397
+      "mtimeMs": 1794856677077.9397,
+      "sha256": "0e51eefca9234831b33b41abb6a25b3657bb4044d44b78aa7df07a0d06c4ccf4"
     },
     {
       "slug": "box-sticker-mockup",
@@ -865,7 +969,8 @@
         "webp"
       ],
       "size": 29028423,
-      "mtimeMs": 1794856701846.8372
+      "mtimeMs": 1794856701846.8372,
+      "sha256": "ddef1ba669f4a788285ad4a4b60286a184954cc71695edbc2a842d508562109b"
     },
     {
       "slug": "brand-lelath",
@@ -882,7 +987,8 @@
         "webp"
       ],
       "size": 4461376,
-      "mtimeMs": 1794856730708.135
+      "mtimeMs": 1794856730708.135,
+      "sha256": "c4251323838de571c1bba77b2e4b0eec66d55aaa1143a57767c7479d9f3f92bc"
     },
     {
       "slug": "branding",
@@ -899,7 +1005,8 @@
         "webp"
       ],
       "size": 2160469,
-      "mtimeMs": 1792361434781.449
+      "mtimeMs": 1792361434781.449,
+      "sha256": "f36890be5f31d47740f069d3205f264a200c6895a6d07466a7d2d39c0c6d14e7"
     },
     {
       "slug": "camisa-2",
@@ -916,7 +1023,8 @@
         "webp"
       ],
       "size": 2413458,
-      "mtimeMs": 1794856749515.953
+      "mtimeMs": 1794856749515.953,
+      "sha256": "e6babcfe868bb8a8bccca412b8796b47ecc517893d22f888c3a2932e12f69f40"
     },
     {
       "slug": "camisa",
@@ -933,7 +1041,26 @@
         "webp"
       ],
       "size": 3778822,
-      "mtimeMs": 1794856757216.1704
+      "mtimeMs": 1794856757216.1704,
+      "sha256": "0b196f5e456ec294cd36f3ce0dd9e3c473ce6b2670634854582f76dc8a3cb764"
+    },
+    {
+      "slug": "clases-virtuales",
+      "file": "clases-virtuales.png",
+      "w": 1080,
+      "h": 1350,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 3725192,
+      "mtimeMs": 1795855766930.6455,
+      "sha256": "904ad347a02b4169eb2f652479dde133c0a2056da862c4b0f8683e3a442d2f59"
     },
     {
       "slug": "curso-photoshop-entrenamiento",
@@ -950,7 +1077,8 @@
         "webp"
       ],
       "size": 1926351,
-      "mtimeMs": 1794856773170.3396
+      "mtimeMs": 1794856773170.3396,
+      "sha256": "3d310189cf98c83e644c5b0d1d02adb85b397d280b42cafab55a7d64467e99a6"
     },
     {
       "slug": "delivery-2",
@@ -967,7 +1095,8 @@
         "webp"
       ],
       "size": 2412267,
-      "mtimeMs": 1794856790977.556
+      "mtimeMs": 1794856790977.556,
+      "sha256": "2bce34c8e0ba7d99ca5ef72c2b6c5e11ce9e6dad72c89cc3a54470757b10b114"
     },
     {
       "slug": "di-maria",
@@ -984,30 +1113,14 @@
         "webp"
       ],
       "size": 5076732,
-      "mtimeMs": 1794856805319.8335
+      "mtimeMs": 1794856805319.8335,
+      "sha256": "1b928e02f242bdfa64ef2ae00d939f0ba68a8ac9474a60dd5e27ab71376c8d6e"
     },
     {
-      "slug": "diseno-4",
-      "file": "diseno-4.png",
-      "w": 945,
-      "h": 945,
-      "widths": [
-        480,
-        1000,
-        1600
-      ],
-      "formats": [
-        "avif",
-        "webp"
-      ],
-      "size": 410045,
-      "mtimeMs": 1794856817325.787
-    },
-    {
-      "slug": "diseno-esport",
-      "file": "diseno-esport.png",
+      "slug": "dic-3-dia-de-las-personas-discapacitadas",
+      "file": "dic-3-dia-de-las-personas-discapacitadas.png",
       "w": 1080,
-      "h": 1350,
+      "h": 1920,
       "widths": [
         480,
         1000,
@@ -1017,25 +1130,9 @@
         "avif",
         "webp"
       ],
-      "size": 2103990,
-      "mtimeMs": 1795500627152.7336
-    },
-    {
-      "slug": "diseno-postres",
-      "file": "diseno-postres.png",
-      "w": 2160,
-      "h": 2700,
-      "widths": [
-        480,
-        1000,
-        1600
-      ],
-      "formats": [
-        "avif",
-        "webp"
-      ],
-      "size": 2680555,
-      "mtimeMs": 1794856824829.5566
+      "size": 3147941,
+      "mtimeMs": 1795855727460.421,
+      "sha256": "4e61932f1766cd0c9d49624dab625d0b9cf2691ff16897feba6e96a44a350f49"
     },
     {
       "slug": "diseno-grafico",
@@ -1052,7 +1149,80 @@
         "webp"
       ],
       "size": 4339792,
-      "mtimeMs": 1794559662338.5784
+      "mtimeMs": 1794559662338.5784,
+      "sha256": "6c0eda4978d902bf214b3c2845022b76639231ef19ced73bda09ea4e552077a9"
+    },
+    {
+      "slug": "diseno-4",
+      "file": "diseno-4.png",
+      "w": 945,
+      "h": 945,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 410045,
+      "mtimeMs": 1794856817325.787,
+      "sha256": "7dfe6551f9794702d3c6ba788803687971b010f7043d038aa58922fa6326f688"
+    },
+    {
+      "slug": "diseno-esport",
+      "file": "diseno-esport.png",
+      "w": 1080,
+      "h": 1350,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 2103990,
+      "mtimeMs": 1795500627152.7336,
+      "sha256": "799ba5d687ab0cc4cdd4b50d5cdd80cebc8cb5e17abe788e797244ac0bd64720"
+    },
+    {
+      "slug": "diseno-postres",
+      "file": "diseno-postres.png",
+      "w": 2160,
+      "h": 2700,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 2680555,
+      "mtimeMs": 1794856824829.5566,
+      "sha256": "30bbd14a59a3e2fc8c4fc8e019576fe05296a7cb28234a60f22d43028b508987"
+    },
+    {
+      "slug": "diseno-sin-titulo-2",
+      "file": "diseno-sin-titulo-2.png",
+      "w": 1080,
+      "h": 1920,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 3396632,
+      "mtimeMs": 1797651422505.8992,
+      "sha256": "8f807683d026321f403468eb93aab9cd87ddb8fc229ef71e8905e3a384be4e1b"
     },
     {
       "slug": "dsc00289",
@@ -1069,7 +1239,8 @@
         "webp"
       ],
       "size": 7876288,
-      "mtimeMs": 1701021391000
+      "mtimeMs": 1701021391000,
+      "sha256": "98f3903441d3e6b762018a862a033e2879c3f132040eb2e2ac921705071e87d5"
     },
     {
       "slug": "dsc00855",
@@ -1086,7 +1257,8 @@
         "webp"
       ],
       "size": 8997766,
-      "mtimeMs": 1703018184000
+      "mtimeMs": 1703018184000,
+      "sha256": "9c82736cfaf7b824f45ca7889b96d60ea322b0512c0b157f677eb943d939ab28"
     },
     {
       "slug": "dsc00860",
@@ -1103,7 +1275,8 @@
         "webp"
       ],
       "size": 2982243,
-      "mtimeMs": 1703018222000
+      "mtimeMs": 1703018222000,
+      "sha256": "5722a5b8a37e2adfed8a81a6e9d10096df014fb620fdec40b42567fe34ee525c"
     },
     {
       "slug": "dsc00928",
@@ -1120,7 +1293,8 @@
         "webp"
       ],
       "size": 9183460,
-      "mtimeMs": 1703018892000
+      "mtimeMs": 1703018892000,
+      "sha256": "bee1c89e51bac4f8393b268e5da2183a65b952e2d90517e135af686c4aca1358"
     },
     {
       "slug": "dsc00942",
@@ -1137,7 +1311,8 @@
         "webp"
       ],
       "size": 10051598,
-      "mtimeMs": 1703019062000
+      "mtimeMs": 1703019062000,
+      "sha256": "710c7dcedd008b954627f541db59ecbfcd4ce00e406f9d252f72e384d0e8724b"
     },
     {
       "slug": "dsc00952",
@@ -1154,7 +1329,8 @@
         "webp"
       ],
       "size": 10293821,
-      "mtimeMs": 1703019198000
+      "mtimeMs": 1703019198000,
+      "sha256": "e0b248b17d42b2659c6eb91ec41c92d66454111a68ef3ff8250297d608242a17"
     },
     {
       "slug": "dsc01001",
@@ -1171,7 +1347,8 @@
         "webp"
       ],
       "size": 6056862,
-      "mtimeMs": 1703021038000
+      "mtimeMs": 1703021038000,
+      "sha256": "5729642af2790bb85fd5e1d9fdebe6301817c55641e71a40d26b607ac1f52e8f"
     },
     {
       "slug": "dsc01203",
@@ -1188,7 +1365,8 @@
         "webp"
       ],
       "size": 8441282,
-      "mtimeMs": 1703015728000
+      "mtimeMs": 1703015728000,
+      "sha256": "0f829ea0e833d7375025d0961e86dd3b7489d1b9f909d597c6eed7d3ef558ea9"
     },
     {
       "slug": "dsc01775",
@@ -1205,7 +1383,8 @@
         "webp"
       ],
       "size": 5395984,
-      "mtimeMs": 1706455278000
+      "mtimeMs": 1706455278000,
+      "sha256": "2a8237e204aeb679591e69c56bbc29b7bc27576ef908b03d5dd48f1060bd9eec"
     },
     {
       "slug": "dsc01782",
@@ -1222,7 +1401,8 @@
         "webp"
       ],
       "size": 8753166,
-      "mtimeMs": 1706455127000
+      "mtimeMs": 1706455127000,
+      "sha256": "3f50b75d3ef24a96f4ab5b9d329620a2910d3ba188d7a156c471973c81324623"
     },
     {
       "slug": "dsc01838",
@@ -1239,7 +1419,8 @@
         "webp"
       ],
       "size": 11563440,
-      "mtimeMs": 1708125354000
+      "mtimeMs": 1708125354000,
+      "sha256": "1dfa06f69625ab6a8edf0d4ca005ff59b11e961edcef9d2905c9189969e283b8"
     },
     {
       "slug": "dsc01843",
@@ -1256,7 +1437,8 @@
         "webp"
       ],
       "size": 7264782,
-      "mtimeMs": 1708125318000
+      "mtimeMs": 1708125318000,
+      "sha256": "0427c299b16c533bd30cc5b53770c95cdcd2d6ad68ecd3dd24b2ee73cffe1905"
     },
     {
       "slug": "dsc02266",
@@ -1273,7 +1455,8 @@
         "webp"
       ],
       "size": 6780624,
-      "mtimeMs": 1708452633000
+      "mtimeMs": 1708452633000,
+      "sha256": "e7c515f775f29d3d1c08d88cb421c48ec413fbedccf2512745f16fd2c503afdd"
     },
     {
       "slug": "dsc02272",
@@ -1290,7 +1473,8 @@
         "webp"
       ],
       "size": 5727821,
-      "mtimeMs": 1708451149000
+      "mtimeMs": 1708451149000,
+      "sha256": "f7cfef517ad3c4a52b68da24aaf2a13287664200601b32c37bbf630b2524e14e"
     },
     {
       "slug": "dsc02285",
@@ -1307,7 +1491,8 @@
         "webp"
       ],
       "size": 7321962,
-      "mtimeMs": 1708451568000
+      "mtimeMs": 1708451568000,
+      "sha256": "1dcd71efb343ed828aaa7c63142fa320c3d82c200bfa8214f8921dbcc9c8e342"
     },
     {
       "slug": "dsc02444",
@@ -1324,7 +1509,8 @@
         "webp"
       ],
       "size": 5556577,
-      "mtimeMs": 1708887196000
+      "mtimeMs": 1708887196000,
+      "sha256": "484c4cfcf44bb9b74928a19b1262713fc468baa0148191e4f2e77a03d865344f"
     },
     {
       "slug": "dsc02744",
@@ -1341,7 +1527,8 @@
         "webp"
       ],
       "size": 5362433,
-      "mtimeMs": 1710921394000
+      "mtimeMs": 1710921394000,
+      "sha256": "217daaffc8e7c0b0080ac1176f07078d9f442205200e472764f1690c8f584d3c"
     },
     {
       "slug": "dsc02759",
@@ -1358,7 +1545,8 @@
         "webp"
       ],
       "size": 3318693,
-      "mtimeMs": 1710920587000
+      "mtimeMs": 1710920587000,
+      "sha256": "dba58ab5fe0b17ca7cc2d5a4d4378b60be0a7e2e8b65410d407241c4b579231c"
     },
     {
       "slug": "dsc03373",
@@ -1375,7 +1563,8 @@
         "webp"
       ],
       "size": 3396939,
-      "mtimeMs": 1713567453000
+      "mtimeMs": 1713567453000,
+      "sha256": "101c6ef1d3230208c9cacde0cecc728324acea095e2d085f647c13b8002e67ee"
     },
     {
       "slug": "dsc03398",
@@ -1392,7 +1581,8 @@
         "webp"
       ],
       "size": 10198388,
-      "mtimeMs": 1713824007000
+      "mtimeMs": 1713824007000,
+      "sha256": "9f86b65e2433e2e1a4d120f348a7d03f80453317219e374c99234fe65325cd35"
     },
     {
       "slug": "dsc03435",
@@ -1409,7 +1599,8 @@
         "webp"
       ],
       "size": 3199654,
-      "mtimeMs": 1713824009000
+      "mtimeMs": 1713824009000,
+      "sha256": "1e449c5c8320aefe2d1a88654d42e9b7a7e4e86370343ee0dd404484036a6295"
     },
     {
       "slug": "dsc03524",
@@ -1426,7 +1617,8 @@
         "webp"
       ],
       "size": 7552872,
-      "mtimeMs": 1713823997000
+      "mtimeMs": 1713823997000,
+      "sha256": "b6e2f85a23bde65ec74cd7a1bd770e2ce993664a3df073314290c61a600afff0"
     },
     {
       "slug": "dsc03649",
@@ -1443,7 +1635,8 @@
         "webp"
       ],
       "size": 4595723,
-      "mtimeMs": 1713906503000
+      "mtimeMs": 1713906503000,
+      "sha256": "724517e64bd06abed8d35d9e0317b37616358074ff7f4e9815c7b1dd7e10adaa"
     },
     {
       "slug": "dsc04142",
@@ -1460,7 +1653,8 @@
         "webp"
       ],
       "size": 12878552,
-      "mtimeMs": 1715358208000
+      "mtimeMs": 1715358208000,
+      "sha256": "b6350b75e2c959e6cfa46112831839068c93fdeb89ef5aabc719dd2d7aefa410"
     },
     {
       "slug": "dsc04149",
@@ -1477,7 +1671,8 @@
         "webp"
       ],
       "size": 12229907,
-      "mtimeMs": 1715358208000
+      "mtimeMs": 1715358208000,
+      "sha256": "a6585ae75e66cc87e363cc86a47e41ffb7ddd46c242bed9e56276fd3c1846ccc"
     },
     {
       "slug": "dsc04160",
@@ -1494,7 +1689,8 @@
         "webp"
       ],
       "size": 10100500,
-      "mtimeMs": 1715358207000
+      "mtimeMs": 1715358207000,
+      "sha256": "435db0955d603087929824955a03cf7e478107d5264524cd6737cbe6931dc945"
     },
     {
       "slug": "dsc04163",
@@ -1511,7 +1707,8 @@
         "webp"
       ],
       "size": 10388080,
-      "mtimeMs": 1715358212000
+      "mtimeMs": 1715358212000,
+      "sha256": "3016a0ae025e10b8b2afc89e7259e0f673389ad2d63e75f2a2d46aa14ed44235"
     },
     {
       "slug": "dsc04204",
@@ -1528,7 +1725,8 @@
         "webp"
       ],
       "size": 11714206,
-      "mtimeMs": 1715358217000
+      "mtimeMs": 1715358217000,
+      "sha256": "4c0afcdd872013e78bd5caeeb7fe30b66646a45fa7d0098eadcdf22da7d3d06f"
     },
     {
       "slug": "dsc04207",
@@ -1545,7 +1743,8 @@
         "webp"
       ],
       "size": 13044313,
-      "mtimeMs": 1715358213000
+      "mtimeMs": 1715358213000,
+      "sha256": "9013dd4ad27b52b1a3c8810cc487d50fb39d79f900dc01ca4e4a4ba83ccd6915"
     },
     {
       "slug": "dsc04278",
@@ -1562,7 +1761,8 @@
         "webp"
       ],
       "size": 5608497,
-      "mtimeMs": 1715524268000
+      "mtimeMs": 1715524268000,
+      "sha256": "0516345bdc4fd8d6ba71387f5ee6a816327c38766db1a1ed7c21d06757aa9ded"
     },
     {
       "slug": "dsc04306",
@@ -1579,7 +1779,8 @@
         "webp"
       ],
       "size": 5958201,
-      "mtimeMs": 1715524252000
+      "mtimeMs": 1715524252000,
+      "sha256": "314344cda370fce88b5b09ac97cde65c801ea9597334448a95712cd8e1998463"
     },
     {
       "slug": "dsc04324",
@@ -1596,7 +1797,8 @@
         "webp"
       ],
       "size": 6379445,
-      "mtimeMs": 1715524233000
+      "mtimeMs": 1715524233000,
+      "sha256": "aa297592c48c6e64e10e4742832f5a1c0cdde41ff16b21d3ca56ab4963d1f6cb"
     },
     {
       "slug": "dsc06027",
@@ -1613,7 +1815,8 @@
         "webp"
       ],
       "size": 4241683,
-      "mtimeMs": 1676648266000
+      "mtimeMs": 1676648266000,
+      "sha256": "eb9fe6ad35a7618a812637afe03771d6c4815e7160f8d8fd9f578d517fb13e41"
     },
     {
       "slug": "edicion",
@@ -1630,7 +1833,8 @@
         "webp"
       ],
       "size": 3960963,
-      "mtimeMs": 1794559651148.401
+      "mtimeMs": 1794559651148.401,
+      "sha256": "7b868f983ad57fec7e9faff44fdfd3ad7f7f881e2448d85ca8afcefaa91dddaf"
     },
     {
       "slug": "el-gordito-del-sabor-flyer",
@@ -1647,7 +1851,8 @@
         "webp"
       ],
       "size": 385670,
-      "mtimeMs": 1794856833515.523
+      "mtimeMs": 1794856833515.523,
+      "sha256": "27006c8c4640f712f09bc29a644909ac7e4219dc3a799b27ff801c8084ef544d"
     },
     {
       "slug": "flyer-combo-1kg",
@@ -1664,7 +1869,8 @@
         "webp"
       ],
       "size": 2837478,
-      "mtimeMs": 1794856837270.8079
+      "mtimeMs": 1794856837270.8079,
+      "sha256": "07088c731f679958efcf71d9a30fc95fe9d920b382106356d0f118bef7aebc22"
     },
     {
       "slug": "flyer-combo-2kg",
@@ -1681,7 +1887,8 @@
         "webp"
       ],
       "size": 3687491,
-      "mtimeMs": 1794856844138.8354
+      "mtimeMs": 1794856844138.8354,
+      "sha256": "c408d22c86a5bb4c8f7a98ee013f7ba8c6d47cfc0f46c9643de54b1c6812b285"
     },
     {
       "slug": "free-id-holder-mockup-ayden",
@@ -1698,7 +1905,8 @@
         "webp"
       ],
       "size": 6185651,
-      "mtimeMs": 1794856857280.878
+      "mtimeMs": 1794856857280.878,
+      "sha256": "08dedc821816e4cfe49d28468ebe0f660137e301331897027fc26067c8a91060"
     },
     {
       "slug": "free-round-coasters-design-psd-mockups",
@@ -1715,7 +1923,26 @@
         "webp"
       ],
       "size": 2247782,
-      "mtimeMs": 1794856851852.336
+      "mtimeMs": 1794856851852.336,
+      "sha256": "d06046940cb1b78304b295fb7b86876d59c241e07466bf26d0aceb4c1750695d"
+    },
+    {
+      "slug": "gemini-generated-image-v2xhknv2xhknv2xh",
+      "file": "gemini-generated-image-v2xhknv2xhknv2xh.jpeg",
+      "w": 1790,
+      "h": 2240,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 2209708,
+      "mtimeMs": 1797651428159.4087,
+      "sha256": "71bb72da97b40b9bc0c6c2140ee5c028a46f38612c0a608aca77090ace3b8ea2"
     },
     {
       "slug": "img-1671",
@@ -1732,7 +1959,8 @@
         "webp"
       ],
       "size": 13029909,
-      "mtimeMs": 1697572471000
+      "mtimeMs": 1697572471000,
+      "sha256": "b137b2738a83edac78cf931ceca1b03ff58266fa0f3964271a02dd52e5755381"
     },
     {
       "slug": "img-20241006-145423-624",
@@ -1749,7 +1977,8 @@
         "webp"
       ],
       "size": 963926,
-      "mtimeMs": 1728240863620
+      "mtimeMs": 1728240863620,
+      "sha256": "1be575fad362814d9ecf28eeb494171057fbfffb62130ce1ce03176ee673eaa7"
     },
     {
       "slug": "img-20241006-145424-528",
@@ -1766,7 +1995,8 @@
         "webp"
       ],
       "size": 837990,
-      "mtimeMs": 1728240863600
+      "mtimeMs": 1728240863600,
+      "sha256": "02c4973bff9237ae68b491fb301f2030bf408c2af964ddd15e6b9997deeb09a1"
     },
     {
       "slug": "img-20241110-180216-591",
@@ -1783,7 +2013,8 @@
         "webp"
       ],
       "size": 3248354,
-      "mtimeMs": 1731276136070
+      "mtimeMs": 1731276136070,
+      "sha256": "4dec0cbfb42321590d7a17e4e24a7d54eb5e987168749a93562704f09f5b737a"
     },
     {
       "slug": "img-20241201-003423-664",
@@ -1800,7 +2031,8 @@
         "webp"
       ],
       "size": 24962743,
-      "mtimeMs": 1733027663800
+      "mtimeMs": 1733027663800,
+      "sha256": "e0bacd963987a6e8fbd9d7bf11b6ca491f3b554bedc607049d50ed8d14a27781"
     },
     {
       "slug": "img-20241201-012441-055",
@@ -1817,7 +2049,8 @@
         "webp"
       ],
       "size": 19228147,
-      "mtimeMs": 1733030682110
+      "mtimeMs": 1733030682110,
+      "sha256": "2d123f115cdd184fd1520dc30b48da1f0e322cc8e406bcc538ecd7dee0208a96"
     },
     {
       "slug": "img-20241201-012441-536",
@@ -1834,7 +2067,8 @@
         "webp"
       ],
       "size": 24040115,
-      "mtimeMs": 1733030682350
+      "mtimeMs": 1733030682350,
+      "sha256": "2c74f213f16c77ef415f8aa29f555fc47a3501431dbe1957c089f73886c5c287"
     },
     {
       "slug": "img-20241201-012441-550",
@@ -1851,7 +2085,8 @@
         "webp"
       ],
       "size": 13075040,
-      "mtimeMs": 1733030681650
+      "mtimeMs": 1733030681650,
+      "sha256": "0df67e1b3f0106c84ac3af61d98bea065f45f91f4fcc1686a20a1d805b332c5d"
     },
     {
       "slug": "img-4438-01",
@@ -1868,7 +2103,8 @@
         "webp"
       ],
       "size": 909100,
-      "mtimeMs": 1675180390000
+      "mtimeMs": 1675180390000,
+      "sha256": "5dd7792557edddfcdae8c7911172c789028777656208697765ad1137b7fe4586"
     },
     {
       "slug": "img-20240906-205111-868",
@@ -1885,7 +2121,8 @@
         "webp"
       ],
       "size": 2990154,
-      "mtimeMs": 1794856864481.3813
+      "mtimeMs": 1794856864481.3813,
+      "sha256": "21cef6ad9dd73d7e2bc4e99c7f547b60b5404149af215644e12791ad96e17e03"
     },
     {
       "slug": "img-20240906-205112-053",
@@ -1902,7 +2139,8 @@
         "webp"
       ],
       "size": 3306480,
-      "mtimeMs": 1794856870656.7012
+      "mtimeMs": 1794856870656.7012,
+      "sha256": "0e2b915c42a1af5cc3703117959ec6c30eb00cf63d8e9722d55af2673da9a8b4"
     },
     {
       "slug": "img-20240906-205112-402",
@@ -1919,7 +2157,8 @@
         "webp"
       ],
       "size": 2178653,
-      "mtimeMs": 1794856877492.1494
+      "mtimeMs": 1794856877492.1494,
+      "sha256": "8e7c99c91ae8f5fed6ccbcd20c8900dadf81922c6eb7964adb035c65b87f1ae5"
     },
     {
       "slug": "img-20240916-232241-285",
@@ -1936,7 +2175,8 @@
         "webp"
       ],
       "size": 3104284,
-      "mtimeMs": 1794856885033.9722
+      "mtimeMs": 1794856885033.9722,
+      "sha256": "231f7f90ce02297c62764a9c33ec60fb720b1585c3e3bc679cdd513182db5cae"
     },
     {
       "slug": "jadesing",
@@ -1953,7 +2193,8 @@
         "webp"
       ],
       "size": 8256322,
-      "mtimeMs": 1794856891974.2417
+      "mtimeMs": 1794856891974.2417,
+      "sha256": "000c4ec89c035feecd6eae183beea045deb3ede0a1333d8bf7feab5edbb55d07"
     },
     {
       "slug": "jornada-veterinaria",
@@ -1970,7 +2211,8 @@
         "webp"
       ],
       "size": 1997494,
-      "mtimeMs": 1795500632756.6409
+      "mtimeMs": 1795500632756.6409,
+      "sha256": "6facf8ae254d2de01c4270c627a65a16b78e505b3e8b57f1ef9cff10f6eac82f"
     },
     {
       "slug": "jovenes-servicio",
@@ -1987,7 +2229,8 @@
         "webp"
       ],
       "size": 1080902,
-      "mtimeMs": 1795500638313.1267
+      "mtimeMs": 1795500638313.1267,
+      "sha256": "f747e128372c8a932a372356f69a698fa19353e4bb5c1201f74a5419863d2dd7"
     },
     {
       "slug": "messi",
@@ -2004,7 +2247,8 @@
         "webp"
       ],
       "size": 2967318,
-      "mtimeMs": 1794856900712.5464
+      "mtimeMs": 1794856900712.5464,
+      "sha256": "a8f7af4404c8650749c7894a99e7b7f7ff9990fb76b8da5fae0fc4fc3d26763b"
     },
     {
       "slug": "mustang-gt",
@@ -2021,7 +2265,8 @@
         "webp"
       ],
       "size": 2126861,
-      "mtimeMs": 1795500642438.703
+      "mtimeMs": 1795500642438.703,
+      "sha256": "f9c0a4021d9cbd4ce12af7e3d608b0237d9e98fc39c2296d50ac4550cd9145b2"
     },
     {
       "slug": "nombre",
@@ -2038,7 +2283,8 @@
         "webp"
       ],
       "size": 308795,
-      "mtimeMs": 1794856906328.5034
+      "mtimeMs": 1794856906328.5034,
+      "sha256": "412b7cc00b7b287c27cc83fa3431e6c331cbd9070d320d2b1993771e8b52fae6"
     },
     {
       "slug": "prestamos-alexis",
@@ -2055,7 +2301,44 @@
         "webp"
       ],
       "size": 6843407,
-      "mtimeMs": 1794856913268.9211
+      "mtimeMs": 1794856913268.9211,
+      "sha256": "fa9bcd62e3f86f753ca03ca2c68a8690e249a6bda5213db450e95e167c27e36f"
+    },
+    {
+      "slug": "remy-ratatuille-2-final",
+      "file": "remy-ratatuille-2-final.png",
+      "w": 4483,
+      "h": 5047,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 13466168,
+      "mtimeMs": 1795855735902.3015,
+      "sha256": "f3c21ceee796fb26d59472c01a59fc1ba0657ea906a475b882aa46cd6c0dab18"
+    },
+    {
+      "slug": "remy-ratatuille",
+      "file": "remy-ratatuille.png",
+      "w": 4724,
+      "h": 6496,
+      "widths": [
+        480,
+        1000,
+        1600
+      ],
+      "formats": [
+        "avif",
+        "webp"
+      ],
+      "size": 45726319,
+      "mtimeMs": 1795855747993.0244,
+      "sha256": "02ec221ffd860a150e98c805917c7e86a9b180c6c4a7f469dd24b711e024e835"
     },
     {
       "slug": "ronaldo",
@@ -2072,7 +2355,8 @@
         "webp"
       ],
       "size": 1815295,
-      "mtimeMs": 1794856926208.0657
+      "mtimeMs": 1794856926208.0657,
+      "sha256": "090fe2ea53e0b39c8f947f3ee6389c234107b78b55d6e7d2f7fb7ec68a666e5a"
     },
     {
       "slug": "sticker",
@@ -2089,7 +2373,8 @@
         "webp"
       ],
       "size": 2142069,
-      "mtimeMs": 1794856932141.2925
+      "mtimeMs": 1794856932141.2925,
+      "sha256": "33f00beaa80bf33b587ad1db0245f3279d95f9de4f77f1c63b4df20ba5eeb64b"
     },
     {
       "slug": "taller-comida",
@@ -2106,7 +2391,8 @@
         "webp"
       ],
       "size": 2025003,
-      "mtimeMs": 1795500646842.879
+      "mtimeMs": 1795500646842.879,
+      "sha256": "46de2349756370399d81be9b64b97b8b14e52f4b211463fd17692dce09ef52d3"
     },
     {
       "slug": "tendencia-deportiva-logo",
@@ -2123,7 +2409,8 @@
         "webp"
       ],
       "size": 355921,
-      "mtimeMs": 1794856938955.4548
+      "mtimeMs": 1794856938955.4548,
+      "sha256": "0e1b9db2d2dc4ea23777132488ad67ad0d9640171982c0a43e4dc0d6ae9419bc"
     }
   ]
 }

@@ -3,6 +3,7 @@ import {
   addGalleryItem,
   removeGalleryItem,
   moveGalleryItem,
+  swapGalleryItems,
   moveCategory,
   setBulkAlts,
   removeGalleryItems,
@@ -70,7 +71,7 @@ export default {
       </div>
       <div class="filters" id="filters"></div>
       <div class="work-scroller" id="work-scroller"><div class="grid" id="grid"></div></div>
-      <p class="hint">Arrastra una foto para reordenar. Alt + flechas también reordena.</p>
+      <p class="hint">Arrastra una foto sobre otra para intercambiarlas. Alt + flechas también reordena.</p>
       <h3>Textos de la sección</h3>
       <div id="work-texts"></div>
       <h3>Categorías</h3>
@@ -261,7 +262,7 @@ export default {
           );
           const to = workItems().findIndex((item) => item.slug === card.dataset.slug);
           if (from < 0 || to < 0 || from === to) return;
-          ctx.store.updateMany(['works'], (next) => moveGalleryItem(next, from, to));
+          ctx.store.updateMany(['works'], (next) => swapGalleryItems(next, from, to));
           render();
         });
         card.addEventListener('keydown', (event) => {
@@ -607,21 +608,29 @@ export default {
 
     root.querySelector('input[type=file]').addEventListener('change', async (event) => {
       const files = [...event.target.files];
-      const cat = filter === 'todo' ? 'retrato' : filter;
-      for (const file of files) {
-        const { entry } = await ctx.api.uploadImage(file);
-        ctx.registerImage(entry);
-        ctx.store.updateMany(['works', 'i18n'], (next) => {
-          addGalleryItem(next, {
-            slug: entry.slug,
-            cat,
-            altEs: file.name.replace(/\.[^.]+$/, ''),
-          });
-        });
-      }
-      render();
-      ctx.toast(`${files.length} foto(s) añadida(s).`);
       event.target.value = '';
+      if (!files.length) return;
+      const cat = filter === 'todo' ? 'retrato' : filter;
+      const results = await Promise.allSettled(
+        files.map((file) =>
+          ctx.api.uploadImage(file).then(({ entry }) => {
+            ctx.registerImage(entry);
+            ctx.store.updateMany(['works', 'i18n'], (next) => {
+              addGalleryItem(next, {
+                slug: entry.slug,
+                cat,
+                altEs: file.name.replace(/\.[^.]+$/, ''),
+              });
+            });
+          })
+        )
+      );
+      render();
+      const added = results.filter((result) => result.status === 'fulfilled').length;
+      const failed = files.length - added;
+      ctx.toast(
+        failed ? `${added} foto(s) añadida(s) · ${failed} con error.` : `${added} foto(s) añadida(s).`
+      );
     });
 
     root.querySelector('#add-library').addEventListener('click', () => {

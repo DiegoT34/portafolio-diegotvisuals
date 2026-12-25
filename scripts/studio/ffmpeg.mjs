@@ -1,10 +1,11 @@
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { ffmpegBinary, ffprobeBinary } from './binaries.mjs';
 
 const run = promisify(execFile);
 
 export async function probe(file) {
-  const { stdout } = await run('ffprobe', [
+  const { stdout } = await run(ffprobeBinary, [
     '-v',
     'error',
     '-select_streams',
@@ -32,7 +33,7 @@ export async function encodeImage({ input, output, width, format }) {
     '-1',
   ];
   if (format === 'webp') {
-    await run('ffmpeg', [
+    await run(ffmpegBinary, [
       ...common,
       '-c:v',
       'libwebp',
@@ -46,7 +47,7 @@ export async function encodeImage({ input, output, width, format }) {
     ]);
     return;
   }
-  await run('ffmpeg', [
+  await run(ffmpegBinary, [
     ...common,
     '-c:v',
     'libsvtav1',
@@ -77,7 +78,7 @@ export async function encodeHeroReveal({ input, output, width, height, format })
     '-1',
   ];
   if (format === 'webp') {
-    await run('ffmpeg', [
+    await run(ffmpegBinary, [
       ...common,
       '-c:v',
       'libwebp',
@@ -91,7 +92,7 @@ export async function encodeHeroReveal({ input, output, width, height, format })
     ]);
     return;
   }
-  await run('ffmpeg', [
+  await run(ffmpegBinary, [
     ...common,
     '-c:v',
     'libsvtav1',

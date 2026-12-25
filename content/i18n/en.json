@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "DIEGOTVISUALS — Photographer, Filmmaker & Graphic Designer",
-    "description": "Creative portfolio of DIEGOTVISUALS: photography, video editing, filmmaking and graphic design in Valencia, Venezuela.",
-    "ogTitle": "DIEGOTVISUALS — Creative portfolio",
+    "title": "DIEGOTVISUALS — Photographer, Filmmaker, and Graphic Designer",
+    "description": "DIEGOTVISUALS' creative portfolio: photography, video editing, filmmaking, and graphic design in Valencia, Venezuela.",
+    "ogTitle": "DIEGOTVISUALS — Creative Portfolio",
     "ogDescription": "Photography, video editing, filmmaking and graphic design."
   },
   "a11y": {
@@ -69,7 +69,7 @@
       "conciertos": "Concerts",
       "urbano": "Urban",
       "naturaleza": "Nature",
-      "diseno-grafico-y-branding": "GRAPHIC DESIGN AND BRANDING"
+      "diseno-grafico-y-branding": "GRAPHIC DESIGN"
     },
     "count": {
       "one": "1 photo",
@@ -189,7 +189,7 @@
           "Post"
         ],
         "media": [
-          "Singer under violet light"
+          "The DGa"
         ]
       }
     }
@@ -447,9 +447,7 @@
     "mg-8749": "Toucan in its habitat",
     "mg-8839": "Young person with a camera and a colorful jacket",
     "mg-8854": "Young person with curly hair and a jacket",
-    "mg-8926": "Singer under violet light",
     "mg-8963": "Performer in a red costume",
-    "mg-9033": "Vocalist during a concert",
     "mg-9769": "Girl smiling under colored light",
     "dsc00289": "Newlyweds' hands with rings",
     "dsc00855": "Coastal landscape with mountains",
@@ -496,24 +494,16 @@
     "1-1": "1 (1)",
     "3x3-48-und": "3x3 48 and",
     "ayden": "AYDEN",
-    "box-sticker-mockup": "TRADUCIDO_EN_1",
     "brand-lelath": "BRAND LELATH",
     "camisa-2": "shirt (2)",
     "camisa": "Shirt",
-    "curso-photoshop-entrenamiento": "Photoshop Training Course",
-    "delivery-2": "DELIVERY-2",
     "di-maria": "BY MARIA",
-    "diseno-4": "DESIGN 4",
     "diseno-postres": "dessert design",
     "el-gordito-del-sabor-flyer": "The Chubby Guy from the \"Sabor\" Flyer",
     "flyer-combo-1kg": "Flyer combo 1kg",
     "flyer-combo-2kg": "Flyer Combo 2 kg",
     "free-round-coasters-design-psd-mockups": "TRADUCIDO_EN_2",
     "free-id-holder-mockup-ayden": "Free_ID_Holder_Mockup_AYDEN",
-    "img-20240906-205111-868": "The DGa",
-    "img-20240906-205112-053": "The DGa",
-    "img-20240906-205112-402": "The DGa",
-    "img-20240916-232241-285": "The DGa",
     "jadesing": "Jade Singh",
     "messi": "messi",
     "nombre": "number",
@@ -527,10 +517,20 @@
     "branding": "Branding image",
     "diseno-grafico": "Graphic design image",
     "edicion": "Editing image",
-    "diseno-esport": "diseno-esport",
-    "jornada-veterinaria": "jornada-veterinaria",
-    "jovenes-servicio": "jovenes-servicio",
+    "diseno-esport": "The DGa",
+    "jovenes-servicio": "The DGa",
     "mustang-gt": "mustang-gt",
-    "taller-comida": "taller-comida"
+    "taller-comida": "The DGa",
+    "25-nov": "25-nov",
+    "5-diciembre-dia-del-profesor-universitario": "The DGa",
+    "29-nov": "29-nov",
+    "aprender-piano": "LEARNING TO PLAY THE PIANO",
+    "dic-3-dia-de-las-personas-discapacitadas": "DEC 3 DAY OF PEOPLE WITH DISABILITIES",
+    "remy-ratatuille-2-final": "Remy Ratatuille 2 Final",
+    "remy-ratatuille": "Remy Ratatuille",
+    "clases-virtuales": "ONLINE CLASSES",
+    "diseno-sin-titulo-2": "The DGa",
+    "gemini-generated-image-v2xhknv2xhknv2xh": "The DGa",
+    "29-nov-andres-belloo": "The DGa"
   }
 }

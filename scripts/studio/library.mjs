@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { mkdir, readdir, readFile, rename, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { slugify, uniqueSlug } from './paths.mjs';
@@ -6,6 +7,9 @@ export const WIDTHS = [480, 1000, 1600];
 export const FORMATS = ['avif', 'webp'];
 const IMAGE_EXT = /\.(jpe?g|png|webp)$/i;
 const MIN_BYTES = 1000;
+// Copiar o descomprimir un ZIP redondea mtime hasta ~2 s sin cambiar el
+// contenido. Sin tolerancia, cada subida recodificaría todas las variantes.
+const MTIME_TOLERANCE_MS = 2500;
 
 export function planVariants(entry) {
   return WIDTHS.flatMap((width) =>
@@ -54,7 +58,10 @@ export async function syncLibrary({ sourceDir, outDir, libraryFile, probe, encod
     const abs = join(sourceDir, file);
     const stats = await stat(abs);
     let entry = previousEntry && previousEntry.slug === slug ? previousEntry : undefined;
-    const changed = !entry || entry.size !== stats.size || entry.mtimeMs !== stats.mtimeMs;
+    const changed =
+      !entry ||
+      entry.size !== stats.size ||
+      Math.abs(entry.mtimeMs - stats.mtimeMs) > MTIME_TOLERANCE_MS;
 
     if (changed) {
       const { width, height } = await probe(abs);
@@ -68,6 +75,10 @@ export async function syncLibrary({ sourceDir, outDir, libraryFile, probe, encod
         size: stats.size,
         mtimeMs: stats.mtimeMs,
       };
+    }
+    // Las entradas antiguas no tenían hash: se rellena al sincronizar.
+    if (!entry.sha256) {
+      entry.sha256 = createHash('sha256').update(await readFile(abs)).digest('hex');
     }
 
     for (const width of WIDTHS) {

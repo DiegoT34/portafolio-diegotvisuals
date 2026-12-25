@@ -46,7 +46,7 @@ Guía completa: [`docs/studio.md`](docs/studio.md).
 ## Requisitos
 
 - Node.js 20.19 o superior (probado con Node 24)
-- ffmpeg y ffprobe en el PATH (para imágenes, reels y retrato)
+- ffmpeg y ffprobe: ya vienen incluidos en `tools/` (imágenes, reels y retrato)
 - Windows 10 o superior para el ZIP (`tar.exe`) y `ABRIR ESTUDIO.bat`
 - `cloudflared` en el PATH solo si vas a usar `CLOUDFLARE TEST.bat`
 - Un token de Netlify solo si quieres usar **Subir** (publicación automática)
@@ -90,6 +90,8 @@ editarlos a mano. El estudio escribe esos JSON.
 1. Abre **Trabajo** en el estudio y usa “Añadir fotos” o “Desde biblioteca”.
 2. Se copian a `FOTOS PARA LA GALERIA DE IMAGENES/`, se generan sus variantes
    AVIF/WebP en `assets/img/works/` y se añaden a la biblioteca y a la galería.
+   Las imágenes repetidas (mismo contenido, aunque tengan otro nombre) se
+   bloquean indicando cuál ya existe.
 3. `npm run optimize` sincroniza la biblioteca si tocas los originales a mano.
 
 Los originales nunca se modifican.
@@ -140,6 +142,7 @@ content/        fuente de verdad editable (no se publica)
 studio/         panel local (no se publica)
 assets/         carpeta pública: img/, video/, cv/, favicon, sw.js
 scripts/        optimización, compresión, QR, CV y servidor del estudio
+tools/          ffmpeg.exe, ffprobe.exe y DLLs incluidos (sin instalar ni PATH)
 tests/          pruebas de datos, i18n y estudio
 docs/           documentación y plantilla del CV
 publish/        ZIP listos para Netlify (no se publica)

@@ -387,7 +387,7 @@ export default {
         const missing = document.createElement('p');
         missing.className = 'warn';
         missing.textContent =
-          'Sin ffmpeg/ffprobe no se pueden subir imágenes, reels ni retrato. Los textos, el contacto, los CV y el ZIP siguen funcionando.';
+          'Faltan los binarios en tools/ y tampoco están en el PATH. Sin ffmpeg/ffprobe no se pueden subir imágenes, reels ni retrato; los textos, el contacto, los CV y el ZIP siguen funcionando.';
         diag.append(missing);
       }
       box.append(diag);

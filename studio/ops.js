@@ -30,6 +30,14 @@ export function moveGalleryItem(content, from, to) {
   return content;
 }
 
+export function swapGalleryItems(content, from, to) {
+  const next = [...content.works.items];
+  if (from < 0 || to < 0 || from >= next.length || to >= next.length || from === to) return content;
+  [next[from], next[to]] = [next[to], next[from]];
+  content.works.items = next;
+  return content;
+}
+
 export function setGalleryCategory(content, slugs, cat) {
   const selected = new Set(slugs);
   content.works.items.forEach((item) => {

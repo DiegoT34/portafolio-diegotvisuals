@@ -28,12 +28,12 @@
     },
     {
       "id": "projects",
-      "value": 50,
+      "value": 30,
       "suffix": "+"
     },
     {
       "id": "clients",
-      "value": 50,
+      "value": 25,
       "suffix": "+"
     }
   ],

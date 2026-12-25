@@ -15,6 +15,7 @@ import { gitSync as syncGitRepo } from './git-sync.mjs';
 import { assertInside } from './paths.mjs';
 import { syncLibrary } from './library.mjs';
 import { probe, encodeImage } from './ffmpeg.mjs';
+import { ffmpegBinary, ffprobeBinary } from './binaries.mjs';
 import {
   clearNetlify,
   connectNetlify,
@@ -332,8 +333,8 @@ export async function startStudioServer({
 
           if (url.pathname === '/api/diagnostics' && req.method === 'GET') {
             const [ffmpeg, ffprobe] = await Promise.all([
-              toolAvailable('ffmpeg'),
-              toolAvailable('ffprobe'),
+              toolAvailable(ffmpegBinary),
+              toolAvailable(ffprobeBinary),
             ]);
             return send(res, 200, {
               node: process.version,

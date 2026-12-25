@@ -6,6 +6,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { mkdir, readdir, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { ffprobeBinary } from './studio/binaries.mjs';
 import { site } from '../js/data/site.js';
 import { works, categories } from '../js/data/works.js';
 import { verticalVideos } from '../js/data/videos.js';
@@ -32,7 +33,7 @@ const slugify = (name) =>
     .replace(/^-+|-+$/g, '');
 
 async function probe(file) {
-  const { stdout } = await run('ffprobe', [
+  const { stdout } = await run(ffprobeBinary, [
     '-v',
     'error',
     '-select_streams',
