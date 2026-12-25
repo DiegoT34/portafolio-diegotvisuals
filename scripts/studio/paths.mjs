@@ -27,7 +27,7 @@ export function timestamp(date = new Date()) {
 export function zipName(date = new Date()) {
   const pad = (value) => String(value).padStart(2, '0');
   const stamp = `${date.getFullYear()}${pad(date.getMonth() + 1)}${pad(date.getDate())}`;
-  return `portafolio-netlify-${stamp}-${pad(date.getHours())}${pad(date.getMinutes())}.zip`;
+  return `portafolio-${stamp}-${pad(date.getHours())}${pad(date.getMinutes())}.zip`;
 }
 
 export function assertInside(root, target) {

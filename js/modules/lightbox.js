@@ -1,8 +1,9 @@
 import { stopScroll, startScroll } from './scroll.js';
 import { onLanguageChange, t } from '../i18n/index.js';
+import { asset } from '../asset.js';
 
 const imagePath = (slug, width, format = 'webp') =>
-  `/img/works/${slug}-${width}.${format}`;
+  asset(`/img/works/${slug}-${width}.${format}`);
 
 const wrap = (value, length) => ((value % length) + length) % length;
 

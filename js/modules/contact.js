@@ -1,5 +1,6 @@
 import { site } from '../data/site.js';
 import { bindAll, getLanguage, onLanguageChange, t } from '../i18n/index.js';
+import { asset } from '../asset.js';
 
 export function initContact() {
   const mail = document.getElementById('contact-mail');
@@ -22,7 +23,7 @@ export function initContact() {
   const updateCv = () => {
     if (!cv) return;
     const lang = getLanguage();
-    cv.href = site.cv[lang];
+    cv.href = asset(site.cv[lang]);
     cv.setAttribute('download', site.cvName[lang]);
   };
 

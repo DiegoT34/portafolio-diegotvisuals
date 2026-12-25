@@ -1,6 +1,8 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  // El sitio vive en GitHub Pages: https://diegot34.github.io/portafolio-diegotvisuals/
+  base: '/portafolio-diegotvisuals/',
   publicDir: 'assets',
   server: {
     port: 5173,

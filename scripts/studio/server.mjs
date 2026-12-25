@@ -11,19 +11,11 @@ import { validateContent } from './validate.mjs';
 import { buildPreflight } from './preflight.mjs';
 import { publish, previewArgs } from './publish.mjs';
 import { createJob, runDeployJob, getJob } from './deploy-job.mjs';
-import { gitSync as syncGitRepo } from './git-sync.mjs';
 import { assertInside } from './paths.mjs';
 import { syncLibrary } from './library.mjs';
 import { probe, encodeImage } from './ffmpeg.mjs';
 import { ffmpegBinary, ffprobeBinary } from './binaries.mjs';
-import {
-  clearNetlify,
-  connectNetlify,
-  deployToNetlify,
-  getNetlifyStatus,
-  listNetlifyDeploys,
-  restoreNetlifyDeploy,
-} from './netlify.mjs';
+import { deployToGitHub, getGitHubStatus } from './github.mjs';
 import {
   aiConfigFile,
   getAiStatus,
@@ -113,11 +105,7 @@ export async function startStudioServer({
   const heroRevealSave = deps.saveHeroReveal ?? saveHeroReveal;
   const heroRevealFromLibrary = deps.saveHeroRevealFromLibrary ?? saveHeroRevealFromLibrary;
   const heroRevealVersion = deps.readHeroRevealVersion ?? readHeroRevealVersion;
-  const netlifyFetch = deps.netlifyFetch ?? fetch;
-  const netlifyDeps = {
-    fetchImpl: netlifyFetch,
-    ...(deps.netlifyFile ? { file: deps.netlifyFile } : {}),
-  };
+  const githubDeps = deps.execImpl ? { execImpl: deps.execImpl } : {};
   const aiFile = deps.aiFile ?? aiConfigFile();
   let chain = Promise.resolve();
   const serialize = (task) => {
@@ -135,19 +123,18 @@ export async function startStudioServer({
       }
 
       try {
-        if (url.pathname === '/api/netlify/deploy/start' && req.method === 'POST') {
+        if (url.pathname === '/api/github/deploy/start' && req.method === 'POST') {
           const { id } = createJob();
           runDeployJob({
             id,
             root,
             publishImpl: deps.publishImpl ?? publish,
-            deployImpl: (args) => deployToNetlify({ root, ...netlifyDeps, ...args }),
-            gitSync: deps.gitSync ?? ((args) => syncGitRepo(args)),
+            deployImpl: (args) => deployToGitHub({ root, ...githubDeps, ...args }),
             onPhase: () => {},
           }).catch(() => {});
           return send(res, 200, { id });
         }
-        if (url.pathname === '/api/netlify/deploy/status' && req.method === 'GET') {
+        if (url.pathname === '/api/github/deploy/status' && req.method === 'GET') {
           const job = getJob(url.searchParams.get('id') ?? '');
           if (!job) return send(res, 404, { error: 'Trabajo no encontrado.' });
           return send(res, 200, job);
@@ -417,39 +404,14 @@ export async function startStudioServer({
             return send(res, 200, await emptyTrash(root));
           }
 
-          if (url.pathname === '/api/netlify' && req.method === 'GET') {
-            return send(res, 200, await getNetlifyStatus({ root, ...netlifyDeps }));
+          if (url.pathname === '/api/github' && req.method === 'GET') {
+            return send(res, 200, await getGitHubStatus({ root, ...githubDeps }));
           }
 
-          if (url.pathname === '/api/netlify/connect' && req.method === 'POST') {
-            const body = await readJsonBody(req);
-            return send(
-              res,
-              200,
-              await connectNetlify({ token: body.token, site: body.site, ...netlifyDeps })
-            );
-          }
-
-          if (url.pathname === '/api/netlify/disconnect' && req.method === 'POST') {
-            return send(res, 200, await clearNetlify(netlifyDeps));
-          }
-
-          if (url.pathname === '/api/netlify/deploy' && req.method === 'POST') {
+          if (url.pathname === '/api/github/deploy' && req.method === 'POST') {
             const zip = await publish({ root });
-            const deployed = await deployToNetlify({ root, ...netlifyDeps });
+            const deployed = await deployToGitHub({ root, ...githubDeps });
             return send(res, 200, { ...deployed, zip });
-          }
-
-          if (url.pathname === '/api/netlify/deploys' && req.method === 'GET') {
-            return send(res, 200, await listNetlifyDeploys(netlifyDeps));
-          }
-
-          if (url.pathname === '/api/netlify/restore' && req.method === 'POST') {
-            const body = await readJsonBody(req);
-            if (typeof body.deployId !== 'string' || !body.deployId) {
-              return send(res, 400, { error: 'Falta el id del deploy.' });
-            }
-            return send(res, 200, await restoreNetlifyDeploy({ ...netlifyDeps, deployId: body.deployId }));
           }
 
           if (url.pathname === '/api/ai/status' && req.method === 'GET') {

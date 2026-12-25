@@ -1,9 +1,10 @@
 import { works, categories } from '../data/works.js';
 import { bindAll, bindAttr, bindText, t } from '../i18n/index.js';
 import { gsap, ScrollTrigger, prefersReducedMotion } from './scroll.js';
+import { asset } from '../asset.js';
 
 const imagePath = (slug, width, format = 'webp') =>
-  `/img/works/${slug}-${width}.${format}`;
+  asset(`/img/works/${slug}-${width}.${format}`);
 
 /**
  * Intercala las categorías para que la retícula nunca se vea agrupada.
@@ -562,7 +563,7 @@ function prefetchGallery(list) {
 
   const start = () => {
     const size = (window.devicePixelRatio || 1) > 1.4 ? 1000 : 480;
-    const urls = list.map((work) => `/img/works/${work.slug}-${size}.avif`);
+    const urls = list.map((work) => asset(`/img/works/${work.slug}-${size}.avif`));
     const CONCURRENCY = 2;
     let index = 0;
     let active = 0;

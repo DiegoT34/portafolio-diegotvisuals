@@ -66,7 +66,7 @@ export default {
         render();
         ctx.toast('Reel añadido. Guarda para publicarlo.');
         ctx.refreshPreview({ section: 'reels' });
-        ctx.refreshNetlifyStatus();
+        ctx.refreshGithubStatus();
       } catch (error) {
         ctx.toast(error.message);
       } finally {
@@ -86,7 +86,7 @@ export default {
         render();
         ctx.toast('Reel reemplazado. Guarda para publicarlo.');
         ctx.refreshPreview({ section: 'reels' });
-        ctx.refreshNetlifyStatus();
+        ctx.refreshGithubStatus();
       } catch (error) {
         ctx.toast(error.message);
       } finally {
@@ -168,7 +168,7 @@ export default {
             render();
             ctx.toast('Reel eliminado. Guarda para publicarlo.');
             ctx.refreshPreview({ section: 'reels' });
-            ctx.refreshNetlifyStatus();
+            ctx.refreshGithubStatus();
           } catch (error) {
             ctx.toast(error.message);
           }

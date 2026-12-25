@@ -236,7 +236,7 @@ export default {
           heroPreview.src = `/img/hero-reveal-1200.webp?v=${version}`;
           ctx.toast('Fondo actualizado. Publícalo para que salga en la web.');
           ctx.refreshPreview({ section: 'inicio' });
-          ctx.refreshNetlifyStatus();
+          ctx.refreshGithubStatus();
         } catch (error) {
           ctx.toast(error.message);
         } finally {
@@ -260,7 +260,7 @@ export default {
               heroPreview.src = `/img/hero-reveal-1200.webp?v=${version}`;
               ctx.toast('Fondo actualizado. Publícalo para que salga en la web.');
               ctx.refreshPreview({ section: 'inicio' });
-              ctx.refreshNetlifyStatus();
+              ctx.refreshGithubStatus();
             } catch (error) {
               ctx.toast(error.message);
             }
@@ -295,7 +295,7 @@ export default {
           });
           ctx.toast('Retrato actualizado. Guarda para publicarlo.');
           ctx.refreshPreview({ section: 'inicio' });
-          ctx.refreshNetlifyStatus();
+          ctx.refreshGithubStatus();
           render();
         } catch (error) {
           ctx.toast(error.message);

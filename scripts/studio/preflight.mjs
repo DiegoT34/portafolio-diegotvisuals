@@ -38,10 +38,9 @@ export function buildPreflight({ content, library, status = {}, dirtyKeys = [], 
     );
   }
   if (status.configured === false) {
-    blocking.push(check('no-token', 'Token de Netlify no configurado', 1, '', ['ajustes']));
-  }
-  if (status.configured === true && Number(status.remaining ?? 0) <= 0) {
-    blocking.push(check('no-credits', 'Sin subidas estimadas este mes', 0, '', ['ajustes']));
+    blocking.push(
+      check('no-remote', 'Remoto de GitHub no configurado', 1, status.error ?? '', ['ajustes'])
+    );
   }
 
   const pendingTranslations = warnings.filter(
@@ -65,16 +64,16 @@ export function buildPreflight({ content, library, status = {}, dirtyKeys = [], 
   if (identical) {
     notices.push(check('same-as-es', 'Textos idénticos al español', identical, '', ['traducciones']));
   }
-  info.push(
-    check('credits', 'Subidas estimadas este mes', Number(status.remaining ?? 0), `de ${status.limit ?? 20}`, ['ajustes'])
-  );
-  if (status.lastDeploy?.at) {
-    info.push(check('last-deploy', 'Última subida registrada', 1, status.lastDeploy.at, ['ajustes']));
+  if (status.configured === true) {
+    info.push(check('site', 'Sitio en GitHub Pages', 1, status.site?.url ?? '', ['ajustes']));
+    if (status.lastCommit?.subject) {
+      info.push(check('last-commit', 'Último commit', 1, status.lastCommit.subject, ['ajustes']));
+    }
   }
 
   info.push({
     id: 'git-sync',
-    label: 'Al publicar se actualizará el repositorio privado',
+    label: 'Al publicar: commit + push; GitHub Actions compila y publica en ~2 minutos',
     count: 1,
     detail: '',
   });

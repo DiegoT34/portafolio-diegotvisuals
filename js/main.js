@@ -17,6 +17,7 @@ import { initCursor } from './modules/cursor.js';
 import { initPhotoLens } from './modules/lens.js';
 import { initReels } from './modules/reels.js';
 import { prefetchExtras } from './modules/prefetch.js';
+import { asset } from './asset.js';
 
 function bootstrap() {
   document.documentElement.classList.add('js');
@@ -27,7 +28,7 @@ function bootstrap() {
     window.addEventListener(
       'load',
       () => {
-        navigator.serviceWorker.register('/sw.js').catch(() => {});
+        navigator.serviceWorker.register(asset('sw.js')).catch(() => {});
       },
       { once: true }
     );

@@ -6,6 +6,7 @@
  */
 import worksData from '../../content/works.json' with { type: 'json' };
 import library from '../../content/library.json' with { type: 'json' };
+import { asset } from '../asset.js';
 
 const dimensions = new Map(library.images.map((image) => [image.slug, image]));
 
@@ -21,4 +22,4 @@ export const works = worksData.items.map((item) => {
 });
 
 export const getWorkImage = (slug, width = 1000, format = 'webp') =>
-  `/img/works/${slug}-${width}.${format}`;
+  asset(`/img/works/${slug}-${width}.${format}`);

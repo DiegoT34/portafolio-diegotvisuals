@@ -33,8 +33,8 @@ foto de la biblioteca. La cabecera avisa si hay cambios sin publicar, y el
 estudio recuerda panel, idioma, filtro y scroll. Las subidas muestran un mini
 panel con total, completadas y pendientes, y **Subir** abre un checklist antes
 de publicar con historial y restauración de deploys. Guarda un borrador local
-- **Historial y respaldo:** el proyecto se publica en Netlify y, si el deploy
-  termina bien, se actualiza el repo privado de GitHub automáticamente.
+- **Historial y respaldo:** el proyecto se publica en GitHub: **Subir** hace
+  commit + push y GitHub Actions compila y publica el sitio en GitHub Pages.
 - **Subida visible:** el panel muestra las fases reales del deploy.
 - **Edición en vivo:** lo que escribes se ve en la vista previa al momento.
 - **Carrusel flotante:** bajo la galería de Trabajo, fotos aleatorias de la
@@ -49,7 +49,8 @@ Guía completa: [`docs/studio.md`](docs/studio.md).
 - ffmpeg y ffprobe: ya vienen incluidos en `tools/` (imágenes, reels y retrato)
 - Windows 10 o superior para el ZIP (`tar.exe`) y `ABRIR ESTUDIO.bat`
 - `cloudflared` en el PATH solo si vas a usar `CLOUDFLARE TEST.bat`
-- Un token de Netlify solo si quieres usar **Subir** (publicación automática)
+- Git en el PATH y credenciales de GitHub (`~/.git-credentials` con tu token)
+  solo si quieres usar **Subir** (publicación automática)
 
 ## Puesta en marcha
 
@@ -122,7 +123,8 @@ mismo leyendo `content/site.json`.
   estrategia *cache-first*. Los SVG no se cachean para que el QR no se quede
   viejo.
 - `assets/_headers` define caché de un año para `/img/*` y `/video/*` en
-  hostings compatibles (Netlify, Cloudflare Pages).
+  hostings compatibles (Netlify, Cloudflare Pages); GitHub Pages lo ignora y
+  el service worker ya cubre la caché.
 
 Los reels y el retrato suben su `?v=` al reemplazarse; las fotos nuevas usan un
 slug nuevo. No reemplaces una foto conservando el mismo nombre: quita la entrada
@@ -145,7 +147,7 @@ scripts/        optimización, compresión, QR, CV y servidor del estudio
 tools/          ffmpeg.exe, ffprobe.exe y DLLs incluidos (sin instalar ni PATH)
 tests/          pruebas de datos, i18n y estudio
 docs/           documentación y plantilla del CV
-publish/        ZIP listos para Netlify (no se publica)
+publish/        ZIP de respaldo (no se publica)
 ```
 
 ## Producción
@@ -155,19 +157,18 @@ npm run build
 npm run preview
 ```
 
-El resultado queda en `dist/`. Para publicar sin configurar nada, usa
-**Generar ZIP** en el estudio: deja `publish/portafolio-netlify-AAAAMMDD-HHmm.zip`
-con el contenido de `dist/` y rutas `/`, listo para Netlify Drop. El ZIP no
-incluye `content/`, `studio/`, `scripts/`, `tests/` ni `docs/`.
+El resultado queda en `dist/`. Para publicar usa **Subir** en la cabecera del
+estudio: construye el sitio, hace commit + push a
+`DiegoT34/portafolio-diegotvisuals` y **GitHub Actions** compila con Vite y
+publica en Pages (~2 minutos). El ZIP de respaldo queda en
+`publish/portafolio-AAAAMMDD-HHmm.zip` (no incluye `content/`, `studio/`,
+`scripts/`, `tests/` ni `docs/`).
 
-También puedes publicar directo desde el estudio con **Subir** en la cabecera.
-Configura una vez el token en **Ajustes → Publicación automática (Netlify)**; el
-sitio `diegotvisuals-portafolio.netlify.app` se vincula solo. El botón muestra
-las subidas estimadas que quedan en el mes (`16/20`) y pide confirmación antes de
-publicar. El token se guarda en tu PC, fuera del proyecto. El plan Free de
-Netlify usa 300 créditos al mes y ~15 por deploy de producción.
+También puedes publicar desde la terminal: `git add -A`, `git commit` y
+`git push`. Las credenciales de git viven en `~/.git-credentials` de tu PC,
+fuera del proyecto.
 
-Más detalles: [`docs/deploy-netlify.md`](docs/deploy-netlify.md) y
+Más detalles: [`docs/deploy-github.md`](docs/deploy-github.md) y
 [`docs/studio.md`](docs/studio.md).
 
 ## Notas

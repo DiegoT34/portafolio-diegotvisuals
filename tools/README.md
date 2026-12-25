@@ -9,7 +9,7 @@ no están, recurre al `PATH`.
   https://github.com/FFmpeg-Builds/FFmpeg-Builds (variante `win64-gpl-shared`).
 - Licencia: GPLv3. Los archivos `.dll` acompañan a los ejecutables y deben
   permanecer en esta misma carpeta.
-- No se publican: el ZIP de Netlify se genera solo desde `dist/`.
+- No se publican: el ZIP de respaldo se genera solo desde `dist/`.
 
 Para actualizarlos, descarga la misma variante, verifica el `sha256` y copia el
 contenido de `bin/` aquí.

@@ -34,7 +34,6 @@ const saveButton = document.querySelector('#save');
 const checkButton = document.querySelector('#check');
 const buildButton = document.querySelector('#build');
 const deployButton = document.querySelector('#deploy');
-const deployCount = document.querySelector('#deploy-count');
 const deployState = document.querySelector('#deploy-state');
 const studioRoot = document.querySelector('.studio');
 const preview = document.querySelector('#preview');
@@ -42,11 +41,15 @@ const togglePreview = document.querySelector('#toggle-preview');
 const frame = document.querySelector('#preview-frame');
 const previewController = createPreviewController({ getFrame: () => frame });
 frame.addEventListener('load', () => previewController.onLoad());
-let netlifyStatus = {
+let githubStatus = {
   configured: false,
-  limit: 20,
-  remaining: 20,
+  repo: null,
   site: null,
+  actionsUrl: null,
+  lastCommit: null,
+  dirty: false,
+  ahead: 0,
+  outdated: null,
   error: null,
 };
 let preflightReport = null;
@@ -165,32 +168,35 @@ function setDeployStateLabel(long, short) {
 }
 
 function renderDeployState() {
-  if (!netlifyStatus.configured) {
+  if (!githubStatus.configured) {
     setDeployStateLabel('Sin registro', '—');
     deployState.dataset.state = 'unknown';
     deployState.disabled = true;
-    deployState.title = 'Configura el token de Netlify en Ajustes.';
+    deployState.title = githubStatus.error ?? 'El proyecto no tiene remoto de GitHub.';
     return;
   }
   deployState.disabled = false;
-  if (netlifyStatus.outdated === true) {
+  if (githubStatus.outdated === true) {
     setDeployStateLabel('Cambios sin publicar', '●');
     deployState.dataset.state = 'dirty';
-    deployState.title = 'Hay cambios locales después de la última subida.';
-  } else if (netlifyStatus.outdated === false) {
+    deployState.title =
+      githubStatus.ahead > 0
+        ? `Hay ${githubStatus.ahead} commit(s) sin enviar o cambios sin guardar en git.`
+        : 'Hay cambios locales sin guardar en git.';
+  } else if (githubStatus.outdated === false) {
     setDeployStateLabel('Publicado', '✓');
     deployState.dataset.state = 'clean';
-    deployState.title = 'El sitio live coincide con el contenido local.';
+    deployState.title = 'El repositorio coincide con el contenido local.';
   } else {
     setDeployStateLabel('Sin registro', '—');
     deployState.dataset.state = 'unknown';
-    deployState.title = 'No hay una subida registrada desde el estudio para comparar.';
+    deployState.title = 'El repositorio todavía no tiene commits que comparar.';
   }
 }
 
 async function refreshPreflight() {
   try {
-    preflightReport = await api.preflight([], netlifyStatus);
+    preflightReport = await api.preflight([], githubStatus);
     const blocking = preflightReport.blocking?.length ?? 0;
     const warnings = preflightReport.warnings?.length ?? 0;
     preflightNode.hidden = false;
@@ -207,37 +213,30 @@ async function refreshPreflight() {
   }
 }
 
-async function refreshNetlifyStatus() {
+async function refreshGithubStatus() {
   try {
-    netlifyStatus = await api.netlifyStatus();
+    githubStatus = await api.githubStatus();
   } catch (error) {
-    netlifyStatus = {
+    githubStatus = {
+      ...githubStatus,
       configured: false,
-      limit: 20,
-      remaining: 20,
       site: null,
       error: error.message,
       outdated: null,
-      publishedAt: null,
-      lastDeploy: null,
     };
   }
 
   renderDeployState();
   refreshPreflight();
 
-  if (!netlifyStatus.configured) {
-    deployCount.textContent = 'sin token';
+  if (!githubStatus.configured) {
     deployButton.disabled = true;
-    deployButton.title = 'Configura el token de Netlify en Ajustes para publicar automáticamente.';
+    deployButton.title = githubStatus.error ?? 'El proyecto no tiene remoto de GitHub.';
     return;
   }
 
-  deployCount.textContent = `${netlifyStatus.remaining}/${netlifyStatus.limit}`;
-  deployButton.disabled = netlifyStatus.remaining <= 0;
-  deployButton.title = `Subida automática a ${netlifyStatus.site?.url ?? 'Netlify'} · quedan ${
-    netlifyStatus.remaining
-  } de ${netlifyStatus.limit} subidas estimadas este mes`;
+  deployButton.disabled = false;
+  deployButton.title = `Publica en GitHub (${githubStatus.site?.url ?? ''}) · GitHub Actions compila y publica el sitio en ~2 minutos`;
 }
 
 function undoLast() {
@@ -271,8 +270,8 @@ const ctx = {
   openPanel,
   undoLast,
   currentPanel: () => currentPanel,
-  refreshNetlifyStatus,
-  netlifyStatus: () => netlifyStatus,
+  refreshGithubStatus,
+  githubStatus: () => githubStatus,
   previewText: (path, value) => previewController.applyText(path, value),
   highlightPreview: (path) => previewController.highlight(path),
   actions: {
@@ -327,7 +326,7 @@ async function save({ force = false, skipConfirm = false } = {}) {
       localStorage.setItem('dgv-studio-saved-at', String(Date.now()));
     } catch {}
     refreshPreview();
-    await refreshNetlifyStatus();
+    await refreshGithubStatus();
     toast('Guardado.');
   } catch (error) {
     if (error.code === 'CONFLICT') {
@@ -416,11 +415,13 @@ function showBuild(result) {
   reveal.type = 'button';
   reveal.textContent = 'Abrir carpeta';
   reveal.addEventListener('click', () => api.reveal(name));
-  const drop = document.createElement('a');
-  drop.href = 'https://app.netlify.com/drop';
-  drop.target = '_blank';
-  drop.rel = 'noopener';
-  drop.textContent = 'Abrir Netlify Drop';
+  const repoLink = document.createElement('a');
+  repoLink.href = githubStatus.repo
+    ? `https://github.com/${githubStatus.repo}`
+    : 'https://github.com';
+  repoLink.target = '_blank';
+  repoLink.rel = 'noopener';
+  repoLink.textContent = 'Ver en GitHub';
   const preview = document.createElement('button');
   preview.type = 'button';
   preview.textContent = 'Ver compilado';
@@ -437,7 +438,7 @@ function showBuild(result) {
       toast(error.message);
     }
   });
-  actions.append(reveal, drop, preview);
+  actions.append(reveal, repoLink, preview);
   document.body.append(dialog);
   dialog.querySelector('button[value=cancel]')?.addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => dialog.remove());
@@ -495,14 +496,23 @@ function showPreflight(report, onPublish) {
 
 function showDeploy(result) {
   const dialog = document.createElement('dialog');
-  const site = result.deploy?.url ?? netlifyStatus.site?.url ?? 'Netlify';
-  const status = result.status ?? netlifyStatus;
+  const deploy = result.deploy ?? {};
+  const site = deploy.url ?? githubStatus.site?.url ?? 'GitHub';
   const zip = result.zip
     ? `<p class="hint">ZIP de respaldo: ${(result.zip.bytes / 1024 / 1024).toFixed(1)} MB · ${
         result.zip.entries
       } entradas</p>`
     : '';
-  dialog.innerHTML = `<h3>Publicado en Netlify</h3><p><a href="${site}" target="_blank" rel="noopener">${site}</a></p><p>Deploy <code>${result.deploy?.id ?? ''}</code> · quedan ${status.remaining} de ${status.limit} subidas estimadas este mes.</p>${zip}<menu><button value="cancel">Cerrar</button></menu>`;
+  const state =
+    deploy.state === 'up-to-date'
+      ? 'El repositorio ya estaba al día; no hubo cambios nuevos que enviar.'
+      : deploy.pushError
+        ? `Commit listo, pero el push falló: ${deploy.pushError}`
+        : 'Enviado a GitHub. Actions compila y publica el sitio en ~2 minutos.';
+  const actions = deploy.actionsUrl
+    ? ` · <a href="${deploy.actionsUrl}" target="_blank" rel="noopener">ver Actions</a>`
+    : '';
+  dialog.innerHTML = `<h3>Publicado en GitHub</h3><p><a href="${site}" target="_blank" rel="noopener">${site}</a></p><p>${state}${actions}</p>${zip}<menu><button value="cancel">Cerrar</button></menu>`;
   document.body.append(dialog);
   dialog.querySelector('button[value=cancel]')?.addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => dialog.remove());
@@ -511,24 +521,27 @@ function showDeploy(result) {
 
 function showPublishState() {
   const dialog = document.createElement('dialog');
-  const last = netlifyStatus.publishedAt
-    ? new Date(netlifyStatus.publishedAt).toLocaleString()
-    : 'Sin registro';
-  const deploy = netlifyStatus.lastDeploy?.at
-    ? new Date(netlifyStatus.lastDeploy.at).toLocaleString()
+  const commit = githubStatus.lastCommit
+    ? `${githubStatus.lastCommit.subject} · ${new Date(githubStatus.lastCommit.at).toLocaleString()}`
     : 'Sin registro';
   dialog.innerHTML = `<h3>Estado de publicación</h3>
-    <p><strong>Sitio:</strong> ${netlifyStatus.site?.url ?? 'Sin configurar'}</p>
-    <p><strong>Última subida:</strong> ${deploy}</p>
-    <p><strong>Contenido publicado:</strong> ${last}</p>
+    <p><strong>Sitio:</strong> ${githubStatus.site?.url ?? 'Sin configurar'}</p>
+    <p><strong>Repositorio:</strong> ${githubStatus.repo ?? 'Sin remoto'}</p>
+    <p><strong>Último commit:</strong> ${commit}</p>
     <p><strong>Estado:</strong> ${
-      netlifyStatus.outdated === true
-        ? 'Hay cambios sin publicar'
-        : netlifyStatus.outdated === false
+      githubStatus.outdated === true
+        ? githubStatus.ahead > 0
+          ? `${githubStatus.ahead} commit(s) sin enviar`
+          : 'Hay cambios sin guardar en git'
+        : githubStatus.outdated === false
           ? 'Publicado'
           : 'Sin registro de comparación'
     }</p>
-    <p><strong>Subidas restantes:</strong> ${netlifyStatus.remaining} de ${netlifyStatus.limit}</p>
+    ${
+      githubStatus.actionsUrl
+        ? `<p><a href="${githubStatus.actionsUrl}" target="_blank" rel="noopener">Ver GitHub Actions</a></p>`
+        : ''
+    }
     <menu><button value="cancel">Cerrar</button></menu>`;
   document.body.append(dialog);
   dialog.querySelector('button[value=cancel]')?.addEventListener('click', () => dialog.close());
@@ -628,7 +641,7 @@ async function runCheck({ panel = null } = {}) {
 }
 
 async function runBuild() {
-  if (!confirm('¿Generar el ZIP para Netlify Drop?')) return;
+  if (!confirm('¿Generar el ZIP de respaldo del sitio?')) return;
   buildButton.disabled = true;
   toast('Generando ZIP…');
   try {
@@ -647,16 +660,15 @@ async function publishNow() {
       if (job.error) {
         toast(`No se pudo publicar: ${job.error}`);
       } else {
-        netlifyStatus = job.result?.status ?? netlifyStatus;
-        deployCount.textContent = `${netlifyStatus.remaining}/${netlifyStatus.limit}`;
+        githubStatus = job.result?.status ?? githubStatus;
         showDeploy(job.result);
-        if (job.result?.gitSync?.error) {
-          toast(`Publicado, pero el repo no se actualizó: ${job.result.gitSync.error}`);
+        if (job.result?.deploy?.pushError) {
+          toast(`Commit listo, pero el push falló: ${job.result.deploy.pushError}`);
         } else {
-          toast('Publicado en Netlify y repositorio actualizado.');
+          toast('Enviado a GitHub. Actions publicará el sitio en ~2 minutos.');
         }
       }
-      await refreshNetlifyStatus();
+      await refreshGithubStatus();
       deployButton.disabled = false;
     },
   });
@@ -667,13 +679,9 @@ async function runDeploy() {
     toast('Guarda los cambios antes de publicar.');
     return;
   }
-  if (!netlifyStatus.configured) {
-    toast('Configura el token de Netlify en Ajustes.');
+  if (!githubStatus.configured) {
+    toast(githubStatus.error ?? 'El proyecto no tiene remoto de GitHub.');
     openPanel('ajustes');
-    return;
-  }
-  if (netlifyStatus.remaining <= 0) {
-    toast('No quedan subidas estimadas este mes. Usa ZIP + Netlify Drop.');
     return;
   }
 
@@ -726,4 +734,4 @@ let currentPanel = null;
 mountUploadPanel();
 openPanel(ui.panel());
 renderStatus();
-refreshNetlifyStatus();
+refreshGithubStatus();

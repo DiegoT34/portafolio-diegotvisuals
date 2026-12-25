@@ -1,3 +1,5 @@
+import { asset } from '../asset.js';
+
 const ZOOM = 1.9;
 
 /**
@@ -127,7 +129,7 @@ export function initPhotoLens() {
         const slug = button?.dataset.slug;
         if (slug) {
           const hiRes = new Image();
-          hiRes.src = `/img/works/${slug}-1000.avif`;
+          hiRes.src = asset(`/img/works/${slug}-1000.avif`);
           hiRes.onload = () => {
             if (currentImage === image) setBackground(hiRes.src);
           };

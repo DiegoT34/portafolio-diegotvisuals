@@ -119,31 +119,17 @@ export const api = {
       body: JSON.stringify({ slug }),
     });
   },
-  netlifyStatus: () => request('/api/netlify'),
-  netlifyConnect: (token, site) =>
-    request('/api/netlify/connect', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ token, site }),
-    }),
-  netlifyDisconnect: () => request('/api/netlify/disconnect', { method: 'POST' }),
-  netlifyDeploys: () => request('/api/netlify/deploys'),
-  netlifyRestore: (deployId) =>
-    request('/api/netlify/restore', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ deployId }),
-    }),
+  githubStatus: () => request('/api/github'),
   preflight: (dirtyKeys = [], status = null) =>
     request('/api/preflight', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ dirtyKeys, status }),
     }),
-  netlifyDeploy: () => request('/api/netlify/deploy', { method: 'POST' }),
-  netlifyDeployStart: () => request('/api/netlify/deploy/start', { method: 'POST' }),
-  netlifyDeployStatus: (id) =>
-    request(`/api/netlify/deploy/status?id=${encodeURIComponent(id)}`),
+  githubDeploy: () => request('/api/github/deploy', { method: 'POST' }),
+  githubDeployStart: () => request('/api/github/deploy/start', { method: 'POST' }),
+  githubDeployStatus: (id) =>
+    request(`/api/github/deploy/status?id=${encodeURIComponent(id)}`),
   aiStatus: () => request('/api/ai/status'),
   aiConnect: (key) =>
     request('/api/ai/connect', {

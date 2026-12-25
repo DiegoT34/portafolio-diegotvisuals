@@ -8,7 +8,7 @@ export default {
     const covers = coverage(state.i18n);
     const pending = (covers.en?.pending ?? 0) + (covers.pt?.pending ?? 0);
     const alts = state.i18n?.es?.worksAlts ?? {};
-    const status = ctx.netlifyStatus?.() ?? {};
+    const status = ctx.githubStatus?.() ?? {};
     const metrics = [
       ['Fotos', state.works?.items?.length ?? 0, 'trabajo'],
       [
@@ -21,14 +21,14 @@ export default {
       ['Casos', state.bestWorks?.length ?? 0, 'mejores'],
       ['Reels', state.reels?.length ?? 0, 'reels'],
       [
-        'Créditos Netlify',
-        status.configured ? `${status.remaining ?? 0}/${status.limit ?? 20}` : 'Sin token',
+        'Repositorio',
+        status.configured ? (status.repo ?? '—') : 'Sin remoto',
         'ajustes',
       ],
       [
-        'Última subida',
-        status.lastDeploy?.at
-          ? new Date(status.lastDeploy.at).toLocaleDateString()
+        'Último commit',
+        status.lastCommit?.at
+          ? new Date(status.lastCommit.at).toLocaleDateString()
           : 'Sin registro',
         'ajustes',
       ],

@@ -49,7 +49,7 @@ export default {
             });
             ctx.toast('CV actualizado. Guarda para publicarlo.');
             ctx.refreshPreview({ section: 'contacto' });
-            ctx.refreshNetlifyStatus();
+            ctx.refreshGithubStatus();
             await render();
           } catch (error) {
             ctx.toast(error.message);

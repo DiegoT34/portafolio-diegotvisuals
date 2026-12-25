@@ -191,7 +191,7 @@ export default {
             ctx.unregisterImage(button.dataset.delete);
             ctx.toast('Imagen movida a la papelera.');
             ctx.refreshPreview({ section: 'trabajo' });
-            ctx.refreshNetlifyStatus();
+            ctx.refreshGithubStatus();
             await renderLibrary();
           } catch (error) {
             ctx.toast(error.message);

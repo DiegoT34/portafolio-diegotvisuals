@@ -3,9 +3,10 @@
  * La fuente de verdad es `content/reels.json`; la versión invalida la caché.
  */
 import reels from '../../content/reels.json' with { type: 'json' };
+import { asset } from '../asset.js';
 
 export const verticalVideos = reels.map(({ version, ...reel }) => ({
   ...reel,
-  src: `${reel.src}?v=${version}`,
-  poster: `${reel.poster}?v=${version}`,
+  src: `${asset(reel.src)}?v=${version}`,
+  poster: `${asset(reel.poster)}?v=${version}`,
 }));

@@ -66,13 +66,22 @@ test('sirve contenido, guarda y rechaza orígenes externos', async () => {
   }
 });
 
-test('sirve el historial de Netlify sin exponer el token', async () => {
+test('sirve el estado de GitHub y el trabajo de publicación', async () => {
   const root = await fixture();
-  const netlifyFile = join(root, 'netlify.json');
-  await writeFile(
-    netlifyFile,
-    JSON.stringify({ token: 'token-de-prueba', site: { id: 'site-1', name: 'prueba', url: 'https://prueba.netlify.app' } })
-  );
+  const gitCalls = [];
+  const execImpl = async (cmd, args) => {
+    gitCalls.push(args.join(' '));
+    const key = args.join(' ');
+    if (key.startsWith('remote get-url')) {
+      return { stdout: 'https://github.com/DiegoT34/portafolio-diegotvisuals.git\n' };
+    }
+    if (key.startsWith('log -1')) {
+      return { stdout: 'abc1234\x1f2026-12-25T10:00:00Z\x1fsujeto de prueba\n' };
+    }
+    if (key.startsWith('status --porcelain')) return { stdout: '' };
+    if (key.startsWith('rev-list')) return { stdout: '0\n' };
+    return { stdout: '' };
+  };
   const response = (body) => ({
     ok: true,
     status: 200,
@@ -85,25 +94,21 @@ test('sirve el historial de Netlify sin exponer el token', async () => {
     middleware: (req, res) => res.end('site'),
     deps: {
       fileExists: () => true,
-      netlifyFile,
-      netlifyFetch: async () => response([]),
+      execImpl,
+      publishImpl: async () => ({ durationMs: 1, zipPath: 'publish/x.zip', bytes: 1, entries: 1 }),
     },
   });
   const base = `http://127.0.0.1:${studio.server.address().port}`;
 
   try {
-    const history = await fetch(`${base}/api/netlify/deploys`);
-    assert.equal(history.status, 200);
-    const payload = await history.json();
-    assert.deepEqual(payload.deploys, []);
-    assert.equal(JSON.stringify(payload).includes('token-de-prueba'), false);
-
-    const restore = await fetch(`${base}/api/netlify/restore`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ deployId: '' }),
-    });
-    assert.equal(restore.status, 400);
+    const statusResponse = await fetch(`${base}/api/github`);
+    assert.equal(statusResponse.status, 200);
+    const payload = await statusResponse.json();
+    assert.equal(payload.configured, true);
+    assert.equal(payload.repo, 'DiegoT34/portafolio-diegotvisuals');
+    assert.equal(payload.site.url, 'https://diegot34.github.io/portafolio-diegotvisuals/');
+    assert.equal(payload.actionsUrl, 'https://github.com/DiegoT34/portafolio-diegotvisuals/actions');
+    assert.equal(payload.outdated, false);
 
     const preflight = await fetch(`${base}/api/preflight`, {
       method: 'POST',
@@ -119,18 +124,18 @@ test('sirve el historial de Netlify sin exponer el token', async () => {
     const withStatus = await fetch(`${base}/api/preflight`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ dirtyKeys: [], status: { configured: false, remaining: 0, limit: 20 } }),
+      body: JSON.stringify({ dirtyKeys: [], status: { configured: false, error: 'sin remoto' } }),
     });
     const statusReport = await withStatus.json();
-    assert.ok(statusReport.blocking.some((item) => item.id === 'no-token'));
+    assert.ok(statusReport.blocking.some((item) => item.id === 'no-remote'));
 
-    const started = await fetch(`${base}/api/netlify/deploy/start`, { method: 'POST' });
+    const started = await fetch(`${base}/api/github/deploy/start`, { method: 'POST' });
     assert.equal(started.status, 200);
     const { id } = await started.json();
-    const status = await fetch(`${base}/api/netlify/deploy/status?id=${id}`);
-    assert.equal(status.status, 200);
-    assert.ok((await status.json()).phase);
-    const missing = await fetch(`${base}/api/netlify/deploy/status?id=nope`);
+    const deployStatus = await fetch(`${base}/api/github/deploy/status?id=${id}`);
+    assert.equal(deployStatus.status, 200);
+    assert.ok((await deployStatus.json()).phase);
+    const missing = await fetch(`${base}/api/github/deploy/status?id=nope`);
     assert.equal(missing.status, 404);
 
     const compare = await fetch(`${base}/api/backups/compare`);

@@ -3,8 +3,6 @@ import { PANEL_BY_SECTION } from '../overview.js';
 import { openPicker } from '../pickers.js';
 import { floatConfig } from '../../js/data/float-carousel.js';
 
-const DEFAULT_NETLIFY_SITE = 'diegotvisuals-portafolio.netlify.app';
-
 export default {
   label: 'Ajustes',
   keys: [],
@@ -22,188 +20,81 @@ export default {
     }
 
     async function render() {
-      const [diagnostics, backups, trash, netlify, ai] = await Promise.all([
+      const [diagnostics, backups, trash, github, ai] = await Promise.all([
         ctx.api.diagnostics(),
         ctx.api.backups(),
         ctx.api.trash(),
-        ctx.api.netlifyStatus().catch((error) => ({
+        ctx.api.githubStatus().catch((error) => ({
           configured: false,
+          repo: null,
           site: null,
-          siteInput: DEFAULT_NETLIFY_SITE,
-          limit: 20,
-          used: 0,
-          remaining: 20,
-          month: '',
-          source: 'none',
+          actionsUrl: null,
+          lastCommit: null,
+          dirty: false,
+          ahead: 0,
+          outdated: null,
           error: error.message,
-          lastDeploy: null,
         })),
         ctx.api.aiStatus().catch(() => ({ configured: false, provider: null })),
       ]);
       const unsaved = ctx.store.dirty();
       box.innerHTML = '';
 
-      const netlifyBox = block('Publicación automática (Netlify)');
-      const netlifyStatus = document.createElement('p');
-      netlifyStatus.className = netlify.error ? 'warn' : 'hint';
-      if (netlify.configured) {
-        netlifyStatus.textContent = `Vinculado a ${netlify.site?.name ?? netlify.site?.url}. Subidas este mes: ${
-          netlify.used
-        }/${netlify.limit} · quedan ${netlify.remaining}.`;
-        if (netlify.error) netlifyStatus.textContent += ` Aviso: ${netlify.error}`;
-      } else {
-        netlifyStatus.textContent = netlify.error
-          ? `Sin token. ${netlify.error}`
-          : `Sin token. Pega el token para vincular ${DEFAULT_NETLIFY_SITE}.`;
-      }
-      netlifyBox.append(netlifyStatus);
-
-      const tokenField = document.createElement('label');
-      tokenField.className = 'field';
-      const tokenLabel = document.createElement('span');
-      tokenLabel.textContent = netlify.configured ? 'Cambiar token de Netlify' : 'Token de Netlify';
-      const tokenInput = document.createElement('input');
-      tokenInput.type = 'password';
-      tokenInput.autocomplete = 'off';
-      tokenInput.placeholder = netlify.configured
-        ? 'Pega un token nuevo para reemplazarlo'
-        : 'Pega tu personal access token';
-      tokenField.append(tokenLabel, tokenInput);
-      netlifyBox.append(tokenField);
-
-      const siteField = document.createElement('label');
-      siteField.className = 'field';
-      const siteLabel = document.createElement('span');
-      siteLabel.textContent = 'Sitio de Netlify (dominio o nombre)';
-      const siteInput = document.createElement('input');
-      siteInput.value = netlify.siteInput || DEFAULT_NETLIFY_SITE;
-      siteInput.placeholder = DEFAULT_NETLIFY_SITE;
-      siteField.append(siteLabel, siteInput);
-      netlifyBox.append(siteField);
-
-      const netlifyActions = document.createElement('div');
-      netlifyActions.className = 'toolbar';
-      const connect = document.createElement('button');
-      connect.type = 'button';
-      connect.textContent = 'Guardar token y vincular';
-      connect.addEventListener('click', async () => {
-        if (!confirm('¿Guardar y vincular este token de Netlify?')) return;
-        connect.disabled = true;
-        try {
-          await ctx.api.netlifyConnect(tokenInput.value, siteInput.value);
-          tokenInput.value = '';
-          ctx.toast('Token guardado y sitio vinculado.');
-          await ctx.refreshNetlifyStatus();
-          await render();
-        } catch (error) {
-          ctx.toast(error.message);
-        } finally {
-          connect.disabled = false;
+      const githubBox = block('Publicación en GitHub');
+      const githubState = document.createElement('p');
+      githubState.className = github.error ? 'warn' : 'hint';
+      if (github.configured) {
+        githubState.textContent = `Vinculado a ${github.repo}. El sitio vive en ${github.site?.url}.`;
+        if (github.outdated === true) {
+          githubState.className = 'warn';
+          githubState.textContent +=
+            github.ahead > 0
+              ? ` Hay ${github.ahead} commit(s) sin enviar o cambios sin guardar en git.`
+              : ' Hay cambios sin publicar.';
         }
-      });
-      netlifyActions.append(connect);
+        if (github.error) githubState.textContent += ` Aviso: ${github.error}`;
+      } else {
+        githubState.textContent = github.error
+          ? `Sin remoto de GitHub. ${github.error}`
+          : 'Sin remoto de GitHub. Configura origin: git remote add origin https://github.com/usuario/repo.git';
+      }
+      githubBox.append(githubState);
 
-      if (netlify.configured) {
-        const disconnect = document.createElement('button');
-        disconnect.type = 'button';
-        disconnect.textContent = 'Quitar token';
-        disconnect.addEventListener('click', async () => {
-          if (!confirm('¿Quitar el token de Netlify de este PC?')) return;
-          try {
-            await ctx.api.netlifyDisconnect();
-            ctx.toast('Token eliminado.');
-            await ctx.refreshNetlifyStatus();
-            await render();
-          } catch (error) {
-            ctx.toast(error.message);
-          }
-        });
-        netlifyActions.append(disconnect);
+      if (github.configured) {
+        if (github.lastCommit) {
+          const commitLine = document.createElement('p');
+          commitLine.className = 'hint';
+          commitLine.textContent = `Último commit: ${github.lastCommit.subject} (${new Date(
+            github.lastCommit.at
+          ).toLocaleString()})`;
+          githubBox.append(commitLine);
+        }
+
+        const githubActions = document.createElement('div');
+        githubActions.className = 'toolbar';
+        const link = (href, text) => {
+          const anchor = document.createElement('a');
+          anchor.href = href;
+          anchor.target = '_blank';
+          anchor.rel = 'noopener';
+          anchor.textContent = text;
+          return anchor;
+        };
+        githubActions.append(
+          link(`https://github.com/${github.repo}`, 'Ver repositorio'),
+          link(`https://github.com/${github.repo}/commits/master`, 'Historial de subidas'),
+          link(github.actionsUrl ?? `https://github.com/${github.repo}/actions`, 'Ver Actions')
+        );
+        githubBox.append(githubActions);
       }
 
-      const tokenLink = document.createElement('a');
-      tokenLink.href = 'https://app.netlify.com/user/applications#personal-access-tokens';
-      tokenLink.target = '_blank';
-      tokenLink.rel = 'noopener';
-      tokenLink.textContent = 'Crear token en Netlify';
-      netlifyActions.append(tokenLink);
-      netlifyBox.append(netlifyActions);
+      const githubHint = document.createElement('p');
+      githubHint.className = 'hint';
+      githubHint.textContent =
+        'Publicar hace commit + push del proyecto. GitHub Actions compila el sitio con Vite y lo publica en GitHub Pages en ~2 minutos. Las credenciales de git viven en tu PC (~/.git-credentials) y no se publican.';
+      githubBox.append(githubHint);
 
-      const netlifyHint = document.createElement('p');
-      netlifyHint.className = 'hint';
-      netlifyHint.textContent =
-        'El token se guarda en tu PC, fuera del proyecto, y no se publica. El contador es una estimación del plan Free (≈20 deploys/mes); el ancho de banda también consume créditos.';
-      netlifyBox.append(netlifyHint);
-
-      if (netlify.configured) {
-        const history = document.createElement('fieldset');
-        history.className = 'field';
-        const legend = document.createElement('legend');
-        legend.textContent = 'Historial de subidas';
-        const load = document.createElement('button');
-        load.type = 'button';
-        load.textContent = 'Cargar historial';
-        const table = document.createElement('div');
-        table.className = 'coverage';
-        history.append(legend, load, table);
-
-        load.addEventListener('click', async () => {
-          load.disabled = true;
-          try {
-            const { deploys } = await ctx.api.netlifyDeploys();
-            table.innerHTML = '';
-            deploys.forEach((deploy) => {
-              const row = document.createElement('div');
-              row.className = 'coverage__row';
-              const detail = document.createElement('span');
-              detail.textContent = `${new Date(deploy.createdAt ?? Date.now()).toLocaleString()} · ${
-                deploy.state
-              } · ${deploy.context}`;
-              row.append(detail);
-              if (deploy.url) {
-                const link = document.createElement('a');
-                link.href = deploy.url;
-                link.target = '_blank';
-                link.rel = 'noopener';
-                link.textContent = 'Ver';
-                row.append(link);
-              }
-              if (deploy.state === 'ready') {
-                const restore = document.createElement('button');
-                restore.type = 'button';
-                restore.textContent = 'Restaurar';
-                restore.addEventListener('click', async () => {
-                  if (
-                    !confirm(
-                      'Esto publicará una versión anterior y puede consumir crédito. ¿Continuar?'
-                    )
-                  ) {
-                    return;
-                  }
-                  try {
-                    await ctx.api.netlifyRestore(deploy.id);
-                    ctx.toast('Deploy anterior publicado.');
-                    await ctx.refreshNetlifyStatus();
-                    await render();
-                  } catch (error) {
-                    ctx.toast(error.message);
-                  }
-                });
-                row.append(restore);
-              }
-              table.append(row);
-            });
-            if (!deploys.length) table.textContent = 'No hay subidas recientes.';
-          } catch (error) {
-            ctx.toast(error.message);
-          } finally {
-            load.disabled = false;
-          }
-        });
-        netlifyBox.append(history);
-      }
-
-      box.append(netlifyBox);
+      box.append(githubBox);
 
       const aiBox = block('Traducción automática (IA)');
       const aiState = document.createElement('p');
@@ -557,12 +448,15 @@ export default {
       folder.type = 'button';
       folder.textContent = 'Abrir carpeta del proyecto';
       folder.addEventListener('click', () => ctx.api.revealProject());
-      const drop = document.createElement('a');
-      drop.href = 'https://app.netlify.com/drop';
-      drop.target = '_blank';
-      drop.rel = 'noopener';
-      drop.textContent = 'Abrir Netlify Drop';
-      actions.append(refresh, clean, folder, drop);
+      const repo = document.createElement('a');
+      repo.href =
+        github.configured && github.repo
+          ? `https://github.com/${github.repo}`
+          : 'https://github.com';
+      repo.target = '_blank';
+      repo.rel = 'noopener';
+      repo.textContent = 'Ver en GitHub';
+      actions.append(refresh, clean, folder, repo);
       maintenance.append(actions);
       if (unsaved) {
         const warn = document.createElement('p');

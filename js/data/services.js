@@ -5,11 +5,12 @@
  */
 import servicesData from '../../content/services.json' with { type: 'json' };
 import es from '../../content/i18n/es.json' with { type: 'json' };
+import { asset } from '../asset.js';
 
 const image = (slug, width = 1000) => ({
   type: 'image',
-  src: `/img/works/${slug}-${width}.avif`,
-  fallback: `/img/works/${slug}-${width}.webp`,
+  src: asset(`/img/works/${slug}-${width}.avif`),
+  fallback: asset(`/img/works/${slug}-${width}.webp`),
 });
 
 const withVersion = (value, version) =>
@@ -24,8 +25,8 @@ export const services = servicesData.map((service, index) => ({
     const version = item.version ?? 1;
     return {
       ...item,
-      src: withVersion(item.src, version),
-      poster: withVersion(item.poster, version),
+      src: withVersion(asset(item.src), version),
+      poster: withVersion(asset(item.poster), version),
     };
   }),
 }));

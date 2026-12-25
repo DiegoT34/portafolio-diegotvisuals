@@ -1,17 +1,16 @@
 const STEPS = [
   ['build', 'Construyendo'],
   ['preparando', 'Preparando archivos'],
-  ['creando', 'Creando deploy'],
-  ['subiendo', 'Subiendo cambios'],
-  ['esperando', 'Esperando a Netlify'],
+  ['creando', 'Creando commit'],
+  ['subiendo', 'Enviando a GitHub'],
   ['listo', 'Publicado'],
 ];
 
 const MESSAGES = [
   'Reuniendo las fotos y los textos del portafolio…',
   'Optimizando lo que se va a enviar…',
-  'Subiendo solo lo que cambió…',
-  'Netlify está revisando el deploy…',
+  'Enviando solo lo que cambió a GitHub…',
+  'GitHub Actions compilará y publicará el sitio en ~2 minutos…',
   'Ya casi está listo…',
 ];
 
@@ -28,7 +27,7 @@ export function showDeployProgress(api, { onDone } = {}) {
   const head = document.createElement('div');
   head.className = 'deploy-progress__head';
   const title = document.createElement('strong');
-  title.textContent = 'Subiendo a Netlify';
+  title.textContent = 'Publicando en GitHub';
   const state = document.createElement('span');
   state.textContent = 'Preparando…';
   head.append(title, state);
@@ -66,7 +65,7 @@ export function showDeployProgress(api, { onDone } = {}) {
   async function poll(id) {
     if (finished) return;
     try {
-      const job = await api.netlifyDeployStatus(id);
+      const job = await api.githubDeployStatus(id);
       fill.style.width = `${job.progress ?? 0}%`;
       state.textContent = job.done ? 'Completado' : job.error ? 'Error' : 'En curso…';
       host.dataset.state = job.error ? 'error' : job.done ? 'done' : 'loading';
@@ -102,7 +101,7 @@ export function showDeployProgress(api, { onDone } = {}) {
 
   (async () => {
     try {
-      const { id } = await api.netlifyDeployStart();
+      const { id } = await api.githubDeployStart();
       poll(id);
     } catch (error) {
       clearInterval(timer);

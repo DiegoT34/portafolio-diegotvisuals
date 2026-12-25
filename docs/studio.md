@@ -1,7 +1,7 @@
 # Estudio local de contenido
 
 El estudio es un editor local para el portafolio. Cambia el contenido real del
-proyecto, muestra una vista previa del sitio y prepara el ZIP de Netlify. No
+proyecto, muestra una vista previa del sitio y prepara el ZIP de respaldo. No
 se publica: solo existe mientras ejecutas `npm run studio` en tu PC.
 
 ## Requisitos
@@ -10,7 +10,8 @@ se publica: solo existe mientras ejecutas `npm run studio` en tu PC.
 - ffmpeg y ffprobe incluidos en `tools/` (no hace falta instalarlos ni tenerlos en el PATH).
 - Windows 10 o superior para `ABRIR ESTUDIO.bat` y el ZIP con `tar.exe`.
 - `cloudflared` en el PATH solo para `CLOUDFLARE TEST.bat`.
-- Un token de Netlify solo si quieres usar **Subir** (publicación automática).
+- Git en el PATH y credenciales de GitHub (`~/.git-credentials` con tu token)
+  solo si quieres usar **Subir** (publicación automática).
 
 ## Cómo abrirlo
 
@@ -83,9 +84,10 @@ cursor detrás del fondo negro.
 ## Estado de publicación
 
 La cabecera muestra **Publicado**, **Cambios sin publicar** o **Sin registro**.
-El estado se calcula comparando el contenido, el HTML, el CSS y el JS con la
-última subida hecha desde el estudio. Las subidas hechas con Netlify Drop no
-tienen comparación y aparecen como **Sin registro**.
+El estado lo calcula git: **Cambios sin publicar** si hay archivos modificados
+sin guardar en git o commits sin enviar; **Publicado** si el repositorio
+coincide con el contenido local; **Sin registro** si el repo aún no tiene
+commits que comparar.
 
 ## Recordar el estado
 
@@ -127,14 +129,15 @@ Traducciones, incluidos los tags y los alts. Si el iframe estaba recargando, el
 cambio se aplica al cargar. Si la vista previa está oculta, no puede desplazarse:
 actívala con **Mostrar vista** o el modo flotante.
 
-Durante la subida a Netlify aparece un panel con los pasos reales (construyendo,
-preparando, creando deploy, subiendo, esperando y listo), barra de progreso y
+Durante la publicación aparece un panel con los pasos reales (construyendo,
+preparando, creando commit, enviando a GitHub y listo), barra de progreso y
 animaciones de carga, éxito y error.
 
-El proyecto tiene un repositorio privado en GitHub. Al publicar correctamente
-se hace commit y push automático; si el push falla se muestra un aviso sin
-deshacer el deploy. El historial de Git está en `D:\portafolio-git.git` porque
-la unidad C: se quedó sin espacio, y el enlace `.git` apunta allí.
+El proyecto vive en el repositorio público `DiegoT34/portafolio-diegotvisuals`.
+Al publicar se hace commit y push; después **GitHub Actions** compila el sitio
+con Vite y lo publica en GitHub Pages (~2 minutos). El repositorio git vive
+dentro del proyecto (`.git` en la misma carpeta, sobre la unidad persistente
+`I:`); las credenciales de git se guardan en `~/.git-credentials` de tu PC.
 
 ## Carrusel flotante de fotos
 
@@ -317,49 +320,41 @@ maquetados.
 
 - **Revisar** valida el contenido y ejecuta `npm test`. Los errores bloquean;
   los avisos no.
-- **Generar ZIP** ejecuta el build y deja
-  `publish/portafolio-netlify-AAAAMMDD-HHmm.zip`.
+- **Generar ZIP** ejecuta el build y deja un respaldo en
+  `publish/portafolio-AAAAMMDD-HHmm.zip`.
 - **Abrir carpeta** muestra el ZIP en el Explorador.
-- **Abrir Netlify Drop** abre <https://app.netlify.com/drop>.
+- **Ver en GitHub** abre el repositorio del portafolio.
 - **Ver compilado** levanta `vite preview` en el puerto 4174; se detiene desde
   el mismo diálogo.
 
 El ZIP contiene solo `dist/`, con rutas `/`. No incluye `studio/`, `content/`,
 `scripts/`, `tests/` ni `docs/`.
 
-## Publicación automática en Netlify
+## Publicación en GitHub
 
-Además del ZIP + Netlify Drop, el estudio puede publicar directamente con la
-API de Netlify.
+El botón **Subir** de la cabecera publica el sitio en GitHub:
 
-1. En **Ajustes → Publicación automática (Netlify)** pega tu **Personal Access
-   Token** y deja el sitio `diegotvisuals-portafolio.netlify.app`.
-2. Pulsa **Guardar token y vincular**. El estudio consulta Netlify, obtiene el
-   Site ID y vincula ese sitio automáticamente.
-3. El botón **Subir** de la cabecera muestra cuántas subidas estimadas quedan
-   este mes, por ejemplo `16/20`. Se calcula con los deploys del sitio en el mes
-   actual (incluye los hechos con Netlify Drop).
-4. Al pulsar **Subir** se pide confirmación y el estudio:
+1. El estudio lee el remoto `origin` con git y muestra en **Ajustes →
+   Publicación en GitHub** el repositorio, el sitio
+   (`https://diegot34.github.io/portafolio-diegotvisuals/`), el último commit y
+   enlaces al repo, al historial y a Actions.
+2. Al pulsar **Subir** se abre **Antes de publicar** y, tras confirmar, el
+   estudio:
    - construye `dist/` y un ZIP de respaldo,
-   - envía el deploy con el método de huella + `async` (solo sube lo que cambió),
-   - espera a que Netlify lo marque como `ready`.
-5. Si Netlify falla, el ZIP queda en `publish/` para usar Drop.
+   - hace `git add -A` + `git commit` + `git push origin master`.
+3. **GitHub Actions** compila el sitio con Vite y lo publica en GitHub Pages
+   (~2 minutos). El progreso se ve en la pestaña Actions del repositorio.
 
-### Token y seguridad
+No hay créditos ni límite mensual: GitHub Actions y Pages son gratuitos en
+repositorios públicos.
 
-- El token se guarda **solo en tu PC**, en
-  `%LOCALAPPDATA%\DiegotVisuals\studio-netlify.json`, fuera del proyecto.
-- No se publica, no se devuelve al navegador y no se incluye en el ZIP.
-- Es un token de cuenta: trátalo como una contraseña. Si se filtra, revócalo en
-  Netlify y genera otro.
+### Credenciales y seguridad
+
+- Las credenciales de git viven **solo en tu PC**, en `~/.git-credentials`
+  (token de GitHub), fuera del proyecto. No se publican ni viajan al navegador.
+- El token es de cuenta: trátalo como una contraseña. Si se filtra, revócalo en
+  GitHub y genera otro.
 - No apuntes el túnel de Cloudflare al 4317: el estudio no tiene login.
-
-### Límite del plan Free
-
-El contador es una **estimación**. El plan Free de Netlify usa créditos:
-300 al mes, 15 por deploy de producción (≈20 deploys) y 20 por GB de ancho de
-banda. Si el sitio recibe mucho tráfico, los créditos se agotan antes. El
-contador no sustituye al panel de Usage de Netlify.
 
 ## Mini panel de carga
 
@@ -392,19 +387,18 @@ bien, se oculta solo 2,5 segundos después.
 
 ## Historial de subidas
 
-En **Ajustes → Publicación automática (Netlify)** hay un bloque **Historial de
-subidas**. Pulsa **Cargar historial** para traer las últimas 10 subidas de
-Netlify: fecha, estado, entorno y enlace. **Restaurar** publica una versión
-anterior previa confirmación; advierte que puede consumir crédito y borra el
-registro de “publicado” para que la cabecera vuelva a **Sin registro**.
+El historial vive en GitHub: cada **Subir** es un commit. El bloque
+**Ajustes → Publicación en GitHub** enlaza al repositorio, al
+**historial de commits** (`/commits/master`) y a **Actions**, donde se ve cada
+compilación y publicación del sitio.
 
 ## Antes de publicar
 
 **Subir** abre **Antes de publicar** con bloqueantes (cambios sin guardar,
-errores, token ausente o sin créditos), avisos (traducciones, alts, originales
-grandes y textos iguales al ES) e información (créditos y última subida). Con
-bloqueantes no se puede publicar; solo con avisos el botón dice **Publicar con
-avisos**. Cancelar no publica nada.
+errores de validación o remoto de GitHub ausente), avisos (traducciones, alts,
+originales grandes y textos iguales al ES) e información (sitio en GitHub
+Pages y último commit). Con bloqueantes no se puede publicar; solo con avisos el
+botón dice **Publicar con avisos**. Cancelar no publica nada.
 
 ## Qué no edita
 

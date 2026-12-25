@@ -42,22 +42,16 @@ test('los checks llevan los paneles afectados', () => {
   assert.deepEqual(result.blocking.find((item) => item.id === 'unsaved').byPanel, ['trabajo']);
 });
 
-test('buildPreflight bloquea cambios sin guardar, falta de token y créditos', () => {
+test('buildPreflight bloquea cambios sin guardar y remoto de GitHub ausente', () => {
   const input = base();
   input.dirtyKeys = ['works'];
   let result = buildPreflight(input);
   assert.ok(result.blocking.some((item) => item.id === 'unsaved'));
 
-  const noToken = base();
-  noToken.status = { configured: false, remaining: 5, limit: 20 };
-  result = buildPreflight(noToken);
-  assert.ok(result.blocking.some((item) => item.id === 'no-token'));
-
-  const noCredits = base();
-  noCredits.status = { configured: true, remaining: 0, limit: 20 };
-  result = buildPreflight(noCredits);
-  assert.ok(result.blocking.some((item) => item.id === 'no-credits'));
-  assert.equal(result.blocking.some((item) => item.id === 'no-token'), false);
+  const noRemote = base();
+  noRemote.status = { configured: false, error: 'El proyecto no tiene remoto origin.' };
+  result = buildPreflight(noRemote);
+  assert.ok(result.blocking.some((item) => item.id === 'no-remote'));
 });
 
 test('buildPreflight avisa de traducciones y alts sin bloquear', () => {
@@ -66,7 +60,8 @@ test('buildPreflight avisa de traducciones y alts sin bloquear', () => {
   const result = buildPreflight(input);
   assert.equal(result.blocking.length, 0);
   assert.ok(result.warnings.some((item) => item.id === 'same-as-es'));
-  assert.ok(result.info.some((item) => item.id === 'credits'));
+  assert.ok(result.info.some((item) => item.id === 'site'));
+  assert.ok(result.info.some((item) => item.id === 'git-sync'));
 });
 
 test('los avisos idénticos al ES no se cuentan dos veces', () => {

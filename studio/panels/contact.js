@@ -231,7 +231,7 @@ export default {
           await ctx.api.regenerateQr(state().site.instagram);
           ctx.toast('QR regenerado.');
           ctx.refreshPreview({ section: 'contacto' });
-          ctx.refreshNetlifyStatus();
+          ctx.refreshGithubStatus();
         } catch (error) {
           ctx.toast(error.message);
         } finally {

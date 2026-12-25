@@ -17,7 +17,7 @@ test('uniqueSlug añade sufijo sin pisar', () => {
 test('timestamp y zipName son estables', () => {
   const date = new Date(2026, 10, 15, 14, 30);
   assert.equal(timestamp(date), '2026-11-15-143000');
-  assert.equal(zipName(date), 'portafolio-netlify-20261115-1430.zip');
+  assert.equal(zipName(date), 'portafolio-20261115-1430.zip');
 });
 
 test('assertInside bloquea rutas fuera del proyecto', () => {
