@@ -1,3 +1,5 @@
+import { siteUrl } from '../site-url.js';
+
 const LANGS = [
   ['es', 'Español'],
   ['en', 'Inglés'],
@@ -24,7 +26,8 @@ export default {
         const size = document.createElement('span');
         size.textContent = '—';
         const link = document.createElement('a');
-        link.href = state().site.cv?.[lang] ?? '#';
+        const cvPath = state().site.cv?.[lang];
+        link.href = cvPath ? siteUrl(cvPath) : '#';
         link.target = '_blank';
         link.rel = 'noopener';
         link.textContent = 'Ver PDF';

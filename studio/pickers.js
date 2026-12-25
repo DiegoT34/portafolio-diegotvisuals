@@ -1,3 +1,5 @@
+import { siteUrl } from './site-url.js';
+
 function imageLabel(ctx, image) {
   return ctx.store.get().i18n.es.worksAlts?.[image.slug] ?? image.slug;
 }
@@ -86,7 +88,7 @@ export function openPicker({
     card.dataset.key = image.slug;
     card.setAttribute('aria-pressed', 'false');
     const img = document.createElement('img');
-    img.src = `/img/works/${image.slug}-480.webp`;
+    img.src = siteUrl(`/img/works/${image.slug}-480.webp`);
     img.alt = '';
     img.loading = 'lazy';
     const title = document.createElement('span');

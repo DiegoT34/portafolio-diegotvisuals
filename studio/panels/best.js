@@ -1,4 +1,5 @@
 import { addCase, removeCase, moveCase, duplicateCase, slugifyClient, uniqueSlugClient } from '../ops.js';
+import { siteUrl } from '../site-url.js';
 import { consumeFocus, highlight } from '../focus.js';
 import { languageTabs, textField, chipsField, copySectionFromEs } from '../fields.js';
 import { openPicker } from '../pickers.js';
@@ -52,7 +53,7 @@ export default {
         body.className = 'service-body';
 
         const preview = document.createElement('img');
-        preview.src = `/img/works/${item.slug}-480.webp`;
+        preview.src = siteUrl(`/img/works/${item.slug}-480.webp`);
         preview.alt = '';
         preview.loading = 'lazy';
         preview.className = 'case-preview';

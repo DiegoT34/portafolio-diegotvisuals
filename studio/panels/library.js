@@ -1,3 +1,4 @@
+import { siteUrl } from '../site-url.js';
 import {
   addGalleryItem,
   countPhotoUsages,
@@ -61,7 +62,7 @@ export default {
             label: 'Galería',
             panel: 'trabajo',
             target: { type: 'photo', id: image.slug },
-            thumb: `/img/works/${image.slug}-480.webp`,
+            thumb: siteUrl(`/img/works/${image.slug}-480.webp`),
           });
         }
         state.services.forEach((service) => {
@@ -71,8 +72,8 @@ export default {
               panel: 'servicios',
               target: { type: 'service', id: service.id },
               thumb: service.media?.find((media) => media.type === 'image')?.slug
-                ? `/img/works/${service.media.find((media) => media.type === 'image').slug}-480.webp`
-                : `/video/${service.media?.[0]?.poster ?? ''}`,
+                ? siteUrl(`/img/works/${service.media.find((media) => media.type === 'image').slug}-480.webp`)
+                : siteUrl(`/video/${service.media?.[0]?.poster ?? ''}`),
             });
           }
         });
@@ -82,7 +83,7 @@ export default {
               label: `Caso · ${state.i18n.es.best.items[item.id]?.title ?? item.id}`,
               panel: 'mejores',
               target: { type: 'case', id: item.id },
-              thumb: `/img/works/${item.slug}-480.webp`,
+              thumb: siteUrl(`/img/works/${item.slug}-480.webp`),
             });
           }
         });
@@ -100,7 +101,7 @@ export default {
           const inGallery = state.works.items.some((item) => item.slug === image.slug);
           const usages = usageEntriesOf(image);
           return `<article class="card">
-          <img src="/img/works/${image.slug}-480.webp" alt="" loading="lazy" />
+          <img src="${siteUrl(`/img/works/${image.slug}-480.webp`)}" alt="" loading="lazy" />
           <strong>${image.slug}</strong>
           <span>${image.w}×${image.h} · ${Math.round((image.size ?? 0) / 1024)} KB · ${(image.widths?.length ?? 0) * (image.formats?.length ?? 0)} variantes</span>
           <div class="usage-list">${
@@ -225,7 +226,7 @@ export default {
         const dialog = document.createElement('dialog');
         dialog.innerHTML = `<h3>Reemplazar ${oldSlug}</h3>
           <div class="compare">
-            <figure><img src="/img/works/${oldSlug}-480.webp" alt="Foto anterior"><figcaption>Antes</figcaption></figure>
+            <figure><img src="${siteUrl(`/img/works/${oldSlug}-480.webp`)}" alt="Foto anterior"><figcaption>Antes</figcaption></figure>
             <figure><img src="${url}" alt="Archivo nuevo"><figcaption>Después</figcaption></figure>
           </div>
           <p class="hint">${message}</p>

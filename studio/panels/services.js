@@ -1,3 +1,4 @@
+import { siteUrl } from '../site-url.js';
 import {
   addService,
   addServiceMedia,
@@ -121,7 +122,7 @@ export default {
           row.className = 'media-row';
           if (media.type === 'image') {
             const img = document.createElement('img');
-            img.src = `/img/works/${media.slug}-480.webp`;
+            img.src = siteUrl(`/img/works/${media.slug}-480.webp`);
             img.alt = '';
             img.loading = 'lazy';
             row.append(img);

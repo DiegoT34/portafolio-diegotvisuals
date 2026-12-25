@@ -1,3 +1,4 @@
+import { siteUrl } from '../site-url.js';
 import {
   addCategory,
   addGalleryItem,
@@ -149,7 +150,7 @@ export default {
         .map(
           (item) => `
         <article class="card" draggable="true" tabindex="0" data-slug="${item.slug}">
-          <img src="/img/works/${item.slug}-480.webp" alt="" loading="lazy" />
+          <img src="${siteUrl(`/img/works/${item.slug}-480.webp`)}" alt="" loading="lazy" />
           <div class="card__meta">
             <strong>${item.slug}</strong>
             <span>${catLabel(item.cat)}</span>
@@ -173,7 +174,7 @@ export default {
           .map((item) => {
             const usage = usages[item.slug] ?? { gallery: 0, services: [], cases: [] };
             return `<tr data-slug="${item.slug}" tabindex="0" class="${selected.has(item.slug) ? 'is-selected' : ''}">
-              <td><img src="/img/works/${item.slug}-480.webp" alt="" loading="lazy" /><span>${item.slug}</span></td>
+              <td><img src="${siteUrl(`/img/works/${item.slug}-480.webp`)}" alt="" loading="lazy" /><span>${item.slug}</span></td>
               <td>${catLabel(item.cat)}</td>
               <td class="work-table__alt"></td>
               <td>${usage.gallery} galería · ${usage.services.length} servicios · ${usage.cases.length} casos</td>
@@ -300,7 +301,7 @@ export default {
       hoverNode.id = 'work-hover';
       hoverNode.innerHTML = '<img alt="" />';
       document.body.append(hoverNode);
-      hoverNode.querySelector('img').src = `/img/works/${slug}-480.webp`;
+      hoverNode.querySelector('img').src = siteUrl(`/img/works/${slug}-480.webp`);
       hoverNode.hidden = false;
       moveHover(event);
     }

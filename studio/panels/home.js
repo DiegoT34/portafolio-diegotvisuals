@@ -1,3 +1,4 @@
+import { siteUrl } from '../site-url.js';
 import {
   textField,
   titleField,
@@ -24,7 +25,7 @@ export default {
       .then(({ version }) => {
         heroVersion = version;
         const image = box.querySelector('#hero-bg-preview');
-        if (image) image.src = `/img/hero-reveal-1200.webp?v=${version}`;
+        if (image) image.src = siteUrl(`/img/hero-reveal-1200.webp?v=${version}`);
       })
       .catch(() => {});
 
@@ -195,7 +196,7 @@ export default {
       const heroPreview = document.createElement('img');
       heroPreview.id = 'hero-bg-preview';
       heroPreview.className = 'case-preview hero-bg-preview';
-      heroPreview.src = `/img/hero-reveal-1200.webp?v=${heroVersion}`;
+      heroPreview.src = siteUrl(`/img/hero-reveal-1200.webp?v=${heroVersion}`);
       heroPreview.alt = '';
       heroBackground.append(heroPreview);
 
@@ -233,7 +234,7 @@ export default {
         try {
           const { version } = await ctx.api.uploadHeroReveal(file);
           heroVersion = version;
-          heroPreview.src = `/img/hero-reveal-1200.webp?v=${version}`;
+          heroPreview.src = siteUrl(`/img/hero-reveal-1200.webp?v=${version}`);
           ctx.toast('Fondo actualizado. Publícalo para que salga en la web.');
           ctx.refreshPreview({ section: 'inicio' });
           ctx.refreshGithubStatus();
@@ -257,7 +258,7 @@ export default {
             try {
               const { version } = await ctx.api.heroRevealFromLibrary(image.slug);
               heroVersion = version;
-              heroPreview.src = `/img/hero-reveal-1200.webp?v=${version}`;
+              heroPreview.src = siteUrl(`/img/hero-reveal-1200.webp?v=${version}`);
               ctx.toast('Fondo actualizado. Publícalo para que salga en la web.');
               ctx.refreshPreview({ section: 'inicio' });
               ctx.refreshGithubStatus();
@@ -272,7 +273,7 @@ export default {
       portrait.className = 'field';
       portrait.innerHTML = '<legend>Retrato del hero</legend>';
       const preview = document.createElement('img');
-      preview.src = `/img/portrait-900.webp?v=${state().site.portrait?.version ?? 4}`;
+      preview.src = siteUrl(`/img/portrait-900.webp?v=${state().site.portrait?.version ?? 4}`);
       preview.alt = '';
       preview.className = 'case-preview';
       const upload = document.createElement('label');

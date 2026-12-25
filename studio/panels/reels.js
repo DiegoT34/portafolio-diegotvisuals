@@ -1,3 +1,4 @@
+import { siteUrl } from '../site-url.js';
 import {
   addReel,
   removeReel,
@@ -30,7 +31,7 @@ export default {
         .reels.map(
           (reel, index) => `
         <article class="card" data-id="${reel.id}">
-          <video src="${reel.src}?v=${reel.version}" poster="${reel.poster}?v=${reel.version}" muted loop playsinline controls preload="metadata"></video>
+          <video src="${siteUrl(reel.src)}?v=${reel.version}" poster="${siteUrl(reel.poster)}?v=${reel.version}" muted loop playsinline controls preload="metadata"></video>
           <strong>${state().i18n.es.reels.items[reel.id]?.title ?? reel.id}</strong>
           <span>${state().i18n.es.reels.items[reel.id]?.category ?? ''}</span>
           <div class="card__actions">

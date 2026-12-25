@@ -26,11 +26,22 @@ export function setToken(token) {
   } catch {}
 }
 
-/** owner/repo desde la URL actual: /<owner>/<repo>/studio/ */
+/**
+ * owner/repo desde la URL actual del estudio.
+ * - Página de proyecto en Pages: /<repo>/studio/ (el owner vive en el dominio,
+ *   <owner>.github.io).
+ * - Cualquier otra ruta con /<owner>/<repo>/studio/ (p. ej. un clon local
+ *   servido bajo esas rutas).
+ */
 export function repoFromLocation() {
-  const match = location.pathname.match(/^\/([^/]+)\/([^/]+)\/studio\/?/);
-  if (!match) return null;
-  return { owner: match[1], repo: match[2] };
+  const path = location.pathname;
+  if (location.hostname.endsWith('.github.io')) {
+    const project = path.match(/^\/([^/]+)\/studio\/?$/);
+    if (project) return { owner: location.hostname.split('.')[0], repo: project[1] };
+  }
+  const nested = path.match(/^\/([^/]+)\/([^/]+)\/studio\/?/);
+  if (nested) return { owner: nested[1], repo: nested[2] };
+  return null;
 }
 
 function toBase64(buffer) {

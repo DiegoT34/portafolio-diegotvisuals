@@ -14,7 +14,8 @@ globalThis.localStorage = {
   removeItem: (key) => store.delete(key),
 };
 globalThis.location = {
-  pathname: '/DiegoT34/portafolio-diegotvisuals/studio/',
+  pathname: '/portafolio-diegotvisuals/studio/',
+  hostname: 'diegot34.github.io',
   href: 'https://diegot34.github.io/portafolio-diegotvisuals/studio/',
 };
 // node 24 ya trae navigator (con platform); no hace falta shim.
@@ -33,9 +34,9 @@ const backend = createGithubBackend();
 // 1. Estado del repo
 const status = await backend.githubStatus();
 assert(status.configured === true, 'githubStatus detecta el repo');
-assert(status.repo === 'DiegoT34/portafolio-diegotvisuals', 'githubStatus devuelve owner/repo');
+assert(status.repo === 'diegot34/portafolio-diegotvisuals', 'githubStatus devuelve owner/repo');
 assert(status.site?.url === 'https://diegot34.github.io/portafolio-diegotvisuals/', 'githubStatus construye la URL del sitio en minúsculas');
-assert(status.actionsUrl === 'https://github.com/DiegoT34/portafolio-diegotvisuals/actions', 'githubStatus enlaza Actions');
+assert(status.actionsUrl === 'https://github.com/diegot34/portafolio-diegotvisuals/actions', 'githubStatus enlaza Actions');
 assert(Boolean(status.lastCommit?.sha), 'githubStatus trae el último commit');
 
 // 2. Carga de contenido (con token → API; sin token → archivos servidos)
